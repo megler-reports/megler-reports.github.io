@@ -60,13 +60,13 @@
       "enum": ["works", "caveats", "partial", "broken", "external"]
     },
     "flags": {
-      "description": "Megler's per-app flags that were on during the run.",
+      "description": "Megler's per-app flags that were on during the run. Left out: not recorded; empty: none.",
       "type": "array",
       "uniqueItems": true,
       "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._=:+-]*$", "maxLength": 80 }
     },
     "settings": {
-      "description": "The app's own settings that matter for the result (Render Size 1280), in English.",
+      "description": "The app's own settings that matter for the result (Render Size 1280), in English. Left out: not recorded.",
       "type": "array",
       "items": { "type": "string", "minLength": 1, "maxLength": 200 }
     },

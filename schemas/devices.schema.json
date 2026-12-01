@@ -18,7 +18,7 @@
     "tier": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "arch", "ram_gb", "socs", "gles", "facts", "models"],
+      "required": ["id", "arch", "ram_gb", "socs", "tech", "facts", "models"],
       "properties": {
         "id": { "enum": ["T1", "T2", "T3", "T4", "A64"] },
         "arch": {
@@ -40,8 +40,8 @@
           "minItems": 1,
           "items": { "type": "string", "minLength": 1, "maxLength": 60 }
         },
-        "gles": {
-          "description": "The OpenGL ES versions apps get (not translated).",
+        "tech": {
+          "description": "A short technical line, not translated: the OpenGL ES versions apps get, or the ABI.",
           "type": "string",
           "minLength": 1,
           "maxLength": 80
