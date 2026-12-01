@@ -1,0 +1,20 @@
+{
+  "id": "log-20261118-com-microsoft-skydrive-t4-732-broken",
+  "package": "com.microsoft.skydrive",
+  "app_version": null,
+  "megler": "0.1.0.732",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 17 s: Uncaught java.lang.IllegalStateException in s4.a.c.",
+  "date": "2026-11-18",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.IllegalStateException (in s4.a.c)"
+  ]
+}

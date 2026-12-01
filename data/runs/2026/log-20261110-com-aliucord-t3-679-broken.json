@@ -1,0 +1,24 @@
+{
+  "id": "log-20261110-com-aliucord-t3-679-broken",
+  "package": "com.aliucord",
+  "app_version": null,
+  "megler": "0.1.0.679",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 27 s: Access violation at Megler.exe+0x2479be.",
+  "date": "2026-11-10",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) at Megler.exe+0x2479be"
+  ],
+  "confidence": {
+    "date": "approximate"
+  },
+  "confidence_note": "The run was some time before the logs were collected; time zone not known."
+}

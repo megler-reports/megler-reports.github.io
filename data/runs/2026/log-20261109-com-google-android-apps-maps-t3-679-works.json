@@ -1,0 +1,21 @@
+{
+  "id": "log-20261109-com-google-android-apps-maps-t3-679-works",
+  "package": "com.google.android.apps.maps",
+  "app_version": null,
+  "megler": "0.1.0.679",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 4 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-09",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "803 pictures shown in 4 min",
+    "app: suspending"
+  ]
+}

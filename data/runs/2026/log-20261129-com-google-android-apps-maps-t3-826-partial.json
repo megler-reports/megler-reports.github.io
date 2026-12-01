@@ -1,0 +1,20 @@
+{
+  "id": "log-20261129-com-google-android-apps-maps-t3-826-partial",
+  "package": "com.google.android.apps.maps",
+  "app_version": null,
+  "megler": "0.1.0.826",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "partial",
+  "notes": "Ran 11 min, then crashed: Uncaught java.lang.StackOverflowError in agqp.onTimeUpdate.",
+  "date": "2026-11-29",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "P1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.StackOverflowError (in agqp.onTimeUpdate)"
+  ]
+}

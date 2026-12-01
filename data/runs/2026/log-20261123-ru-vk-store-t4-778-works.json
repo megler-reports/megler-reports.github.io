@@ -1,0 +1,21 @@
+{
+  "id": "log-20261123-ru-vk-store-t4-778-works",
+  "package": "ru.vk.store",
+  "app_version": null,
+  "megler": "0.1.0.778",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 62 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-23",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "80 pictures shown in 62 s",
+    "app: suspending"
+  ]
+}

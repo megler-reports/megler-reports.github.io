@@ -1,0 +1,21 @@
+{
+  "id": "log-20261122-ru-yandex-yandexmaps-t4-750-works",
+  "package": "ru.yandex.yandexmaps",
+  "app_version": null,
+  "megler": "0.1.0.750",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 5 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-22",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "2262 pictures shown in 5 min",
+    "app: suspending"
+  ]
+}

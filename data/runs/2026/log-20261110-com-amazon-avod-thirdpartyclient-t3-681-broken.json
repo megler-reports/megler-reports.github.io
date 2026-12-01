@@ -1,0 +1,20 @@
+{
+  "id": "log-20261110-com-amazon-avod-thirdpartyclient-t3-681-broken",
+  "package": "com.amazon.avod.thirdpartyclient",
+  "app_version": null,
+  "megler": "0.1.0.681",
+  "device": "Acer Jade Primo",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 9 s: Uncaught kotlin.UninitializedPropertyAccessException in com.amazon.avod.app.MainActivity.getResources.",
+  "date": "2026-11-10",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught kotlin.UninitializedPropertyAccessException: lateinit property safeStringInjectingResources has not been initialized (in com.amazon.avod.app.MainActivity.getResources)"
+  ]
+}

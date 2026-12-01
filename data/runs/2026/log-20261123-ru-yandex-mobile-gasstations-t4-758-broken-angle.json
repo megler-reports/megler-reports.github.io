@@ -1,0 +1,24 @@
+{
+  "id": "log-20261123-ru-yandex-mobile-gasstations-t4-758-broken-angle",
+  "package": "ru.yandex.mobile.gasstations",
+  "app_version": null,
+  "megler": "0.1.0.758",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "notes": "Crashed after 2 min: Uncaught java.lang.RuntimeException in com.yandex.passport.internal.di.a.a.",
+  "date": "2026-11-23",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.RuntimeException: Dagger init timeout (in com.yandex.passport.internal.di.a.a)"
+  ],
+  "confidence": {
+    "device": "inferred"
+  },
+  "confidence_note": "The maker in the model string is changed; the memory is the Elite x3's."
+}

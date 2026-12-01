@@ -1,0 +1,20 @@
+{
+  "id": "log-20261121-com-google-android-gm-t4-734-broken",
+  "package": "com.google.android.gm",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 2 min: Illegal instruction at libwebviewchromium.so+0x1f4c35a.",
+  "date": "2026-11-21",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: illegal instruction (code 0xc000001d) at libwebviewchromium.so+0x1f4c35a"
+  ]
+}

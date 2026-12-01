@@ -1,0 +1,20 @@
+{
+  "id": "log-20261122-ru-nspk-mirpay-t4-766-external",
+  "package": "ru.nspk.mirpay",
+  "app_version": null,
+  "megler": "0.1.0.766",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "external",
+  "notes": "Stopped in the app's own protection: Uncaught java.lang.UnsatisfiedLinkError in com.ekassir.mirpay.app.ProtectedMirApplication.attachBaseContext.",
+  "date": "2026-11-22",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "X1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.UnsatisfiedLinkError (in com.ekassir.mirpay.app.ProtectedMirApplication.attachBaseContext)"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "log-20261129-net-wargaming-wot-blitz-t3-826-works-angle",
+  "package": "net.wargaming.wot.blitz",
+  "app_version": null,
+  "megler": "0.1.0.826",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "fps": {
+    "min": 1,
+    "max": 30
+  },
+  "notes": "Ran 84 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-29",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "1177 pictures shown in 84 s",
+    "app: suspending"
+  ],
+  "confidence": {
+    "fps": "approximate",
+    "date": "approximate"
+  },
+  "confidence_note": "Fps from Megler's counts of pictures shown every ~5 s (10th-90th percentile); the run was some time before the logs were collected; time zone not known."
+}

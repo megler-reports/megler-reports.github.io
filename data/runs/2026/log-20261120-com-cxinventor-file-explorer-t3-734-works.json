@@ -1,0 +1,21 @@
+{
+  "id": "log-20261120-com-cxinventor-file-explorer-t3-734-works",
+  "package": "com.cxinventor.file.explorer",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 2 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-20",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "338 pictures shown in 2 min",
+    "app: suspending"
+  ]
+}

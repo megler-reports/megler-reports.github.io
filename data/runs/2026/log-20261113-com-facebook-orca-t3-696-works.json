@@ -1,0 +1,21 @@
+{
+  "id": "log-20261113-com-facebook-orca-t3-696-works",
+  "package": "com.facebook.orca",
+  "app_version": null,
+  "megler": "0.1.0.696",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 7 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-13",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "3530 pictures shown in 7 min",
+    "app: suspending"
+  ]
+}

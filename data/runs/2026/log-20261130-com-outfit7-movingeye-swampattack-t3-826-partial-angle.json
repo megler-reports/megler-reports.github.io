@@ -1,0 +1,29 @@
+{
+  "id": "log-20261130-com-outfit7-movingeye-swampattack-t3-826-partial-angle",
+  "package": "com.outfit7.movingeye.swampattack",
+  "app_version": null,
+  "megler": "0.1.0.826",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "fps": {
+    "min": 3,
+    "max": 51
+  },
+  "notes": "Ran 15 min, then crashed: Illegal instruction at libwebviewchromium.so+0x1f04b20.",
+  "date": "2026-11-30",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "P1",
+  "evidence": [
+    "fault: illegal instruction (code 0xc000001d) at libwebviewchromium.so+0x1f04b20"
+  ],
+  "confidence": {
+    "fps": "approximate",
+    "date": "approximate"
+  },
+  "confidence_note": "Fps from Megler's counts of pictures shown every ~5 s (10th-90th percentile); the run was some time before the logs were collected; time zone not known."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "log-20261114-ru-mts-music-android-t4-699-broken",
+  "package": "ru.mts.music.android",
+  "app_version": null,
+  "megler": "0.1.0.699",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 4 s: Uncaught android.content.res.Resources$NotFoundException in ru.mts.music.l5.a.getDrawable.",
+  "date": "2026-11-14",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught android.content.res.Resources$NotFoundException: Resource ID #0x7f080d7b (in ru.mts.music.l5.a.getDrawable)"
+  ]
+}

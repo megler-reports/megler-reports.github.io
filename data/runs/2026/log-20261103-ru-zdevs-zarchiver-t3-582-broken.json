@@ -1,0 +1,25 @@
+{
+  "id": "log-20261103-ru-zdevs-zarchiver-t3-582-broken",
+  "package": "ru.zdevs.zarchiver",
+  "app_version": null,
+  "megler": "0.1.0.582",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 2 s: Uncaught java.lang.ExceptionInInitializerError in java.lang.reflect.Constructor.newInstance0.",
+  "date": "2026-11-03",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.ExceptionInInitializerError (in java.lang.reflect.Constructor.newInstance0)"
+  ],
+  "confidence": {
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "The phone named by the other logs saved with it."
+}

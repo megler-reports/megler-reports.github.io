@@ -1,0 +1,20 @@
+{
+  "id": "log-20261111-com-aurora-store-t1-678-caveats",
+  "package": "com.aurora.store",
+  "app_version": null,
+  "megler": "0.1.0.678",
+  "device": "Lumia 640",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "caveats",
+  "notes": "Ran 18 min, but not responding at times: Megler's window stopped answering 33 time(s), up to 2 s.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "C1",
+  "evidence": [
+    "ui: the UI thread has not answered for 2032 ms"
+  ]
+}

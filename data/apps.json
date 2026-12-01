@@ -283,6 +283,1689 @@
           "note": "Installs and updates; answers other apps' licence checks (South Park)."
         }
       }
+    },
+    {
+      "package": "anddea.youtube",
+      "name": "YouTube ReVanced Extended",
+      "aliases": [
+        "YouTube",
+        "RVX"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "app.bible.lite.offline",
+      "name": "Bible",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "app.organicmaps",
+      "name": "Organic Maps",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.adguard.android",
+      "name": "AdGuard",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.alibaba.aliexpresshd",
+      "name": "AliExpress",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.aliucord",
+      "name": "Aliucord",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.aliucord.manager",
+      "name": "Aliucord Manager",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.amazon.avod.thirdpartyclient",
+      "name": "Prime Video",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.amazon.mShop.android.shopping",
+      "name": "Amazon Shopping",
+      "aliases": [
+        "Amazon compras"
+      ],
+      "category": "app",
+      "needs": [
+        "webview"
+      ],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.android.chrome",
+      "name": "Chrome",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.android.settings",
+      "name": "Android Settings",
+      "aliases": [
+        "Settings",
+        "Настройки",
+        "Ajustes"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.anthropic.claude",
+      "name": "Claude",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.app.copticreader",
+      "name": "Coptic Reader",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.apple.android.music",
+      "name": "Apple Music",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.aurora.store",
+      "name": "Aurora Store",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.avito.android",
+      "name": "Avito",
+      "aliases": [
+        "Авито"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.bbva.bbvacontigo",
+      "name": "BBVA Spain",
+      "aliases": [
+        "BBVA España"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.claro.pe.miclaro",
+      "name": "Mi Claro",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.cpuid.cpu_z",
+      "name": "CPU-Z",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.cryart.sabbathschool",
+      "name": "Sabbath School",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.cxinventor.file.explorer",
+      "name": "Cx File Explorer",
+      "aliases": [
+        "Cx Проводник"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.discord",
+      "name": "Discord",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.dogma7.topreader",
+      "name": "Top Reader",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.duckduckgo.mobile.android",
+      "name": "DuckDuckGo",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.duolingo",
+      "name": "Duolingo",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.facebook.katana",
+      "name": "Facebook",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.facebook.lite",
+      "name": "Facebook Lite",
+      "aliases": [
+        "Lite"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.facebook.orca",
+      "name": "Messenger",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.finalwire.aida64",
+      "name": "AIDA64",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.flaregames.rrtournament",
+      "name": "Royal Revolt 2",
+      "aliases": [
+        "RoyalRevolt 2"
+      ],
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.gameloft.android.AMAZ.GloftANAS",
+      "name": "Asphalt Nitro",
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.gameloft.android.ANMP.GloftAGHM",
+      "name": "Asphalt Nitro",
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.gamma.scan",
+      "name": "QR & Barcode Scanner",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.ghisler.android.TotalCommander",
+      "name": "Total Commander",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.apps.bard",
+      "name": "Gemini",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.apps.docs",
+      "name": "Google Drive",
+      "aliases": [
+        "Drive"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.apps.maps",
+      "name": "Google Maps",
+      "aliases": [
+        "Maps",
+        "Карты"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.apps.nbu.files",
+      "name": "Files by Google",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.apps.photos",
+      "name": "Google Photos",
+      "aliases": [
+        "Photos"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.apps.translate",
+      "name": "Google Translate",
+      "aliases": [
+        "Translate"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.apps.walletnfcrel",
+      "name": "Google Wallet",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.apps.youtube.music",
+      "name": "YouTube Music",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.deskclock",
+      "name": "Clock",
+      "aliases": [
+        "Часы"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.gm",
+      "name": "Gmail",
+      "category": "app",
+      "needs": [
+        "webview"
+      ],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.gm.lite",
+      "name": "Gmail Go",
+      "aliases": [
+        "Gmail"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.googlequicksearchbox",
+      "name": "Google",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.google.android.youtube",
+      "name": "YouTube",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.halfbrick.jetpackjoyride",
+      "name": "Jetpack Joyride",
+      "aliases": [
+        "Jetpack"
+      ],
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.hecorat.screenrecorder.free",
+      "name": "AZ Screen Recorder",
+      "category": "app",
+      "needs": [
+        "app-protection"
+      ],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.here.app.maps",
+      "name": "HERE WeGo",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.imo.android.imoimlite",
+      "name": "imo Lite",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.instagram.android",
+      "name": "Instagram",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.instagram.lite",
+      "name": "Instagram Lite",
+      "aliases": [
+        "Instagram"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.josepimentel.himnario",
+      "name": "Himnario Nuevo y Antiguo",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.kiloo.subwaysurf",
+      "name": "Subway Surfers",
+      "aliases": [
+        "Subway Surf"
+      ],
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.king.candycrushsaga",
+      "name": "Candy Crush Saga",
+      "category": "game",
+      "needs": [
+        "webview"
+      ],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.kzapp.wowua",
+      "name": "WOW",
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.mediocre.smashhit",
+      "name": "Smash Hit",
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.meshcore.mcoadvanced",
+      "name": "MCO Advanced",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.microsoft.office.outlook",
+      "name": "Outlook",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.microsoft.skydrive",
+      "name": "OneDrive",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.miniclip.plagueinc",
+      "name": "Plague Inc.",
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.nekki.vector",
+      "name": "Vector",
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.netflix.mediaclient",
+      "name": "Netflix",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.noodlecake.zombieroadtrip",
+      "name": "Zombie Road Trip",
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.notdoppler.earntodielite",
+      "name": "Earn to Die Lite",
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.notdoppler.earntodierogue",
+      "name": "Earn to Die Rogue",
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.okinc.okex.gp",
+      "name": "OKX",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.openai.chatgpt",
+      "name": "ChatGPT",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.outfit7.movingeye.swampattack",
+      "name": "Swamp Attack",
+      "category": "game",
+      "needs": [
+        "webview"
+      ],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.paperlauncher",
+      "name": "Paper Launcher",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.phonegap.bit2me",
+      "name": "Bit2Me",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.pira.ccloud",
+      "name": "CCloud",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.primatelabs.geekbench5",
+      "name": "Geekbench 5",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.project.lol",
+      "name": "Spotilol",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.reddit.frontpage",
+      "name": "Reddit",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.rockstargames.gtavc",
+      "name": "GTA: Vice City",
+      "aliases": [
+        "GTA: VC"
+      ],
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.shazam.android",
+      "name": "Shazam",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.sika524.android.quickshortcut",
+      "name": "QuickShortcutMaker",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.superking.parchisi.star",
+      "name": "Parchisi STAR",
+      "aliases": [
+        "Parchís"
+      ],
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.taobao.idlefish",
+      "name": "Xianyu",
+      "aliases": [
+        "闲鱼"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.teslacoilsw.launcher",
+      "name": "Nova Launcher",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.transsion.healthlife",
+      "name": "My Health",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.tuya.smartlife",
+      "name": "SmartLife",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.twitter.android",
+      "name": "X",
+      "aliases": [
+        "Twitter"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.viber.voip",
+      "name": "Viber",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.vkontakte.android",
+      "name": "VK",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.wallapop",
+      "name": "Wallapop",
+      "category": "app",
+      "needs": [
+        "app-protection"
+      ],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.wbd.stream",
+      "name": "HBO Max",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.weather.Weather",
+      "name": "The Weather Channel",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.whiteestate.egwwritings",
+      "name": "EGW Writings 2",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.wildberries.ru",
+      "name": "Wildberries",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.zeptolab.ctr.ads",
+      "name": "Cut the Rope",
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.zhiliaoapp.musically.go",
+      "name": "TikTok Lite",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.zing.zalo",
+      "name": "Zalo",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "deezer.android.app",
+      "name": "Deezer",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "eu.livesport.FlashScore_com",
+      "name": "Flashscore",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "eu.novapost",
+      "name": "Nova Post",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "gr.vendora.app",
+      "name": "Vendora",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "gtpay.gtronicspay.com",
+      "name": "Sahl",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "io.friendly.twitter",
+      "name": "Friendly for Twitter",
+      "aliases": [
+        "Friendly For Twitter"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "limehd.ru.lite",
+      "name": "Lime HD TV",
+      "aliases": [
+        "Лайт HD TV"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "mark.via.gp",
+      "name": "Via Browser",
+      "aliases": [
+        "Via"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "mobi.zona",
+      "name": "Zona",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "mx.daro.himnario",
+      "name": "Himnario Adventista",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "net.wargaming.wot.blitz",
+      "name": "World of Tanks Blitz",
+      "aliases": [
+        "WoT Blitz"
+      ],
+      "category": "game",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "network.nextendo.app",
+      "name": "Nextendo App",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "org.coolreader",
+      "name": "Cool Reader",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "org.localsend.localsend_app",
+      "name": "LocalSend",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "org.telegram.messenger",
+      "name": "Telegram",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "org.telegram.messenger.web",
+      "name": "Telegram",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "org.thoughtcrime.securesms",
+      "name": "Signal",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "org.thunderdog.challegram",
+      "name": "Telegram X",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "org.wikipedia",
+      "name": "Wikipedia",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "org.zwanoo.android.speedtest",
+      "name": "Speedtest",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ph.spacedesk.beta",
+      "name": "spacedesk",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "plus.H5583D8B4",
+      "name": "SAM",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.andr7e.deviceinfohw",
+      "name": "Device Info HW",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.dublgis.dgismobile",
+      "name": "2GIS",
+      "aliases": [
+        "2ГИС"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.forpdateam.forpda.parallel",
+      "name": "ProPDA",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.fourpda.client",
+      "name": "4PDA",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.maximoff.apktool",
+      "name": "Apktool M",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.megafon.mlk",
+      "name": "MegaFon",
+      "aliases": [
+        "МегаФон"
+      ],
+      "category": "app",
+      "needs": [
+        "webview"
+      ],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.mts.music.android",
+      "name": "KION Music",
+      "aliases": [
+        "КИОН Музыка",
+        "MTS Music"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.mts.mymts",
+      "name": "My MTS",
+      "aliases": [
+        "Мой МТС"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.oneme.app",
+      "name": "MAX",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.ozon.app.android",
+      "name": "OZON",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.pyaterochka.app.browser",
+      "name": "Pyaterochka",
+      "aliases": [
+        "Пятёрочка"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.rostel",
+      "name": "Gosuslugi",
+      "aliases": [
+        "Госуслуги"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.safib.assistant",
+      "name": "Assistant",
+      "aliases": [
+        "Ассистент"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.sberbankmobile",
+      "name": "SberBank",
+      "aliases": [
+        "СберБанк"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.urentbike.app",
+      "name": "Urent",
+      "aliases": [
+        "Юрент"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.vk.store",
+      "name": "RuStore",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.vtb24.mobilebanking.android",
+      "name": "VTB",
+      "aliases": [
+        "ВТБ"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.yandex.mobile.gasstations",
+      "name": "Yandex Fuel",
+      "aliases": [
+        "Yandex.Fuel"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.yandex.music",
+      "name": "Yandex Music",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.yandex.yandexmaps",
+      "name": "Yandex Maps",
+      "aliases": [
+        "Яндекс Карты"
+      ],
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.yota.android",
+      "name": "Yota",
+      "category": "app",
+      "needs": [
+        "webview"
+      ],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "ru.zdevs.zarchiver",
+      "name": "ZArchiver",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "su.happ.proxyutility",
+      "name": "Happ",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "zed.rainxch.githubstore",
+      "name": "Komi Store",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "name": "inferred",
+        "category": "inferred"
+      },
+      "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
     }
   ]
 }

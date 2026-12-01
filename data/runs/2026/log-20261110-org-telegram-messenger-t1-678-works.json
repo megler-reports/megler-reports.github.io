@@ -1,0 +1,21 @@
+{
+  "id": "log-20261110-org-telegram-messenger-t1-678-works",
+  "package": "org.telegram.messenger",
+  "app_version": null,
+  "megler": "0.1.0.678",
+  "device": "Lumia 640",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 2 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-10",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "638 pictures shown in 2 min",
+    "app: suspending"
+  ]
+}

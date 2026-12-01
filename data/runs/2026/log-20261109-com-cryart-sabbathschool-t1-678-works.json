@@ -1,0 +1,21 @@
+{
+  "id": "log-20261109-com-cryart-sabbathschool-t1-678-works",
+  "package": "com.cryart.sabbathschool",
+  "app_version": null,
+  "megler": "0.1.0.678",
+  "device": "Lumia 640",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 62 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-09",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "453 pictures shown in 62 s",
+    "app: suspending"
+  ]
+}

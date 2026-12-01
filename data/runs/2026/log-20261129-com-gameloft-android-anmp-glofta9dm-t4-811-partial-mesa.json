@@ -1,0 +1,28 @@
+{
+  "id": "log-20261129-com-gameloft-android-anmp-glofta9dm-t4-811-partial-mesa",
+  "package": "com.gameloft.android.ANMP.GloftA9DM",
+  "app_version": null,
+  "megler": "0.1.0.811",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "partial",
+  "fps": {
+    "min": 5,
+    "max": 12
+  },
+  "notes": "Ran 6 min, then crashed: Access violation writing at Megler.exe+0x1dbe.",
+  "date": "2026-11-29",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "P1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) writing at Megler.exe+0x1dbe"
+  ],
+  "confidence": {
+    "fps": "approximate"
+  },
+  "confidence_note": "Fps from Megler's counts of pictures shown every ~5 s (10th-90th percentile)."
+}

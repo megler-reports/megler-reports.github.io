@@ -1,0 +1,24 @@
+{
+  "id": "log-20261111-ru-ozon-app-android-t3-695-broken",
+  "package": "ru.ozon.app.android",
+  "app_version": null,
+  "megler": "0.1.0.695",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 2 min: Uncaught z10.p0 in z10.a1.f.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught z10.p0: Fatal exception in coroutines machinery for... (in z10.a1.f)"
+  ],
+  "confidence": {
+    "date": "approximate"
+  },
+  "confidence_note": "Date from the file's time (time zone not known)."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "log-20261111-com-aliucord-t3-690-works",
+  "package": "com.aliucord",
+  "app_version": null,
+  "megler": "0.1.0.690",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 5 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "2928 pictures shown in 5 min",
+    "app: suspending"
+  ],
+  "confidence": {
+    "date": "approximate"
+  },
+  "confidence_note": "Date from the file's time (time zone not known)."
+}

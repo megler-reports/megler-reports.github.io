@@ -1,0 +1,26 @@
+{
+  "id": "log-20261108-com-project-lol-t4-673-works",
+  "package": "com.project.lol",
+  "app_version": null,
+  "megler": "0.1.0.673",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 2 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-08",
+  "source": "log",
+  "status_confidence": "low",
+  "status_rule": "W1",
+  "evidence": [
+    "2 min on screen (this Megler did not count pictures yet)",
+    "app: suspending"
+  ],
+  "confidence": {
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "The phone named by the other logs saved with it."
+}

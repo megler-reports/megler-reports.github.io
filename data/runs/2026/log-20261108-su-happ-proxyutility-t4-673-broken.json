@@ -1,0 +1,25 @@
+{
+  "id": "log-20261108-su-happ-proxyutility-t4-673-broken",
+  "package": "su.happ.proxyutility",
+  "app_version": null,
+  "megler": "0.1.0.673",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 18 s: Uncaught java.lang.NullPointerException in b4.c.",
+  "date": "2026-11-08",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.NullPointerException: Attempt to invoke virtual method... (in b4.c)"
+  ],
+  "confidence": {
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "The phone named by the other logs saved with it."
+}

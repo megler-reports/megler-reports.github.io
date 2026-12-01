@@ -1,0 +1,20 @@
+{
+  "id": "log-20261118-com-anthropic-claude-t4-734-broken",
+  "package": "com.anthropic.claude",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 8 s: Uncaught java.lang.NullPointerException in nbf.a.",
+  "date": "2026-11-18",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.NullPointerException: Attempt to invoke interface method... (in nbf.a)"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "log-20261111-ru-vtb24-mobilebanking-android-t3-690-works",
+  "package": "ru.vtb24.mobilebanking.android",
+  "app_version": null,
+  "megler": "0.1.0.690",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 2 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "777 pictures shown in 2 min",
+    "app: suspending"
+  ],
+  "confidence": {
+    "date": "approximate"
+  },
+  "confidence_note": "Date from the file's time (time zone not known)."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "log-20261126-com-facebook-orca-t3-758-broken",
+  "package": "com.facebook.orca",
+  "app_version": null,
+  "megler": "0.1.0.758",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 81 s: Crash (status -1).",
+  "date": "2026-11-26",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app has ended (status -1)"
+  ]
+}

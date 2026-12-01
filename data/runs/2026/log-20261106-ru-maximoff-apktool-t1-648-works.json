@@ -1,0 +1,27 @@
+{
+  "id": "log-20261106-ru-maximoff-apktool-t1-648-works",
+  "package": "ru.maximoff.apktool",
+  "app_version": null,
+  "megler": "0.1.0.648",
+  "device": "Unknown 1 GB phone",
+  "tier": "T1",
+  "os_build": "10.0.15063.297",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 2 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-06",
+  "source": "log",
+  "status_confidence": "low",
+  "status_rule": "W1",
+  "evidence": [
+    "2 min on screen (this Megler did not count pictures yet)",
+    "app: suspending"
+  ],
+  "confidence": {
+    "date": "approximate",
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "Date from the file's time (time zone not known); a 1 GB phone by Windows' 390 MB limit for apps."
+}

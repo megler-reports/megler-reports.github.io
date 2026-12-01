@@ -1,0 +1,21 @@
+{
+  "id": "log-20261109-deezer-android-app-t3-679-works",
+  "package": "deezer.android.app",
+  "app_version": null,
+  "megler": "0.1.0.679",
+  "device": "Acer Jade Primo",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 27 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-09",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "66541 pictures shown in 27 min",
+    "app: suspending"
+  ]
+}

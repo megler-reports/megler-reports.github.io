@@ -1,0 +1,26 @@
+{
+  "id": "log-20261108-gr-vendora-app-t3-673-works",
+  "package": "gr.vendora.app",
+  "app_version": null,
+  "megler": "0.1.0.673",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 3 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-08",
+  "source": "log",
+  "status_confidence": "low",
+  "status_rule": "W1",
+  "evidence": [
+    "3 min on screen (this Megler did not count pictures yet)",
+    "app: suspending"
+  ],
+  "confidence": {
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "The phone named by the other logs saved with it."
+}

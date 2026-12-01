@@ -1,0 +1,26 @@
+{
+  "id": "log-20261106-com-apple-android-music-t1-648-broken",
+  "package": "com.apple.android.music",
+  "app_version": null,
+  "megler": "0.1.0.648",
+  "device": "Unknown 1 GB phone",
+  "tier": "T1",
+  "os_build": "10.0.15063.297",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 28 s: Uncaught android.view.InflateException in ub.d.onCreateView.",
+  "date": "2026-11-06",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught android.view.InflateException: Binary XML file res/layout/whats_new_layout.xml line #38: Error inflating class... (in ub.d.onCreateView)"
+  ],
+  "confidence": {
+    "date": "approximate",
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "Date from the file's time (time zone not known); a 1 GB phone by Windows' 390 MB limit for apps."
+}

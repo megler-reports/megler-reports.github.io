@@ -1,0 +1,21 @@
+{
+  "id": "log-20261118-org-thunderdog-challegram-t4-734-works",
+  "package": "org.thunderdog.challegram",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 80 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-18",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "877 pictures shown in 80 s",
+    "app: suspending"
+  ]
+}

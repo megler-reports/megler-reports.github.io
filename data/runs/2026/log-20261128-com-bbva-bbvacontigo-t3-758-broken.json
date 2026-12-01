@@ -1,0 +1,20 @@
+{
+  "id": "log-20261128-com-bbva-bbvacontigo-t3-758-broken",
+  "package": "com.bbva.bbvacontigo",
+  "app_version": null,
+  "megler": "0.1.0.758",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 6 s: Access violation at libtaz_full.5.15.0.31.so+0xce602.",
+  "date": "2026-11-28",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) at libtaz_full.5.15.0.31.so+0xce602"
+  ]
+}

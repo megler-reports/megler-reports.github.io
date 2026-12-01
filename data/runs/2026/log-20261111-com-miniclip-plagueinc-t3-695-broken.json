@@ -1,0 +1,20 @@
+{
+  "id": "log-20261111-com-miniclip-plagueinc-t3-695-broken",
+  "package": "com.miniclip.plagueinc",
+  "app_version": null,
+  "megler": "0.1.0.695",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 6 s: Illegal instruction at libPlagueIncAndroidNative.so+0x612e04.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: illegal instruction (code 0xc000001d) at libPlagueIncAndroidNative.so+0x612e04"
+  ]
+}

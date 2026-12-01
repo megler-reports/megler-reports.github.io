@@ -1,0 +1,29 @@
+{
+  "id": "log-20261112-com-king-candycrushsaga-t4-695-works",
+  "package": "com.king.candycrushsaga",
+  "app_version": null,
+  "megler": "0.1.0.695",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "fps": {
+    "min": 11,
+    "max": 29
+  },
+  "notes": "Ran 21 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-12",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "25410 pictures shown in 21 min",
+    "app: suspending"
+  ],
+  "confidence": {
+    "fps": "approximate"
+  },
+  "confidence_note": "Fps from Megler's counts of pictures shown every ~5 s (10th-90th percentile)."
+}

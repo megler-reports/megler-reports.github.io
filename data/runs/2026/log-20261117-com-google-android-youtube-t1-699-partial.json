@@ -1,0 +1,24 @@
+{
+  "id": "log-20261117-com-google-android-youtube-t1-699-partial",
+  "package": "com.google.android.youtube",
+  "app_version": null,
+  "megler": "0.1.0.699",
+  "device": "Unknown 1 GB phone",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "partial",
+  "notes": "Ran 5 min, then crashed: Uncaught agej in agei.a.",
+  "date": "2026-11-17",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "P1",
+  "evidence": [
+    "the app stopped because nothing caught agej: java.lang.NullPointerException: Attempt to invoke virtual method... (in agei.a)"
+  ],
+  "confidence": {
+    "device": "inferred"
+  },
+  "confidence_note": "The model string says RM-938 but the phone has the memory of a 1 GB phone."
+}

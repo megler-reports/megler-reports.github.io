@@ -1,0 +1,21 @@
+{
+  "id": "log-20261111-com-josepimentel-himnario-t1-678-works",
+  "package": "com.josepimentel.himnario",
+  "app_version": null,
+  "megler": "0.1.0.678",
+  "device": "Lumia 640",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 79 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "519 pictures shown in 79 s",
+    "app: suspending"
+  ]
+}

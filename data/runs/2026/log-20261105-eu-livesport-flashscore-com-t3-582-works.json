@@ -1,0 +1,26 @@
+{
+  "id": "log-20261105-eu-livesport-flashscore-com-t3-582-works",
+  "package": "eu.livesport.FlashScore_com",
+  "app_version": null,
+  "megler": "0.1.0.582",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 3 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-05",
+  "source": "log",
+  "status_confidence": "low",
+  "status_rule": "W1",
+  "evidence": [
+    "3 min on screen (this Megler did not count pictures yet)",
+    "app: suspending"
+  ],
+  "confidence": {
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "The phone named by the other logs saved with it."
+}

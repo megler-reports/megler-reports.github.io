@@ -1,0 +1,20 @@
+{
+  "id": "log-20261110-com-notdoppler-earntodierogue-t3-690-broken",
+  "package": "com.notdoppler.earntodierogue",
+  "app_version": null,
+  "megler": "0.1.0.690",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 4 s: Access violation executing (the log names no module).",
+  "date": "2026-11-10",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) executing (the log names no module)"
+  ]
+}

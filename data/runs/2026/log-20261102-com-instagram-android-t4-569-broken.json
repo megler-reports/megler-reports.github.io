@@ -1,0 +1,25 @@
+{
+  "id": "log-20261102-com-instagram-android-t4-569-broken",
+  "package": "com.instagram.android",
+  "app_version": null,
+  "megler": "0.1.0.569",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 30 s: Access violation writing at CoreUIComponents.dll+0xd4346.",
+  "date": "2026-11-02",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) writing at CoreUIComponents.dll+0xd4346"
+  ],
+  "confidence": {
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "The phone named by the other logs saved with it."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "log-20261108-com-tuya-smartlife-t3-673-broken",
+  "package": "com.tuya.smartlife",
+  "app_version": null,
+  "megler": "0.1.0.673",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 10 s: Access violation at Megler.exe+0x30428.",
+  "date": "2026-11-08",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) at Megler.exe+0x30428"
+  ],
+  "confidence": {
+    "date": "approximate",
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "The run was some time before the logs were collected; time zone not known; the phone told by its screen (pixels and dpi); this Megler did not name the phone."
+}

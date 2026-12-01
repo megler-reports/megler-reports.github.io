@@ -1,0 +1,20 @@
+{
+  "id": "log-20261118-com-hecorat-screenrecorder-free-t3-734-external",
+  "package": "com.hecorat.screenrecorder.free",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "external",
+  "notes": "Stopped in the app's own protection: Access violation writing at libpairipcore.so+0x2be20.",
+  "date": "2026-11-18",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "X1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) writing at libpairipcore.so+0x2be20"
+  ]
+}

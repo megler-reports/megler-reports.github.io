@@ -1,0 +1,27 @@
+{
+  "id": "log-20261110-com-google-android-gm-t4-576-works",
+  "package": "com.google.android.gm",
+  "app_version": null,
+  "megler": "0.1.0.576",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 81 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-10",
+  "source": "log",
+  "status_confidence": "low",
+  "status_rule": "W1",
+  "evidence": [
+    "81 s on screen (this Megler did not count pictures yet)",
+    "app: suspending"
+  ],
+  "confidence": {
+    "date": "approximate",
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "The run was some time before the logs were collected; time zone not known; the phone named by the other logs saved with it."
+}

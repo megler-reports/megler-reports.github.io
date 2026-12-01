@@ -1,0 +1,20 @@
+{
+  "id": "log-20261125-com-idamob-tinkoff-android-t4-799-broken",
+  "package": "com.idamob.tinkoff.android",
+  "app_version": null,
+  "megler": "0.1.0.799",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 48 s: Access violation at libi.so+0x13cf98.",
+  "date": "2026-11-25",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) at libi.so+0x13cf98"
+  ]
+}

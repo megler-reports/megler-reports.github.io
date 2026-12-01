@@ -1,0 +1,21 @@
+{
+  "id": "log-20261114-ru-yota-android-t4-699-works",
+  "package": "ru.yota.android",
+  "app_version": null,
+  "megler": "0.1.0.699",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 2 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-14",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "1093 pictures shown in 2 min",
+    "app: suspending"
+  ]
+}

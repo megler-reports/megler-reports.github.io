@@ -1,0 +1,21 @@
+{
+  "id": "log-20261129-com-google-android-youtube-t3-758-works",
+  "package": "com.google.android.youtube",
+  "app_version": null,
+  "megler": "0.1.0.758",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 22 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-29",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "37815 pictures shown in 22 min",
+    "app: suspending"
+  ]
+}

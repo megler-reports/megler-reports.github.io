@@ -1,0 +1,20 @@
+{
+  "id": "log-20261113-org-thoughtcrime-securesms-t3-696-broken",
+  "package": "org.thoughtcrime.securesms",
+  "app_version": null,
+  "megler": "0.1.0.696",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 6 s: Uncaught org.thoughtcrime.securesms.database.SqlCipherErrorHandler$DatabaseCorruptedError_NormalCheckFailsCipherCheckPasses in org.thoughtcrime.securesms.database.SqlCipherErrorHandler.onCorruption.",
+  "date": "2026-11-13",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught org.thoughtcrime.securesms.database.SqlCipherErrorHandler$DatabaseCorruptedError_NormalCheckFailsCipherCheckPasses (in org.thoughtcrime.securesms.database.SqlCipherErrorHandler.onCorruption)"
+  ]
+}

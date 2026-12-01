@@ -1,0 +1,21 @@
+{
+  "id": "log-20261116-com-spotify-music-t4-722-works",
+  "package": "com.spotify.music",
+  "app_version": null,
+  "megler": "0.1.0.722",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 10 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-16",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "6018 pictures shown in 10 min",
+    "app: suspending"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "log-20261111-app-bible-lite-offline-t1-678-broken",
+  "package": "app.bible.lite.offline",
+  "app_version": null,
+  "megler": "0.1.0.678",
+  "device": "Lumia 640",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 9 s: Uncaught java.lang.NoClassDefFoundError in com.google.android.gms.net.PlayServicesCronetProvider.createBuilder.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.NoClassDefFoundError: org/chromium/net/ICronetEngineBuilder (needed by... (in com.google.android.gms.net.PlayServicesCronetProvider.createBuilder)"
+  ]
+}

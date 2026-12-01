@@ -1,0 +1,20 @@
+{
+  "id": "log-20261113-com-microsoft-skydrive-t3-695-broken",
+  "package": "com.microsoft.skydrive",
+  "app_version": null,
+  "megler": "0.1.0.695",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 4 s: The app's native code called abort().",
+  "date": "2026-11-13",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app has ended (status 134): abort()"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "log-20261118-com-gamma-scan-t4-734-partial",
+  "package": "com.gamma.scan",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "partial",
+  "notes": "Not responding: Megler's window stopped answering 8 time(s), up to 10 s.",
+  "date": "2026-11-18",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "P3",
+  "evidence": [
+    "ui: the UI thread has not answered for 10000 ms"
+  ]
+}

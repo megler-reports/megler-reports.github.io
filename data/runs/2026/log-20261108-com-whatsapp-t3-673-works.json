@@ -1,0 +1,27 @@
+{
+  "id": "log-20261108-com-whatsapp-t3-673-works",
+  "package": "com.whatsapp",
+  "app_version": null,
+  "megler": "0.1.0.673",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 68 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-08",
+  "source": "log",
+  "status_confidence": "low",
+  "status_rule": "W1",
+  "evidence": [
+    "68 s on screen (this Megler did not count pictures yet)",
+    "app: suspending"
+  ],
+  "confidence": {
+    "date": "approximate",
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "The run was some time before the logs were collected; time zone not known; the phone told by its screen (pixels and dpi); this Megler did not name the phone."
+}

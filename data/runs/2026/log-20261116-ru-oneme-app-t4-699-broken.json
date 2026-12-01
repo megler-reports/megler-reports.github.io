@@ -1,0 +1,24 @@
+{
+  "id": "log-20261116-ru-oneme-app-t4-699-broken",
+  "package": "ru.oneme.app",
+  "app_version": null,
+  "megler": "0.1.0.699",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 32 s: Access violation writing at Megler.exe+0x9d424.",
+  "date": "2026-11-16",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) writing at Megler.exe+0x9d424"
+  ],
+  "confidence": {
+    "device": "inferred"
+  },
+  "confidence_note": "The maker in the model string is changed; the memory is the Elite x3's."
+}

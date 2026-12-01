@@ -1,0 +1,21 @@
+{
+  "id": "log-20261121-com-android-vending-t1-734-works",
+  "package": "com.android.vending",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "Lumia 650",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 20 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-21",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "203 pictures shown in 20 min",
+    "app: suspending"
+  ]
+}

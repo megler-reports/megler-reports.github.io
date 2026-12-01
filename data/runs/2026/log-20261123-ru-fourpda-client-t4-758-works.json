@@ -1,0 +1,25 @@
+{
+  "id": "log-20261123-ru-fourpda-client-t4-758-works",
+  "package": "ru.fourpda.client",
+  "app_version": null,
+  "megler": "0.1.0.758",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 3 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-23",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "3131 pictures shown in 3 min",
+    "app: suspending"
+  ],
+  "confidence": {
+    "device": "inferred"
+  },
+  "confidence_note": "The maker in the model string is changed; the memory is the Elite x3's."
+}

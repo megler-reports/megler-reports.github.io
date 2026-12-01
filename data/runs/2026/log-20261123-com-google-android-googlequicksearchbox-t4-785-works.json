@@ -1,0 +1,21 @@
+{
+  "id": "log-20261123-com-google-android-googlequicksearchbox-t4-785-works",
+  "package": "com.google.android.googlequicksearchbox",
+  "app_version": null,
+  "megler": "0.1.0.785",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 3 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-23",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "353 pictures shown in 3 min",
+    "app: suspending"
+  ]
+}

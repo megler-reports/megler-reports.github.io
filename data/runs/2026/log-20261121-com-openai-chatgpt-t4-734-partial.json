@@ -1,0 +1,20 @@
+{
+  "id": "log-20261121-com-openai-chatgpt-t4-734-partial",
+  "package": "com.openai.chatgpt",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "partial",
+  "notes": "Ran 17 min, then crashed: Uncaught java.lang.NullPointerException in ns3.g.",
+  "date": "2026-11-21",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "P1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.NullPointerException: Attempt to invoke virtual method... (in ns3.g)"
+  ]
+}

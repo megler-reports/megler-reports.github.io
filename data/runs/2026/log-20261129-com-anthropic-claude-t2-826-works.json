@@ -1,0 +1,21 @@
+{
+  "id": "log-20261129-com-anthropic-claude-t2-826-works",
+  "package": "com.anthropic.claude",
+  "app_version": null,
+  "megler": "0.1.0.826",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 79 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-29",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "3694 pictures shown in 79 s",
+    "app: suspending"
+  ]
+}

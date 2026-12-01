@@ -1,0 +1,20 @@
+{
+  "id": "log-20261118-com-bbva-bbvacontigo-t3-734-broken",
+  "package": "com.bbva.bbvacontigo",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 8 s: Illegal instruction at libtaz_full.5.12.0.20.so+0xbf3de.",
+  "date": "2026-11-18",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: illegal instruction (code 0xc000001d) at libtaz_full.5.12.0.20.so+0xbf3de"
+  ]
+}

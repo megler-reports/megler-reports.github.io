@@ -1,0 +1,20 @@
+{
+  "id": "log-20261121-com-google-android-gm-t4-734-partial",
+  "package": "com.google.android.gm",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "partial",
+  "notes": "Ran 3 min, then crashed: Access violation at libGLESv2.dll+0x8c706.",
+  "date": "2026-11-21",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "P1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) at libGLESv2.dll+0x8c706"
+  ]
+}

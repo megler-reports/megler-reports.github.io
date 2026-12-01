@@ -1,0 +1,20 @@
+{
+  "id": "log-20261111-mx-daro-himnario-t1-678-broken",
+  "package": "mx.daro.himnario",
+  "app_version": null,
+  "megler": "0.1.0.678",
+  "device": "Lumia 640",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 8 s: Uncaught android.view.InflateException in yf1.onCreateView.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught android.view.InflateException: Binary XML file res/43.xml line #88: Error inflating class... (in yf1.onCreateView)"
+  ]
+}

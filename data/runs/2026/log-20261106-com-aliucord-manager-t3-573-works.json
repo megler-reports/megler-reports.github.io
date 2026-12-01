@@ -1,0 +1,27 @@
+{
+  "id": "log-20261106-com-aliucord-manager-t3-573-works",
+  "package": "com.aliucord.manager",
+  "app_version": null,
+  "megler": "0.1.0.573",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 18 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-06",
+  "source": "log",
+  "status_confidence": "low",
+  "status_rule": "W1",
+  "evidence": [
+    "18 min on screen (this Megler did not count pictures yet)",
+    "app: suspending"
+  ],
+  "confidence": {
+    "date": "approximate",
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "The run was some time before the logs were collected; time zone not known; the phone named by the other logs saved with it."
+}

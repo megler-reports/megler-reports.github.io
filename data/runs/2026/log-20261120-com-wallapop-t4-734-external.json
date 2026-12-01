@@ -1,0 +1,20 @@
+{
+  "id": "log-20261120-com-wallapop-t4-734-external",
+  "package": "com.wallapop",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "external",
+  "notes": "Stopped in the app's own protection: Access violation at libpairipcore.so+0x770a8.",
+  "date": "2026-11-20",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "X1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) at libpairipcore.so+0x770a8"
+  ]
+}

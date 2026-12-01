@@ -1,0 +1,21 @@
+{
+  "id": "log-20261119-com-ghisler-android-totalcommander-t1-699-works",
+  "package": "com.ghisler.android.TotalCommander",
+  "app_version": null,
+  "megler": "0.1.0.699",
+  "device": "Lumia 650",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 77 s on screen without a crash; ended by itself (status 0).",
+  "date": "2026-11-19",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "153 pictures shown in 77 s",
+    "app: exiting"
+  ]
+}

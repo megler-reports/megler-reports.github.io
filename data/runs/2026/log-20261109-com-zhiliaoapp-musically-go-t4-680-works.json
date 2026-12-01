@@ -1,0 +1,21 @@
+{
+  "id": "log-20261109-com-zhiliaoapp-musically-go-t4-680-works",
+  "package": "com.zhiliaoapp.musically.go",
+  "app_version": null,
+  "megler": "0.1.0.680",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 10 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-09",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "16824 pictures shown in 10 min",
+    "app: suspending"
+  ]
+}

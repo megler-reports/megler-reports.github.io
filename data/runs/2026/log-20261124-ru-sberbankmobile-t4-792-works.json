@@ -1,0 +1,21 @@
+{
+  "id": "log-20261124-ru-sberbankmobile-t4-792-works",
+  "package": "ru.sberbankmobile",
+  "app_version": null,
+  "megler": "0.1.0.792",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 3 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-24",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "594 pictures shown in 3 min",
+    "app: suspending"
+  ]
+}

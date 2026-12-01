@@ -1,0 +1,20 @@
+{
+  "id": "log-20261125-com-gamma-scan-t4-798-caveats",
+  "package": "com.gamma.scan",
+  "app_version": null,
+  "megler": "0.1.0.798",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "caveats",
+  "notes": "Ran 77 s, but not responding at times: Megler's window stopped answering 8 time(s), up to 5 s.",
+  "date": "2026-11-25",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "C1",
+  "evidence": [
+    "ui: the UI thread has not answered for 5141 ms"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "log-20261125-com-avito-android-t4-799-broken",
+  "package": "com.avito.android",
+  "app_version": null,
+  "megler": "0.1.0.799",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 46 s: Access violation writing (the log names no module).",
+  "date": "2026-11-25",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) writing (the log names no module)"
+  ]
+}

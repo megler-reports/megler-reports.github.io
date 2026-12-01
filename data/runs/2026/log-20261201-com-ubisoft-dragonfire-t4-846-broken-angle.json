@@ -1,0 +1,29 @@
+{
+  "id": "log-20261201-com-ubisoft-dragonfire-t4-846-broken-angle",
+  "package": "com.ubisoft.dragonfire",
+  "app_version": null,
+  "megler": "0.1.0.846",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "fps": {
+    "min": 8,
+    "max": 13
+  },
+  "notes": "Crashed after 2 min: Illegal instruction at libwebviewchromium.so+0x1f4c35a.",
+  "date": "2026-12-01",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: illegal instruction (code 0xc000001d) at libwebviewchromium.so+0x1f4c35a"
+  ],
+  "confidence": {
+    "fps": "approximate",
+    "date": "approximate"
+  },
+  "confidence_note": "Fps from Megler's counts of pictures shown every ~5 s (10th-90th percentile); date from the file's time when the logs were pulled."
+}

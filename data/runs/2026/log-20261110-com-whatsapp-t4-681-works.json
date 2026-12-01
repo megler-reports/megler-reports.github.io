@@ -1,0 +1,21 @@
+{
+  "id": "log-20261110-com-whatsapp-t4-681-works",
+  "package": "com.whatsapp",
+  "app_version": null,
+  "megler": "0.1.0.681",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 4 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-10",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "409 pictures shown in 4 min",
+    "app: suspending"
+  ]
+}

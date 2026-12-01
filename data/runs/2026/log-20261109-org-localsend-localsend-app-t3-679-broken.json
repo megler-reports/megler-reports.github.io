@@ -1,0 +1,20 @@
+{
+  "id": "log-20261109-org-localsend-localsend-app-t3-679-broken",
+  "package": "org.localsend.localsend_app",
+  "app_version": null,
+  "megler": "0.1.0.679",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 8 s: Access violation writing at Megler.exe+0x1e5e.",
+  "date": "2026-11-09",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) writing at Megler.exe+0x1e5e"
+  ]
+}

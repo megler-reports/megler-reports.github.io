@@ -1,0 +1,29 @@
+{
+  "id": "log-20261111-com-mediocre-smashhit-t3-695-works",
+  "package": "com.mediocre.smashhit",
+  "app_version": null,
+  "megler": "0.1.0.695",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "fps": {
+    "min": 44,
+    "max": 58
+  },
+  "notes": "Ran 2 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "5545 pictures shown in 2 min",
+    "app: suspending"
+  ],
+  "confidence": {
+    "fps": "approximate"
+  },
+  "confidence_note": "Fps from Megler's counts of pictures shown every ~5 s (10th-90th percentile)."
+}

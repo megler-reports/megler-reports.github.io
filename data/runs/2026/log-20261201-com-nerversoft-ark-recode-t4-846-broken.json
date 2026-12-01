@@ -1,0 +1,24 @@
+{
+  "id": "log-20261201-com-nerversoft-ark-recode-t4-846-broken",
+  "package": "com.nerversoft.ark.recode",
+  "app_version": null,
+  "megler": "0.1.0.846",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 13 s: The app's native code called abort().",
+  "date": "2026-12-01",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app has ended (status 134): abort()"
+  ],
+  "confidence": {
+    "date": "approximate"
+  },
+  "confidence_note": "Date from the file's time when the logs were pulled."
+}

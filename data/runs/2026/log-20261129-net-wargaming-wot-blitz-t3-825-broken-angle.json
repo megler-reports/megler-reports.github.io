@@ -1,0 +1,24 @@
+{
+  "id": "log-20261129-net-wargaming-wot-blitz-t3-825-broken-angle",
+  "package": "net.wargaming.wot.blitz",
+  "app_version": null,
+  "megler": "0.1.0.825",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "notes": "Crashed after 17 s: Uncaught java.util.ConcurrentModificationException in java.util.ArrayList$Itr.next.",
+  "date": "2026-11-29",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.util.ConcurrentModificationException (in java.util.ArrayList$Itr.next)"
+  ],
+  "confidence": {
+    "date": "approximate"
+  },
+  "confidence_note": "The run was some time before the logs were collected; time zone not known."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "log-20261125-com-android-chrome-t4-799-works",
+  "package": "com.android.chrome",
+  "app_version": null,
+  "megler": "0.1.0.799",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 8 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-25",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "1523 pictures shown in 8 min",
+    "app: suspending"
+  ]
+}

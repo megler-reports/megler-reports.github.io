@@ -1,0 +1,20 @@
+{
+  "id": "log-20261130-com-gameloft-android-anmp-glofta9dm-t4-836-broken-mesa",
+  "package": "com.gameloft.android.ANMP.GloftA9DM",
+  "app_version": null,
+  "megler": "0.1.0.836",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "notes": "Crashed after 8 s: Access violation writing at Megler.exe+0x4bb8c.",
+  "date": "2026-11-30",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) writing at Megler.exe+0x4bb8c"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "log-20261111-ru-vtb24-mobilebanking-android-t3-669-broken",
+  "package": "ru.vtb24.mobilebanking.android",
+  "app_version": null,
+  "megler": "0.1.0.669",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 18 s: Uncaught java.lang.NullPointerException in ru.vtb.a.bg11.handleTag.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.NullPointerException: Attempt to invoke interface method... (in ru.vtb.a.bg11.handleTag)"
+  ],
+  "confidence": {
+    "date": "approximate",
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "Date from the file's time (time zone not known); the phone named by the other logs saved with it."
+}

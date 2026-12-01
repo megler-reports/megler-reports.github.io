@@ -1,0 +1,20 @@
+{
+  "id": "log-20261110-com-instagram-android-t4-681-broken",
+  "package": "com.instagram.android",
+  "app_version": null,
+  "megler": "0.1.0.681",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 3 min: Uncaught java.lang.NullPointerException in X.01vM.F8i.",
+  "date": "2026-11-10",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.NullPointerException: null cannot be cast to non-null type android.os.IBinder (in X.01vM.F8i)"
+  ]
+}

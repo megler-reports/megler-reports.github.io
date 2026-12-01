@@ -1,0 +1,25 @@
+{
+  "id": "log-20261116-com-google-android-gm-t1-699-broken",
+  "package": "com.google.android.gm",
+  "app_version": null,
+  "megler": "0.1.0.699",
+  "device": "Unknown 1 GB phone",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "The log stops after 63 s, just after Windows said it was over its memory limit (probably ended for memory).",
+  "date": "2026-11-16",
+  "source": "log",
+  "status_confidence": "low",
+  "status_rule": "B2",
+  "evidence": [
+    "memory: Windows counts the app's use as over its limit now",
+    "(the log stops here)"
+  ],
+  "confidence": {
+    "device": "inferred"
+  },
+  "confidence_note": "The model string says RM-938 but the phone has the memory of a 1 GB phone."
+}

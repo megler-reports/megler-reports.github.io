@@ -1,0 +1,21 @@
+{
+  "id": "log-20261119-com-gamma-scan-t4-735-works",
+  "package": "com.gamma.scan",
+  "app_version": null,
+  "megler": "0.1.0.735",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 85 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-19",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "3566 pictures shown in 85 s",
+    "app: suspending"
+  ]
+}

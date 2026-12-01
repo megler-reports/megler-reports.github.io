@@ -1,0 +1,21 @@
+{
+  "id": "log-20261129-com-here-app-maps-t4-811-works-angle",
+  "package": "com.here.app.maps",
+  "app_version": null,
+  "megler": "0.1.0.811",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "notes": "Ran 6 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-29",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "1922 pictures shown in 6 min",
+    "app: suspending"
+  ]
+}

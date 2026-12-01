@@ -1,0 +1,20 @@
+{
+  "id": "log-20261113-org-telegram-messenger-web-t3-696-partial",
+  "package": "org.telegram.messenger.web",
+  "app_version": null,
+  "megler": "0.1.0.696",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.547",
+  "arch": "arm",
+  "graphics": null,
+  "status": "partial",
+  "notes": "Ran 4 min, then crashed: Uncaught java.lang.IllegalStateException in androidx.recyclerview.widget.RecyclerView.l.",
+  "date": "2026-11-13",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "P1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.IllegalStateException: Cannot call this method while RecyclerView is computing a layout or scrolling... (in androidx.recyclerview.widget.RecyclerView.l)"
+  ]
+}

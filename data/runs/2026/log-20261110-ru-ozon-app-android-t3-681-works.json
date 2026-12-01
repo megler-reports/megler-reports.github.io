@@ -1,0 +1,25 @@
+{
+  "id": "log-20261110-ru-ozon-app-android-t3-681-works",
+  "package": "ru.ozon.app.android",
+  "app_version": null,
+  "megler": "0.1.0.681",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 88 s on screen without a crash; ended by itself (status 0).",
+  "date": "2026-11-10",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "1249 pictures shown in 88 s",
+    "app: exiting"
+  ],
+  "confidence": {
+    "date": "approximate"
+  },
+  "confidence_note": "The run was some time before the logs were collected; time zone not known."
+}

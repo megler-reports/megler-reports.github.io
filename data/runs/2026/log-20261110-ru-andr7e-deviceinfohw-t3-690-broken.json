@@ -1,0 +1,20 @@
+{
+  "id": "log-20261110-ru-andr7e-deviceinfohw-t3-690-broken",
+  "package": "ru.andr7e.deviceinfohw",
+  "app_version": null,
+  "megler": "0.1.0.690",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 7 s: Uncaught java.lang.NullPointerException in b1.J.g.",
+  "date": "2026-11-10",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.NullPointerException: Attempt to invoke virtual method 'android/net/Uri.getAuthority()Ljava/lang/String;' on a... (in b1.J.g)"
+  ]
+}

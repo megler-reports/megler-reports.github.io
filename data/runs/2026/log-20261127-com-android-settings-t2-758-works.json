@@ -1,0 +1,21 @@
+{
+  "id": "log-20261127-com-android-settings-t2-758-works",
+  "package": "com.android.settings",
+  "app_version": null,
+  "megler": "0.1.0.758",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 76 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-27",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "678 pictures shown in 76 s",
+    "app: suspending"
+  ]
+}

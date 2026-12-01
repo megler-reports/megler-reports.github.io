@@ -1,0 +1,25 @@
+{
+  "id": "log-20261121-ru-oneme-app-t4-734-works",
+  "package": "ru.oneme.app",
+  "app_version": null,
+  "megler": "0.1.0.734",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 84 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-21",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "549 pictures shown in 84 s",
+    "app: suspending"
+  ],
+  "confidence": {
+    "device": "inferred"
+  },
+  "confidence_note": "The maker in the model string is changed; the memory is the Elite x3's."
+}

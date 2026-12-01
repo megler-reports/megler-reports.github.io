@@ -1,0 +1,21 @@
+{
+  "id": "log-20261111-com-notdoppler-earntodielite-t3-695-works",
+  "package": "com.notdoppler.earntodielite",
+  "app_version": null,
+  "megler": "0.1.0.695",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 87 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "4072 pictures shown in 87 s",
+    "app: suspending"
+  ]
+}

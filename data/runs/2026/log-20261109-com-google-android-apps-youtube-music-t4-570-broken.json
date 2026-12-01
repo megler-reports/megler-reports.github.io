@@ -1,0 +1,26 @@
+{
+  "id": "log-20261109-com-google-android-apps-youtube-music-t4-570-broken",
+  "package": "com.google.android.apps.youtube.music",
+  "app_version": null,
+  "megler": "0.1.0.570",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 5 s: Uncaught android.view.InflateException in com.google.android.apps.youtube.music.activities.MusicActivity.onCreate.",
+  "date": "2026-11-09",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught android.view.InflateException: Binary XML file res/9mb.xml line #434: Attempt to invoke virtual method... (in com.google.android.apps.youtube.music.activities.MusicActivity.onCreate)"
+  ],
+  "confidence": {
+    "date": "approximate",
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "The run was some time before the logs were collected; time zone not known; the phone named by the other logs saved with it."
+}

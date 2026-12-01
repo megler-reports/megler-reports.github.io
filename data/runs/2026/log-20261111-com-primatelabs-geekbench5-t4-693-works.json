@@ -1,0 +1,21 @@
+{
+  "id": "log-20261111-com-primatelabs-geekbench5-t4-693-works",
+  "package": "com.primatelabs.geekbench5",
+  "app_version": null,
+  "megler": "0.1.0.693",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 7 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-11",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "260 pictures shown in 7 min",
+    "app: suspending"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "log-20261129-com-apple-android-music-t2-826-broken",
+  "package": "com.apple.android.music",
+  "app_version": null,
+  "megler": "0.1.0.826",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 11 s: Uncaught java.lang.NullPointerException in mc.i0.n.",
+  "date": "2026-11-29",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.NullPointerException: Attempt to invoke virtual method... (in mc.i0.n)"
+  ]
+}

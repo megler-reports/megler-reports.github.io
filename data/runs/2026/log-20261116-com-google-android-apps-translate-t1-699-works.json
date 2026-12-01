@@ -1,0 +1,25 @@
+{
+  "id": "log-20261116-com-google-android-apps-translate-t1-699-works",
+  "package": "com.google.android.apps.translate",
+  "app_version": null,
+  "megler": "0.1.0.699",
+  "device": "Unknown 1 GB phone",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 6 min on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-16",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "6191 pictures shown in 6 min",
+    "app: suspending"
+  ],
+  "confidence": {
+    "device": "inferred"
+  },
+  "confidence_note": "The model string says RM-938 but the phone has the memory of a 1 GB phone."
+}

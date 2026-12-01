@@ -1,0 +1,25 @@
+{
+  "id": "log-20261123-com-transsion-healthlife-t4-758-works",
+  "package": "com.transsion.healthlife",
+  "app_version": null,
+  "megler": "0.1.0.758",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "works",
+  "notes": "Ran 85 s on screen without a crash; then Windows suspended it.",
+  "date": "2026-11-23",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "W1",
+  "evidence": [
+    "1132 pictures shown in 85 s",
+    "app: suspending"
+  ],
+  "confidence": {
+    "device": "inferred"
+  },
+  "confidence_note": "The maker in the model string is changed; the memory is the Elite x3's."
+}

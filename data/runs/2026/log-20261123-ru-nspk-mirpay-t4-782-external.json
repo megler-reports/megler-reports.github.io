@@ -1,0 +1,20 @@
+{
+  "id": "log-20261123-ru-nspk-mirpay-t4-782-external",
+  "package": "ru.nspk.mirpay",
+  "app_version": null,
+  "megler": "0.1.0.782",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "external",
+  "notes": "Stopped in the app's own protection: Uncaught java.lang.ClassNotFoundException in com.ekassir.mirpay.app.ProtectedAppComponentFactory.instantiateActivity.",
+  "date": "2026-11-23",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "X1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.ClassNotFoundException: ru.nspk.mirpay.olcDxABqhyieE (in com.ekassir.mirpay.app.ProtectedAppComponentFactory.instantiateActivity)"
+  ]
+}

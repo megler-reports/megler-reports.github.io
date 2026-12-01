@@ -1,0 +1,31 @@
+{
+  "id": "log-20261108-com-king-candycrushsaga-t3-673-partial",
+  "package": "com.king.candycrushsaga",
+  "app_version": null,
+  "megler": "0.1.0.673",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "partial",
+  "fps": {
+    "min": 2,
+    "max": 26
+  },
+  "notes": "Ran 5 min, then crashed: Access violation at libwebviewchromium.so+0x3879a08.",
+  "date": "2026-11-08",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "P1",
+  "evidence": [
+    "fault: access violation (code 0xc0000005) at libwebviewchromium.so+0x3879a08"
+  ],
+  "confidence": {
+    "fps": "approximate",
+    "date": "approximate",
+    "device": "inferred",
+    "tier": "inferred"
+  },
+  "confidence_note": "Fps from Megler's counts of pictures shown every ~5 s (10th-90th percentile); the run was some time before the logs were collected; time zone not known; the phone told by its screen (pixels and dpi); this Megler did not name the phone."
+}

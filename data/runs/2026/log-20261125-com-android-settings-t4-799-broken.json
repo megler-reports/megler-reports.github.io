@@ -1,0 +1,20 @@
+{
+  "id": "log-20261125-com-android-settings-t4-799-broken",
+  "package": "com.android.settings",
+  "app_version": null,
+  "megler": "0.1.0.799",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "Crashed after 72 s: Uncaught java.lang.AssertionError in com.android.settings.vpn2.ConfigDialogFragment.onResume.",
+  "date": "2026-11-25",
+  "source": "log",
+  "status_confidence": "high",
+  "status_rule": "B1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.AssertionError: 1 (in com.android.settings.vpn2.ConfigDialogFragment.onResume)"
+  ]
+}

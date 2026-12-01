@@ -1,0 +1,24 @@
+{
+  "id": "log-20261117-com-whatsapp-t1-699-partial",
+  "package": "com.whatsapp",
+  "app_version": null,
+  "megler": "0.1.0.699",
+  "device": "Unknown 1 GB phone",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": null,
+  "status": "partial",
+  "notes": "Ran 16 min, then crashed: Uncaught java.lang.NullPointerException in com.google.android.material.slider.Slider.setCustomThumbDrawable$BaseSlider.",
+  "date": "2026-11-17",
+  "source": "log",
+  "status_confidence": "medium",
+  "status_rule": "P1",
+  "evidence": [
+    "the app stopped because nothing caught java.lang.NullPointerException: Attempt to invoke virtual method... (in com.google.android.material.slider.Slider.setCustomThumbDrawable$BaseSlider)"
+  ],
+  "confidence": {
+    "device": "inferred"
+  },
+  "confidence_note": "The model string says RM-938 but the phone has the memory of a 1 GB phone."
+}
