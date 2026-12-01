@@ -78,6 +78,7 @@
         {
           "name": "Lumia 650",
           "codes": [
+            "RM-1150",
             "RM-1152",
             "RM-1154"
           ]
@@ -172,6 +173,7 @@
           "name": "Lumia 950",
           "codes": [
             "RM-1104",
+            "RM-1105",
             "RM-1118"
           ]
         },
@@ -183,7 +185,10 @@
           ]
         },
         {
-          "name": "Acer Jade Primo"
+          "name": "Acer Jade Primo",
+          "codes": [
+            "S58xWWxGEN1"
+          ]
         },
         {
           "name": "VAIO Phone Biz"
