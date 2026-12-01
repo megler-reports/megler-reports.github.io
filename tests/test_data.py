@@ -59,6 +59,22 @@ class CrossFileTest(unittest.TestCase):
         self.assertTrue(has(checked(repo(runs=[run(id=rid, source="lead")])).errors, "report_id"))
         self.assertEqual(checked(repo(runs=[run(id=rid, source=rid)])).errors, [])
 
+    def test_a_run_from_a_log(self):
+        log = dict(id="log-20261130-example-t4-844", source="log", status_confidence="medium", status_rule="W1",
+                   evidence=["app: suspending"])
+        p = checked(repo(runs=[run(**log)]))
+        self.assertEqual((p.errors, p.warnings), ([], []))
+        self.assertTrue(has(checked(repo(runs=[run(**dict(log, source="lead"))])).errors, "source log"))
+        bare = run(**log)
+        del bare["evidence"]
+        self.assertTrue(has(checked(repo(runs=[bare])).errors, "status_confidence, status_rule and evidence"))
+        p = checked(repo(runs=[run(**dict(log, status_confidence="sure"))]))
+        self.assertTrue(p.errors)
+
+    def test_an_unknown_phone_by_memory_is_no_warning(self):
+        p = checked(repo(runs=[run(device="Unknown 1 GB phone", tier="T1")]))
+        self.assertEqual((p.errors, p.warnings), ([], []))
+
     def test_class_and_architecture_agree(self):
         p = checked(repo(runs=[run(arch="arm64")]))
         self.assertTrue(has(p.errors, "arm64 run cannot be in T4"), p.errors)

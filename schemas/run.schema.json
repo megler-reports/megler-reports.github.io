@@ -8,9 +8,9 @@
   "required": ["id", "package", "megler", "device", "tier", "arch", "status", "notes", "date", "source"],
   "properties": {
     "id": {
-      "description": "The file's name without .json: a report's report_id (32 hex characters), or lead-<yyyymmdd>-<words> for a run the Megler developers add by hand.",
+      "description": "The file's name without .json: a report's report_id (32 hex characters), lead-<yyyymmdd>-<words> for a run the Megler developers add by hand, or log-<yyyymmdd>-<words> for a run worked out from a saved Megler log by the log tools.",
       "type": "string",
-      "pattern": "^([0-9a-f]{32}|lead-[0-9]{8}-[a-z0-9]+(-[a-z0-9]+)*)$",
+      "pattern": "^([0-9a-f]{32}|(lead|log)-[0-9]{8}-[a-z0-9]+(-[a-z0-9]+)*)$",
       "maxLength": 96
     },
     "package": {
@@ -97,9 +97,24 @@
       "format": "date"
     },
     "source": {
-      "description": "Where the run comes from: the report's report_id (then equal to id), or lead for the Megler developers' own runs.",
+      "description": "Where the run comes from: the report's report_id (then equal to id), lead for the Megler developers' own runs, or log for a run worked out from a saved Megler log (a phone's Save All Logs, the developers' own pulls) by fixed rules.",
       "type": "string",
-      "pattern": "^(lead|[0-9a-f]{32})$"
+      "pattern": "^(lead|log|[0-9a-f]{32})$"
+    },
+    "status_confidence": {
+      "description": "How sure the status is: high (the log or the developers saw it plainly), medium, low. Runs from logs always have it.",
+      "enum": ["high", "medium", "low"]
+    },
+    "status_rule": {
+      "description": "For a run from a log: the rule that gave the status (README, Runs from saved logs).",
+      "type": "string",
+      "pattern": "^[A-Z][0-9]{1,2}$"
+    },
+    "evidence": {
+      "description": "For a run from a log: Megler's own lines the status rests on, shortened, in English, with nothing personal.",
+      "type": "array",
+      "maxItems": 4,
+      "items": { "type": "string", "minLength": 1, "maxLength": 240 }
     },
     "confidence": {
       "description": "Fields that are not certain, each with how: approximate (close, not exact), inferred (worked out from other facts), unverified (taken as given). A field missing here is as it was reported.",

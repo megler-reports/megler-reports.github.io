@@ -18,6 +18,9 @@ UNTESTED = "untested"
 ORDER = STATUSES + [UNTESTED]
 UNTESTED_RANK = len(STATUSES)
 
+# A phone whose model is not known (or whose model string was changed by hand): its class goes by its memory.
+UNKNOWN_PHONE = re.compile(r"^Unknown [0-9]+ GB phone$")
+
 
 # ---------------------------------------------------------------------------------------------------------------------
 # JSON files
@@ -449,11 +452,15 @@ def check_repo(repo):
         if run["id"] in seen_ids:
             problems.error(rel, "the id is used by %s too" % seen_ids[run["id"]])
         seen_ids[run["id"]] = rel
-        if run["id"].startswith("lead-"):
-            if run["source"] != "lead":
-                problems.error(rel, "a lead-... run has the source lead")
-            elif run["id"][5:13] != run["date"].replace("-", ""):
+        kind = run["id"].split("-", 1)[0] if "-" in run["id"] else None
+        if kind in ("lead", "log"):
+            n = len(kind) + 1
+            if run["source"] != kind:
+                problems.error(rel, "a %s-... run has the source %s" % (kind, kind))
+            elif run["id"][n:n + 8] != run["date"].replace("-", ""):
                 problems.warn(rel, "the id's date is not the run's date")
+            if kind == "log" and ("status_confidence" not in run or "status_rule" not in run or not run.get("evidence")):
+                problems.error(rel, "a run from a log has status_confidence, status_rule and evidence")
         elif run["source"] != run["id"]:
             problems.error(rel, "a report's run has its report_id as both id and source")
         if run["package"] not in by_package:
@@ -464,7 +471,7 @@ def check_repo(repo):
             problems.error(rel, "an %s run cannot be in %s, an %s class" % (run["arch"], run["tier"], tiers[run["tier"]]["arch"]))
         if run["device"] in models and run["tier"] not in models[run["device"]]:
             problems.warn(rel, "%s is listed in %s, the run says %s" % (run["device"], "/".join(models[run["device"]]), run["tier"]))
-        elif run["device"] not in models:
+        elif run["device"] not in models and not UNKNOWN_PHONE.match(run["device"]):
             problems.warn(rel, "the phone %r is not listed in data/devices.json" % run["device"])
         fps = run.get("fps")
         if fps and fps["min"] > fps["max"]:
