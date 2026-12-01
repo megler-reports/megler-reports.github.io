@@ -16,14 +16,27 @@ class LatestRunTest(unittest.TestCase):
         runs = [run("a", megler="0.1.0.844", date="2026-11-01"), run("b", megler="0.1.0.843", date="2026-12-01")]
         self.assertEqual(sitelib.latest_run(runs)["id"], runs[0]["id"])
 
-    def test_on_one_version_the_later_day_wins(self):
-        runs = [run("a", date="2026-11-30", status="works"), run("b", date="2026-12-01", status="broken")]
+    def test_on_one_version_the_problem_found_wins_over_a_later_day(self):
+        runs = [run("a", date="2026-11-30", status="caveats"), run("b", date="2026-12-01", status="works")]
+        self.assertEqual(sitelib.latest_run(runs)["status"], "caveats")
+
+    def test_on_one_version_the_worst_status_wins(self):
+        runs = [run("a", graphics="ANGLE", status="partial"), run("b", graphics="Mesa", status="caveats"),
+                run("c", graphics="Mesa", status="broken"), run("d", status="works")]
         self.assertEqual(sitelib.latest_run(runs)["status"], "broken")
 
-    def test_on_one_version_and_day_the_better_status_wins(self):
-        runs = [run("a", graphics="ANGLE", status="partial"), run("b", graphics="Mesa", status="caveats"),
-                run("c", graphics="Mesa", status="broken")]
-        self.assertEqual(sitelib.latest_run(runs)["status"], "caveats")
+    def test_an_outside_cause_does_not_hide_what_megler_did(self):
+        runs = [run("a", status="external"), run("b", status="works")]
+        self.assertEqual(sitelib.latest_run(runs)["status"], "works")
+        self.assertEqual(sitelib.latest_run([run("a", status="external")])["status"], "external")
+
+    def test_on_one_version_and_status_the_later_day_wins(self):
+        runs = [run("a", date="2026-11-30", status="partial"), run("b", date="2026-12-01", status="partial")]
+        self.assertEqual(sitelib.latest_run(runs)["id"], runs[1]["id"])
+
+    def test_a_newer_version_that_works_replaces_an_older_problem(self):
+        runs = [run("a", megler="0.1.0.843", status="broken"), run("b", megler="0.1.0.844", status="works")]
+        self.assertEqual(sitelib.latest_run(runs)["status"], "works")
 
     def test_the_choice_does_not_depend_on_order(self):
         runs = [run(s, status="works") for s in "abcde"]

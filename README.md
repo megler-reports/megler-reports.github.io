@@ -62,8 +62,12 @@ A run is a fact and is not rewritten later; a newer run is added instead.
 
 ### What a cell shows
 
-The cell of an app in a class is its **latest run** there: the newest Megler version; on the same version the later
-day; on the same version and day the better status (what that version can do).
+The cell of an app in a class is one run there: the newest Megler version; on that version the run that **found the
+most** -- broken over partial over caveats over works, so a quick look that saw nothing wrong never hides a problem
+another user met on the same version (a function that does not work is "caveats" or "partial", not "broken"); a refusal
+outside Megler (external) counts least, as it says nothing of Megler; then the later day. A cell whose status is not
+"works" shows that run's note, so the problem is seen without opening the row. Every run stays in the row's history, and
+the owner's assessment (below) still has the last word.
 
 An **assessment** in `data/apps.json` (`as_of`, `note`, and optionally `status`, `graphics`, `flags`, `settings`,
 `fix`) sums up several runs where the last one alone would mislead. It speaks for the cell only while no run newer

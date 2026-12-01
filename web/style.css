@@ -119,6 +119,7 @@ tr.open .caret { -webkit-transform: rotate(90deg); -ms-transform: rotate(90deg);
 .cell > .chip { display: inline-block; margin-top: 0; }
 .cell .ver { font-family: Consolas, "SFMono-Regular", Menlo, monospace; font-size: 0.75rem; color: var(--muted); }
 .cell .fixwait { font-size: 0.72rem; color: var(--fix); font-weight: 600; }
+.cell .cellnote { display: block; font-size: 0.72rem; color: var(--muted); line-height: 1.25; margin-top: 0.15rem; max-width: 14rem; white-space: normal; }
 .cell .gfx { font-size: 0.72rem; color: var(--muted); }
 
 tr.detail td { background: var(--bg); padding: 0; }

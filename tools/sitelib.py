@@ -501,10 +501,18 @@ def check_repo(repo):
 # ---------------------------------------------------------------------------------------------------------------------
 # The table
 
+# How much a status tells of what a version cannot do, for picking a cell's run among one version's runs: a problem
+# someone found outweighs a run that did not meet it, and a refusal outside Megler (a server, a protection, Play
+# Integrity) outweighs nothing that Megler itself did.
+CELL_WEIGHT = {"broken": 4, "partial": 3, "caveats": 2, "works": 1, "external": 0}
+
+
 def latest_run(runs):
-    """The run a cell shows: the newest Megler version; on the same version the later day; on the same day the better
-    status (what the version can do); then the id, so the choice never depends on file order."""
-    return max(runs, key=lambda r: (version_key(r["megler"]), r["date"], -rank(r["status"]), r["id"]))
+    """The run a cell shows: the newest Megler version; on that version the run that found the most (broken over partial
+    over caveats over works; external last, as it says nothing of Megler), so a quick look that saw nothing wrong never
+    hides a problem another user found on the same version; then the later day; then the id, so the choice never
+    depends on file order."""
+    return max(runs, key=lambda r: (version_key(r["megler"]), CELL_WEIGHT.get(r["status"], 0), r["date"], r["id"]))
 
 
 def history_order(runs):

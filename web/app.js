@@ -301,7 +301,17 @@
     return '<div class="cell">' + chip(cell.status) +
       '<span class="ver">Megler ' + esc(cell.megler) + '</span>' +
       '<span class="gfx">' + esc(graphicsText(cell.graphics)) + marks + '</span>' +
-      (fix ? '<span class="fixwait">' + esc(fix) + '</span>' : '') + '</div>';
+      (fix ? '<span class="fixwait">' + esc(fix) + '</span>' : '') +
+      (cell.status !== 'works' && cell.note ? '<span class="cellnote">' + esc(shortNote(cell.note)) + enMark() + '</span>' : '') +
+      '</div>';
+  }
+
+  // A cell's note, cut at a sentence or 90 characters: the whole of it is in the row.
+  function shortNote(text) {
+    var s = String(text);
+    var dot = s.indexOf('. ');
+    if (dot > 0 && dot < 90) s = s.substring(0, dot + 1);
+    return s.length > 90 ? s.substring(0, 88) + '…' : s;
   }
 
   function noteCard(id, cell) {
