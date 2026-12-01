@@ -235,7 +235,10 @@ class Validator:
                 if passed > 1:
                     out.append("%s: matches more than one of the allowed shapes" % path)
                 else:
-                    out.extend(min(results, key=len))
+                    # Report the shape the value was meant to have: one whose type it has, with the fewest errors.
+                    def wrong_type(errs):
+                        return any(e.startswith(path + ": ") and e.endswith(" is wanted") for e in errs)
+                    out.extend(min(results, key=lambda errs: (wrong_type(errs), len(errs))))
 
 
 _validators = {}

@@ -3,7 +3,8 @@
 
     python tools/build.py              check, then build into site/
     python tools/build.py --check      check only
-    python tools/build.py --strict     warnings fail too (the Pages workflow builds this way)
+    python tools/build.py --strict     warnings fail too (to tidy up by hand; the workflows do not use it, since
+                                       a new run makes an older assessment stale, which is a warning)
     python tools/build.py --format     rewrite data files in the one canonical layout, then check
     python tools/build.py --out DIR    build somewhere else
 
@@ -65,9 +66,10 @@ def css_with_fallbacks(css):
 # The page
 
 def _script_json(value):
-    """JSON for a <script type="application/json"> element: "</" cannot end the element early."""
+    """JSON for a <script type="application/json"> element: "</" cannot end the element early, nor "<!--" change how
+    the parser reads it. Both stay valid JSON: <\\/ and \\u003c."""
     text = json.dumps(value, ensure_ascii=False, separators=(",", ":"))
-    return text.replace("</", "<\\/").replace("<!--", "<\\!--")
+    return text.replace("</", "<\\/").replace("<!--", "\\u003c!--")
 
 
 _DATA_I = re.compile(r'(<([a-z0-9]+)\b[^>]*\bdata-i="([A-Za-z0-9]+)"[^>]*>)(</\2>)')
@@ -146,7 +148,8 @@ def format_files(root):
     return changed
 
 
-def report(problems, strict, out=sys.stdout):
+def report(problems, strict, out=None):
+    out = out or sys.stdout
     for e in problems.errors:
         print("error: " + e, file=out)
     for w in problems.warnings:
