@@ -1,0 +1,250 @@
+{
+  "$schema": "../schemas/devices.schema.json",
+  "tiers": [
+    {
+      "id": "T1",
+      "arch": "arm",
+      "ram_gb": {
+        "min": 1,
+        "max": 1
+      },
+      "socs": [
+        "Snapdragon 200",
+        "Snapdragon 210",
+        "Snapdragon 212",
+        "Snapdragon 400"
+      ],
+      "tech": "ES 2.0",
+      "facts": [
+        {
+          "key": "appMem",
+          "n": 390
+        }
+      ],
+      "models": [
+        {
+          "name": "Lumia 435",
+          "codes": [
+            "RM-1068",
+            "RM-1069",
+            "RM-1070",
+            "RM-1071"
+          ]
+        },
+        {
+          "name": "Lumia 532",
+          "codes": [
+            "RM-1031",
+            "RM-1032",
+            "RM-1034"
+          ]
+        },
+        {
+          "name": "Lumia 535",
+          "codes": [
+            "RM-1089",
+            "RM-1090",
+            "RM-1091",
+            "RM-1092"
+          ]
+        },
+        {
+          "name": "Lumia 550",
+          "codes": [
+            "RM-1127"
+          ]
+        },
+        {
+          "name": "Lumia 640",
+          "codes": [
+            "RM-1072",
+            "RM-1073",
+            "RM-1074",
+            "RM-1075",
+            "RM-1077"
+          ]
+        },
+        {
+          "name": "Lumia 640 XL",
+          "codes": [
+            "RM-1062",
+            "RM-1063",
+            "RM-1064",
+            "RM-1065",
+            "RM-1066",
+            "RM-1067"
+          ]
+        },
+        {
+          "name": "Lumia 650",
+          "codes": [
+            "RM-1152",
+            "RM-1154"
+          ]
+        },
+        {
+          "name": "Lumia 735",
+          "codes": [
+            "RM-1038",
+            "RM-1039",
+            "RM-1040"
+          ]
+        },
+        {
+          "name": "Lumia 830",
+          "codes": [
+            "RM-983",
+            "RM-984",
+            "RM-985"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "arch": "arm",
+      "ram_gb": {
+        "min": 2,
+        "max": 2
+      },
+      "socs": [
+        "Snapdragon 800",
+        "Snapdragon 801",
+        "Snapdragon 617",
+        "Snapdragon 210"
+      ],
+      "tech": "ES 2.0",
+      "facts": [
+        {
+          "key": "appMem",
+          "n": 900
+        }
+      ],
+      "models": [
+        {
+          "name": "Lumia 930",
+          "codes": [
+            "RM-1045"
+          ]
+        },
+        {
+          "name": "Lumia Icon",
+          "codes": [
+            "RM-927"
+          ]
+        },
+        {
+          "name": "Lumia 1520",
+          "codes": [
+            "RM-937",
+            "RM-938",
+            "RM-940"
+          ]
+        },
+        {
+          "name": "NuAns Neo"
+        },
+        {
+          "name": "Wileyfox Pro"
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "arch": "arm",
+      "ram_gb": {
+        "min": 3,
+        "max": 3
+      },
+      "socs": [
+        "Snapdragon 808",
+        "Snapdragon 810",
+        "Snapdragon 617"
+      ],
+      "tech": "ES 3.0 (ANGLE)",
+      "facts": [
+        {
+          "key": "mesaUntested"
+        }
+      ],
+      "models": [
+        {
+          "name": "Lumia 950",
+          "codes": [
+            "RM-1104",
+            "RM-1118"
+          ]
+        },
+        {
+          "name": "Lumia 950 XL",
+          "codes": [
+            "RM-1085",
+            "RM-1116"
+          ]
+        },
+        {
+          "name": "Acer Jade Primo"
+        },
+        {
+          "name": "VAIO Phone Biz"
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "arch": "arm",
+      "ram_gb": {
+        "min": 4,
+        "max": 4
+      },
+      "socs": [
+        "Snapdragon 820"
+      ],
+      "tech": "ES 3.0 (ANGLE), ES 3.2 (Mesa)",
+      "facts": [
+        {
+          "key": "addr2gb"
+        }
+      ],
+      "models": [
+        {
+          "name": "HP Elite x3"
+        },
+        {
+          "name": "Alcatel Idol 4S"
+        }
+      ]
+    },
+    {
+      "id": "A64",
+      "arch": "arm64",
+      "ram_gb": {
+        "min": 3,
+        "max": 4
+      },
+      "socs": [
+        "Snapdragon 808",
+        "Snapdragon 810",
+        "Snapdragon 820"
+      ],
+      "tech": "arm64-v8a, ES 3.0 (ANGLE)",
+      "facts": [
+        {
+          "key": "no2gb"
+        }
+      ],
+      "models": [
+        {
+          "name": "Lumia 950 XL",
+          "codes": [
+            "RM-1085",
+            "RM-1116"
+          ]
+        }
+      ],
+      "models_note": "15254 arm64",
+      "separate_build": true,
+      "others_hypothetical": true
+    }
+  ]
+}
