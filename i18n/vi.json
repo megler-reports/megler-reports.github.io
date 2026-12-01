@@ -85,5 +85,13 @@
   "enTitle": "Viết bằng tiếng Anh",
   "approx": "ước tính",
   "appVersion": "ứng dụng {v}",
-  "decimal": ","
+  "decimal": ",",
+  "countBest": "Mỗi ứng dụng được tính một lần, theo hạng máy tốt nhất.",
+  "sameName": "trùng tên, khác gói",
+  "confLine": "độ chắc chắn: {c}",
+  "conf": {
+    "high": "cao",
+    "medium": "trung bình",
+    "low": "thấp"
+  }
 }

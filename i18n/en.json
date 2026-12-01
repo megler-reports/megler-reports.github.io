@@ -85,5 +85,13 @@
   "enTitle": "Written in English",
   "approx": "approximate",
   "appVersion": "app {v}",
-  "decimal": "."
+  "decimal": ".",
+  "countBest": "Each app is counted once, by its best class.",
+  "sameName": "same name, other package",
+  "confLine": "certainty: {c}",
+  "conf": {
+    "high": "high",
+    "medium": "medium",
+    "low": "low"
+  }
 }

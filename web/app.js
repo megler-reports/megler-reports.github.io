@@ -324,7 +324,8 @@
       '<td class="mono">' + esc(run.megler) +
       (run.app_version ? '<span class="sub">' + esc(fmt(tr('appVersion'), { v: run.app_version })) + '</span>' : '') + '</td>' +
       '<td>' + esc(run.graphics || '—') + '</td>' +
-      '<td>' + chip(run.status) + '</td>' +
+      '<td>' + chip(run.status) +
+      (run.status_confidence ? '<span class="sub">' + esc(fmt(tr('confLine'), { c: trIn('conf', run.status_confidence) })) + '</span>' : '') + '</td>' +
       '<td class="mono">' + esc(fpsText(run.fps)) + '</td>' +
       '<td>' + esc(run.notes) + enMark() +
       (flags.length ? '<span class="sub">' + esc(tr('flagsLine')) + ': ' + esc(flags.join(', ')) + '</span>' : '') +
@@ -346,9 +347,23 @@
       map(app.history, historyRow).join('') + '</tbody></table></div></div></td></tr>';
   }
 
+  var nameCounts = null;
+  // True when another app in the table carries the same name (one game, two packages).
+  function sameName(app) {
+    if (!nameCounts) {
+      nameCounts = {};
+      forEach(DATA.apps, function (a) {
+        var k = a.name_key || a.name.toLowerCase();
+        nameCounts[k] = (nameCounts[k] || 0) + 1;
+      });
+    }
+    return nameCounts[app.name_key || app.name.toLowerCase()] > 1;
+  }
+
   function rowHtml(app, f) {
     var isOpen = open.hasOwnProperty(app['package']);
     var tags = '<span class="tag">' + esc(app.category === 'game' ? tr('tagGame') : tr('tagApp')) + '</span>' +
+      (sameName(app) ? '<span class="tag dup">' + esc(tr('sameName')) + '</span>' : '') +
       map(app.needs, function (n) { return '<span class="tag">' + esc(needText(n)) + '</span>'; }).join('') +
       map(app.abis || [], function (a) { return '<span class="tag abi">' + esc(a) + '</span>'; }).join('');
     var cells = map(DATA.tiers, function (t) {
@@ -361,17 +376,24 @@
   }
 
   function renderSummary() {
+    // Each app once, by its best tested class, so the chips add up to the apps with a run.
     var counts = {};
     forEach(DATA.apps, function (a) {
+      var best = -1;
       forEach(DATA.tiers, function (t) {
         var c = a.cells[t.id];
-        if (c) counts[c.status] = (counts[c.status] || 0) + 1;
+        if (c) {
+          var r = ORDER.indexOf(c.status);
+          if (r >= 0 && (best < 0 || r < best)) best = r;
+        }
       });
+      if (best >= 0) counts[ORDER[best]] = (counts[ORDER[best]] || 0) + 1;
     });
     var html = '<span class="chip st-untested">' + esc(fmt(tr('countApps'), { n: DATA.apps.length })) + '</span>';
     forEach(ORDER, function (s) {
       if (counts[s]) html += '<span class="chip st-' + s + '"><span class="dot"></span>' + esc(trIn('st', s)) + ': ' + counts[s] + '</span>';
     });
+    html += '<span class="sum-hint">' + esc(tr('countBest')) + '</span>';
     $('summary').innerHTML = html;
   }
 

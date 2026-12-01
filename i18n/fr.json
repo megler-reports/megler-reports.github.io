@@ -85,5 +85,13 @@
   "enTitle": "Rédigé en anglais",
   "approx": "approximatif",
   "appVersion": "appli {v}",
-  "decimal": ","
+  "decimal": ",",
+  "countBest": "Chaque application compte une fois, selon sa meilleure classe.",
+  "sameName": "même nom, autre paquet",
+  "confLine": "certitude : {c}",
+  "conf": {
+    "high": "élevée",
+    "medium": "moyenne",
+    "low": "faible"
+  }
 }

@@ -71,6 +71,7 @@ select, input[type=search] { font: inherit; font-size: 0.92rem; padding: 0.45rem
 
 .summary { display: -ms-flexbox; display: flex; -ms-flex-wrap: wrap; flex-wrap: wrap; }
 .summary .chip { margin: 0 0.5rem 0.5rem 0; }
+.summary .sum-hint { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 0.1rem; }
 .chip { display: inline-block; border-radius: 999px; padding: 0.2rem 0.7rem; font-size: 0.85rem; font-weight: 600; border: 1px solid transparent; white-space: nowrap; }
 .chip .dot { display: inline-block; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: currentColor; margin-right: 0.4rem; vertical-align: 0.05em; }
 .st-works { color: var(--s-works); background: var(--s-works-bg); }
@@ -112,6 +113,7 @@ tr.open .caret { -webkit-transform: rotate(90deg); -ms-transform: rotate(90deg);
 .app-meta { font-size: 0.78rem; color: var(--muted); word-wrap: break-word; }
 .tag { display: inline-block; font-size: 0.7rem; padding: 0.05rem 0.4rem; border-radius: 4px; background: var(--sunken); color: var(--muted); margin: 0.2rem 0.25rem 0 0; }
 .tag.abi { font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+.tag.dup { background: var(--accent-soft); color: var(--accent); }
 .cell { min-width: 9.5rem; }
 .cell > span { display: block; margin-top: 0.2rem; }
 .cell > .chip { display: inline-block; margin-top: 0; }

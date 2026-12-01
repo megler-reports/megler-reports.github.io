@@ -85,5 +85,13 @@
   "enTitle": "以英文撰写",
   "approx": "约",
   "appVersion": "应用 {v}",
-  "decimal": "."
+  "decimal": ".",
+  "countBest": "每个应用只计一次，按其表现最好的级别。",
+  "sameName": "同名应用，包名不同",
+  "confLine": "可信度：{c}",
+  "conf": {
+    "high": "高",
+    "medium": "中",
+    "low": "低"
+  }
 }
