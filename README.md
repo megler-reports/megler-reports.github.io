@@ -5,7 +5,8 @@ The table at **https://megler-reports.github.io/** shows how Android apps run on
 phone. Each cell is the latest run of an app on that class; a row opens into notes and every run.
 
 Everything on the page is built from the files in this repository by GitHub Actions. Runs come from the Megler
-developers' own tests and from reports sent from Megler itself with a real log (see [Reports](#reports-from-megler)).
+developers' own tests, from saved Megler logs (see [Runs from saved logs](#runs-from-saved-logs)) and from reports
+sent from Megler itself with a real log (see [Reports](#reports-from-megler)).
 
 ## How the data is organized
 
@@ -44,7 +45,8 @@ developers' own tests and from reports sent from Megler itself with a real log (
 ```
 
 - `id` is the file name: a report's `report_id` (32 hex characters), or `lead-<yyyymmdd>-<words>` for a run added by
-  hand. `source` is then that `report_id`, or `lead`.
+  hand, or `log-<yyyymmdd>-<words>` for a run worked out from a saved log. `source` is then that `report_id`, `lead`
+  or `log`.
 - `status`: `works`, `caveats` (works, with something to know), `partial` (some of it works), `broken`, `external`
   (stopped by something outside Megler: a server, the app's own protection, Play Integrity). A class with no run shows
   "not tested".
@@ -69,6 +71,34 @@ than `as_of` exists in that class; the first newer run replaces it without anyon
 warns that the assessment is stale, so it can be updated or removed). A `fix` of state `awaiting-check` with a
 Megler version shows as a blue note until a run on that version or a later one arrives; `in-progress` shows while the
 assessment speaks.
+
+## Runs from saved logs
+
+Runs with the source `log` were worked out by a script from saved Megler logs. **Nobody watched these runs**: a log
+tells crashes well, but not what was on the screen. A wrong picture, a failed sign-in or a server's refusal can look
+like `works`. Each run has `status_confidence`, `status_rule` and `evidence`. The first rule that fits decides:
+
+| Rule | Status | Confidence | What the log says |
+|---|---|---|---|
+| X1 | external | medium | A fault in a known protection library, or an uncaught exception in a protection class |
+| B1 | broken | high | A crash before 3 minutes on screen or before 200 pictures |
+| P1 | partial | medium | A crash after that |
+| B2 | broken | low | The log stops within 30 s of Windows saying the app was over its memory limit: probably ended for memory |
+| B4 | broken | low | The app ended by itself (status 0), with no picture counted and no first-picture line |
+| C1 | caveats | medium | As W1, but Megler's UI thread stopped answering 5 times or more, or once for 10 s, or the app's own watchdog reported it not responding |
+| P3 | partial | medium | The same in a shorter run (30-60 s), or one that showed nothing |
+| P4 | partial | low | 30 s or more on screen, with no picture counted and no first-picture line |
+| W1 | works | medium | 60 s or more on screen with pictures and a clean end (low before 0.1.0.675, where pictures are not used) |
+
+Not judged, so not here: shorter runs with a clean end, and other logs that stop with no end line (a copy taken while
+the app ran looks the same as a process that ended without a report). `high` is about the crash itself, not its cause.
+
+A hand-added run of the same app, class and Megler version replaces the log's. A clean log (W1, C1) is also left out
+where a hand-added run on the same or an older version saw the app not working fully: a log cannot show that what
+someone saw is fixed. A logged crash on a newer version does count. Otherwise the latest run per status and
+graphics driver is kept, for the latest 3 Megler versions that have runs. Where a phone's model string and its memory
+disagree, the memory decides the class and the phone is named "Unknown 1 GB phone". `fps` is the 10th-90th percentile
+of Megler's picture counts over about 5 s, menus and loading included.
 
 ## Adding a run by hand
 
