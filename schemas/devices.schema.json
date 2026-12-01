@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://megler-reports.github.io/schemas/devices.schema.json",
+  "title": "Classes of phone",
+  "description": "data/devices.json: the classes (tiers) the table has a column for, in column order, with the phones in each. Megler works out a phone's class itself from its model, memory, SoC and Windows' architecture (an unknown model goes by its memory); this file names the classes and lists the known phones for the page and for the data checks.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["tiers"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "tiers": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/tier" }
+    }
+  },
+  "$defs": {
+    "tier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "arch", "ram_gb", "socs", "gles", "facts", "models"],
+      "properties": {
+        "id": { "enum": ["T1", "T2", "T3", "T4", "A64"] },
+        "arch": {
+          "description": "The Windows architecture the class runs: arm for T1-T4, arm64 for A64.",
+          "enum": ["arm", "arm64"]
+        },
+        "ram_gb": {
+          "description": "The memory of the class's phones, in GB.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min", "max"],
+          "properties": {
+            "min": { "type": "number", "minimum": 0.5, "maximum": 64 },
+            "max": { "type": "number", "minimum": 0.5, "maximum": 64 }
+          }
+        },
+        "socs": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1, "maxLength": 60 }
+        },
+        "gles": {
+          "description": "The OpenGL ES versions apps get (not translated).",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "facts": {
+          "description": "Translated notes about the class: keys of i18n/en.json, with a number where the text takes one.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["key"],
+            "properties": {
+              "key": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9]*$" },
+              "n": { "type": "number" }
+            }
+          }
+        },
+        "models": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+              "codes": {
+                "description": "Product codes Windows reports for the model (RM-1152); a report's model string is matched by them.",
+                "type": "array",
+                "uniqueItems": true,
+                "items": { "type": "string", "pattern": "^[A-Za-z0-9-]{2,30}$" }
+              }
+            }
+          }
+        },
+        "models_note": {
+          "description": "Shown after the model list, not translated (15254 arm64).",
+          "type": "string",
+          "maxLength": 60
+        },
+        "separate_build": {
+          "description": "The class needs its own build of Megler.",
+          "type": "boolean"
+        },
+        "others_hypothetical": {
+          "description": "Phones beyond the listed ones are expected in the class but none has run Megler yet.",
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

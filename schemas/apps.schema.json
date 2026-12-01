@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://megler-reports.github.io/schemas/apps.schema.json",
+  "title": "The apps in the table",
+  "description": "data/apps.json: one entry per Android app, with what it needs and, per class of phone, an optional assessment that sums up its runs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["apps"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "apps": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/app" }
+    }
+  },
+  "$defs": {
+    "app": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["package", "name", "category", "needs"],
+      "properties": {
+        "package": {
+          "description": "The Android package name; unique in the file.",
+          "type": "string",
+          "pattern": "^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z0-9_]+)+$",
+          "maxLength": 200
+        },
+        "name": {
+          "description": "The app's name as its store shows it (in English where it has one).",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "aliases": {
+          "description": "Other names people search for (a local name, an old name).",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 100 }
+        },
+        "category": { "enum": ["game", "app"] },
+        "needs": {
+          "description": "What the app depends on that matters on Megler. Each is an id from the needs table in i18n/en.json, or {id, n} where the text takes a number ({n} GB of game data).",
+          "type": "array",
+          "items": {
+            "oneOf": [
+              { "$ref": "#/$defs/needId" },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["id", "n"],
+                "properties": { "id": { "$ref": "#/$defs/needId" }, "n": { "type": "number", "minimum": 0 } }
+              }
+            ]
+          }
+        },
+        "abis": {
+          "description": "The native code ABIs the app ships, as far as known; left out when not known, empty when the app has no native code.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["armeabi-v7a", "arm64-v8a", "x86", "x86_64"] }
+        },
+        "confidence": {
+          "description": "Fields that are not certain: approximate, inferred or unverified.",
+          "type": "object",
+          "propertyNames": { "enum": ["name", "category", "needs", "abis"] },
+          "additionalProperties": { "enum": ["approximate", "inferred", "unverified"] }
+        },
+        "confidence_note": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "assessments": {
+          "description": "Per class of phone, a summary written by the Megler developers. It speaks for the cell only while no run newer than as_of exists in that class; a newer run replaces it on its own.",
+          "type": "object",
+          "propertyNames": { "enum": ["T1", "T2", "T3", "T4", "A64"] },
+          "additionalProperties": { "$ref": "#/$defs/assessment" }
+        }
+      }
+    },
+    "needId": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 40 },
+    "version": { "type": "string", "pattern": "^[0-9]{1,5}\\.[0-9]{1,5}\\.[0-9]{1,5}\\.[0-9]{1,6}$" },
+    "assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["as_of", "note"],
+      "properties": {
+        "as_of": {
+          "description": "The Megler version of the newest run this summary takes into account.",
+          "$ref": "#/$defs/version"
+        },
+        "status": {
+          "description": "The status to show instead of the latest run's own, when the runs together say more than the last one.",
+          "enum": ["works", "caveats", "partial", "broken", "external"]
+        },
+        "graphics": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["ANGLE", "Mesa"] }
+        },
+        "flags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._=:+-]*$", "maxLength": 80 }
+        },
+        "settings": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 200 }
+        },
+        "note": {
+          "description": "The summary, in English.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "fix": {
+          "description": "A fix that is in a build (awaiting-check, with its Megler version) or being worked on (in-progress). An awaiting-check fix shows until a run on that version or a later one arrives.",
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["state", "megler"],
+              "properties": { "state": { "const": "awaiting-check" }, "megler": { "$ref": "#/$defs/version" } }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["state"],
+              "properties": { "state": { "const": "in-progress" } }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://megler-reports.github.io/schemas/run.schema.json",
+  "title": "One run of one app on one phone",
+  "description": "A file data/runs/<yyyy>/<id>.json. A run is a fact: what one app did on one Megler version on one phone. Runs are never edited to say something else later; a newer run is added instead.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "package", "megler", "device", "tier", "arch", "status", "notes", "date", "source"],
+  "properties": {
+    "id": {
+      "description": "The file's name without .json: a report's report_id (32 hex characters), or lead-<yyyymmdd>-<words> for a run the Megler developers add by hand.",
+      "type": "string",
+      "pattern": "^([0-9a-f]{32}|lead-[0-9]{8}-[a-z0-9]+(-[a-z0-9]+)*)$",
+      "maxLength": 96
+    },
+    "package": {
+      "description": "The app's Android package name; it must be in data/apps.json.",
+      "$ref": "#/$defs/package"
+    },
+    "app_version": {
+      "description": "The app's versionName, when known.",
+      "type": ["string", "null"],
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "app_version_code": {
+      "description": "The app's versionCode, when known.",
+      "type": ["integer", "null"],
+      "minimum": 0
+    },
+    "megler": {
+      "description": "Megler's version, such as 0.1.0.844.",
+      "$ref": "#/$defs/version"
+    },
+    "device": {
+      "description": "The phone's model as data/devices.json names it (Lumia 650), or the model string Windows gave when the model is not listed there.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "tier": {
+      "description": "The class of phone (data/devices.json). A64 is any phone running the ARM64 build of Windows 10 Mobile.",
+      "enum": ["T1", "T2", "T3", "T4", "A64"]
+    },
+    "os_build": {
+      "description": "Windows' version, 10.0.<build>[.<revision>], when known.",
+      "type": ["string", "null"],
+      "pattern": "^10\\.0\\.[0-9]{5}(\\.[0-9]+)?$"
+    },
+    "arch": {
+      "description": "The architecture of the Megler build that ran: arm (32-bit) or arm64.",
+      "enum": ["arm", "arm64"]
+    },
+    "graphics": {
+      "description": "The OpenGL ES driver the app drew with, or null where it does not matter or is not known.",
+      "enum": ["ANGLE", "Mesa", null]
+    },
+    "status": {
+      "description": "works, caveats (works with something to know), partial (some of it works), broken (does not work), external (stopped by something outside Megler: a server, the app's own protection, Play Integrity).",
+      "enum": ["works", "caveats", "partial", "broken", "external"]
+    },
+    "flags": {
+      "description": "Megler's per-app flags that were on during the run.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._=:+-]*$", "maxLength": 80 }
+    },
+    "settings": {
+      "description": "The app's own settings that matter for the result (Render Size 1280), in English.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1, "maxLength": 200 }
+    },
+    "fps": {
+      "description": "Frames per second seen during the run, as a range.",
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min", "max"],
+          "properties": {
+            "min": { "type": "number", "minimum": 0, "maximum": 240 },
+            "max": { "type": "number", "minimum": 0, "maximum": 240 }
+          }
+        }
+      ]
+    },
+    "notes": {
+      "description": "What happened, in English, one or two short sentences.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "date": {
+      "description": "The day of the run (UTC), YYYY-MM-DD.",
+      "type": "string",
+      "format": "date"
+    },
+    "source": {
+      "description": "Where the run comes from: the report's report_id (then equal to id), or lead for the Megler developers' own runs.",
+      "type": "string",
+      "pattern": "^(lead|[0-9a-f]{32})$"
+    },
+    "confidence": {
+      "description": "Fields that are not certain, each with how: approximate (close, not exact), inferred (worked out from other facts), unverified (taken as given). A field missing here is as it was reported.",
+      "type": "object",
+      "propertyNames": {
+        "enum": ["app_version", "megler", "device", "tier", "os_build", "arch", "graphics", "status", "flags", "settings", "fps", "notes", "date"]
+      },
+      "additionalProperties": { "enum": ["approximate", "inferred", "unverified"] }
+    },
+    "confidence_note": {
+      "description": "Why the fields in confidence are uncertain, in English.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    }
+  },
+  "$defs": {
+    "package": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z0-9_]+)+$",
+      "maxLength": 200
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]{1,5}\\.[0-9]{1,5}\\.[0-9]{1,5}\\.[0-9]{1,6}$"
+    }
+  }
+}

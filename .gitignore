@@ -1,0 +1,4 @@
+# The page is built by tools/build.py (locally and by the Pages workflow), never committed.
+/site/
+__pycache__/
+*.pyc

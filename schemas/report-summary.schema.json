@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://megler-reports.github.io/schemas/report-summary.schema.json",
+  "title": "A report's summary (protocol v1)",
+  "description": "The JSON a report issue carries in a ```json block: what Megler sent, after the worker in megler-reports/inbox checked it. Only the fields tools/approve.py reads are described; the rest (log, device_key, sig) pass through.",
+  "type": "object",
+  "required": ["v", "report_id", "kind", "created", "megler", "os", "device", "tier", "app", "status"],
+  "properties": {
+    "v": { "const": 1 },
+    "report_id": { "type": "string", "pattern": "^[0-9a-f]{32}$" },
+    "kind": { "enum": ["app", "all"] },
+    "created": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2}(\\.[0-9]+)?)?(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "megler": {
+      "type": "object",
+      "required": ["version", "arch"],
+      "properties": {
+        "version": { "type": "string", "pattern": "^[0-9]{1,5}\\.[0-9]{1,5}\\.[0-9]{1,5}\\.[0-9]{1,6}$" },
+        "arch": { "type": "string", "minLength": 1, "maxLength": 20 },
+        "build": {}
+      }
+    },
+    "os": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 100 },
+        "version": { "type": "string", "maxLength": 40 },
+        "arch": { "type": "string", "maxLength": 20 }
+      }
+    },
+    "device": {
+      "type": "object",
+      "required": ["model"],
+      "properties": {
+        "manufacturer": { "type": ["string", "null"], "maxLength": 100 },
+        "model": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "ram_mb": { "type": ["integer", "null"], "minimum": 0 },
+        "soc": { "type": ["string", "null"], "maxLength": 100 },
+        "gpu": { "type": ["string", "null"], "maxLength": 100 }
+      }
+    },
+    "tier": { "type": "string", "minLength": 1, "maxLength": 10 },
+    "app": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["package"],
+          "properties": {
+            "package": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z0-9_]+)+$", "maxLength": 200 },
+            "name": { "type": ["string", "null"], "maxLength": 100 },
+            "version_name": { "type": ["string", "null"], "maxLength": 100 },
+            "version_code": { "type": ["integer", "null"], "minimum": 0 }
+          }
+        },
+        {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z0-9_]+)+$", "maxLength": 200 }
+        }
+      ]
+    },
+    "graphics": { "type": ["string", "null"], "maxLength": 20 },
+    "flags": {
+      "type": "array",
+      "items": { "type": "string", "maxLength": 80 }
+    },
+    "status": { "enum": ["works", "caveats", "partial", "broken", "external"] },
+    "comment": { "type": ["string", "null"], "maxLength": 1000 }
+  }
+}
