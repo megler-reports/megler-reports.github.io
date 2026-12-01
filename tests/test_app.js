@@ -17,7 +17,8 @@ if (process.argv[2] === '--orders') {
       out[mode + ':' + t.id] = app.sortApps(data.apps, mode, t.id).map(function (a) { return a['package']; });
     });
   });
-  process.stdout.write(JSON.stringify(out));
+  // Synchronous: process.exit right after an async pipe write cuts the output at 64 KB on Linux.
+  require('fs').writeSync(1, JSON.stringify(out));
   process.exit(0);
 }
 
