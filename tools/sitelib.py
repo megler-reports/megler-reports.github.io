@@ -546,22 +546,25 @@ def app_ranks(cells, tier_order):
 
 def sort_apps(apps, mode, tier=None):
     """The page's orders, for the tests (web/app.js does the same; without Intl.Collator it compares name_key too).
-    mode: best, worst, name, pkg. tier: sort by that class's cell only."""
+    mode: best, worst, name, pkg (without case). tier: sort by that class's cell only."""
     def tier_rank(app):
         cell = app["cells"].get(tier)
         return rank(cell["status"]) if cell else UNTESTED_RANK
 
+    def pkg(app):
+        return (app["package"].lower(), app["package"])
+
     def key(app):
         if mode == "pkg":
-            return (app["package"],)
+            return pkg(app)
         if mode == "name":
-            return (app["name_key"], app["package"])
+            return (app["name_key"],) + pkg(app)
         if tier:
             r = tier_rank(app)
             k = r if mode == "best" else (UNTESTED_RANK if r == UNTESTED_RANK else len(STATUSES) - 1 - r)
         else:
             k = app["rank_best"] if mode == "best" else app["rank_worst"]
-        return (k, app["name_key"], app["package"])
+        return (k, app["name_key"]) + pkg(app)
 
     return sorted(apps, key=key)
 
