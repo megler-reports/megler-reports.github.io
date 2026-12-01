@@ -1,0 +1,165 @@
+# Turns a report the owner approved into a run file.
+#
+# The worker in megler-reports/inbox opens an issue here, labelled "report", whose body carries the report's summary
+# in a ```json block (no log). When the owner adds the label "approved", the approve job writes
+# data/runs/<yyyy>/<report_id>.json with tools/approve.py, commits it to main as the worker app (its push starts the
+# Pages workflow, which a push made with GITHUB_TOKEN would not), comments and closes the issue. When the report
+# cannot become a run, it says why in a comment and leaves the issue open: fix the summary in the body, then take
+# "approved" off and add it again. The label "rejected" closes the issue unchanged.
+#
+# Needs, from the owner (README.md, "Approving reports"): the worker app installed on this repository with
+# Contents: write and Issues: write, its client ID in the repository variable WORKER_APP_CLIENT_ID and its private key
+# in the secret WORKER_APP_PRIVATE_KEY. Until then the approve job stops at its first step with that message.
+#
+# Every action is pinned to a full commit SHA (the organization requires it); the comment names its release.
+# Everything from the issue reaches the scripts through environment variables, never inside a script's text.
+name: Approve a report
+
+on:
+  issues:
+    types: [labeled]
+
+permissions: {}
+
+concurrency:
+  group: approve-reports
+  cancel-in-progress: false
+
+jobs:
+  approve:
+    if: >-
+      github.event.label.name == 'approved' &&
+      contains(github.event.issue.labels.*.name, 'report') &&
+      github.event.issue.state == 'open'
+    runs-on: ubuntu-24.04
+    # Everything below uses the worker app's token, so GITHUB_TOKEN needs nothing.
+    permissions: {}
+    steps:
+      - name: Check the worker app is set up
+        env:
+          CLIENT_ID: ${{ vars.WORKER_APP_CLIENT_ID }}
+          HAS_KEY: ${{ secrets.WORKER_APP_PRIVATE_KEY != '' }}
+        run: |
+          if [ -z "$CLIENT_ID" ] || [ "$HAS_KEY" != "true" ]; then
+            echo "::error::The worker app is not set up here yet: add the variable WORKER_APP_CLIENT_ID and the secret WORKER_APP_PRIVATE_KEY (README.md, Approving reports)."
+            exit 1
+          fi
+
+      # The worker app's installation token for this repository only. (Placeholder until the owner creates the app:
+      # the step above stops the job while its client ID or key is missing.)
+      - name: Get the worker app's token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.WORKER_APP_CLIENT_ID }}
+          private-key: ${{ secrets.WORKER_APP_PRIVATE_KEY }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+          permission-issues: write
+
+      - name: Check the worker app opened the issue
+        env:
+          AUTHOR: ${{ github.event.issue.user.login }}
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
+        run: |
+          if [ "$AUTHOR" != "${APP_SLUG}[bot]" ]; then
+            echo "::error::Only reports the worker app (${APP_SLUG}[bot]) opened become runs; this issue is by ${AUTHOR}."
+            exit 1
+          fi
+
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          token: ${{ steps.app-token.outputs.token }}
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      # Exit status 0: written or already there; 2: the report cannot become a run; 1: the data checks failed.
+      - name: Turn the report into a run
+        id: run
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+        run: |
+          printf '%s' "$ISSUE_BODY" > "$RUNNER_TEMP/issue-body.md"
+          set +e
+          python tools/approve.py --body-file "$RUNNER_TEMP/issue-body.md" --title "$ISSUE_TITLE"
+          status=$?
+          set -e
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          if [ "$status" != 0 ] && [ "$status" != 1 ] && [ "$status" != 2 ]; then exit "$status"; fi
+
+      - name: Commit and push the run
+        if: steps.run.outputs.created == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
+          RUN_PATH: ${{ steps.run.outputs.path }}
+          PACKAGE: ${{ steps.run.outputs.package }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          user_id=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
+          git config user.name "${APP_SLUG}[bot]"
+          git config user.email "${user_id}+${APP_SLUG}[bot]@users.noreply.github.com"
+          git add data/
+          git commit -q -m "The table has report #${NUMBER}: a run of ${PACKAGE}" -m "${RUN_PATH}"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main
+          done
+          echo "::error::Could not push to main."
+          exit 1
+
+      - name: Comment and close
+        if: steps.run.outputs.status == '0'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+          MESSAGE: ${{ steps.run.outputs.message }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$REPO" --body "${MESSAGE} The page is rebuilt in a few minutes."
+          gh issue close "$NUMBER" --repo "$REPO" --reason completed
+
+      - name: Say why it was not added
+        if: steps.run.outputs.status == '1' || steps.run.outputs.status == '2'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+          MESSAGE: ${{ steps.run.outputs.message }}
+          STATUS: ${{ steps.run.outputs.status }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$REPO" --body "$MESSAGE"
+          if [ "$STATUS" = 1 ]; then exit 1; fi
+
+      - name: Report a failure on the issue
+        if: failure() && steps.app-token.outputs.token != '' && steps.run.outputs.status != '1'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$REPO" --body "The approval did not finish; see ${RUN_URL}"
+
+  reject:
+    if: >-
+      github.event.label.name == 'rejected' &&
+      contains(github.event.issue.labels.*.name, 'report') &&
+      github.event.issue.state == 'open'
+    runs-on: ubuntu-24.04
+    permissions:
+      issues: write
+    steps:
+      - name: Close the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh issue close "$NUMBER" --repo "$REPO" --reason "not planned" --comment "Rejected: not added to the table."
