@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="How Android apps run on Megler on Windows 10 Mobile phones, for each class of phone.">
+<title>Megler compatibility</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=@@BUILD@@">
+</head>
+<body>
+<main>
+  <header class="topbar">
+    <div class="intro">
+      <div class="eyebrow" data-i="eyebrow"></div>
+      <h1 data-i="title"></h1>
+      <p class="muted" data-i="lede"></p>
+    </div>
+    <label class="langbox" for="lang"><span data-i="lang"></span>
+      <select id="lang"></select>
+    </label>
+  </header>
+  <noscript><p class="notice">This page needs JavaScript. The table's data is in <a href="data.json">data.json</a>.</p></noscript>
+  <p class="notice" id="notice" hidden></p>
+
+  <section aria-labelledby="h-tiers">
+    <h2 id="h-tiers" data-i="tiersH"></h2>
+    <div class="tiers" id="tiers"></div>
+  </section>
+
+  <section aria-labelledby="h-table">
+    <h2 id="h-table" data-i="appsH"></h2>
+    <div class="summary" id="summary"></div>
+    <div class="filters">
+      <input type="search" id="q" autocomplete="off" spellcheck="false">
+      <label for="cat"><span data-i="what"></span> <select id="cat"></select></label>
+      <label for="st"><span data-i="status"></span> <select id="st"></select></label>
+      <label for="tierf"><span data-i="tier"></span> <select id="tierf"></select></label>
+      <label for="sort"><span data-i="sort"></span> <select id="sort"></select></label>
+    </div>
+    <div class="matrix-wrap" id="wrap">
+      <table class="matrix">
+        <thead><tr id="head"></tr></thead>
+        <tbody id="body"></tbody>
+      </table>
+    </div>
+    <p class="muted hint" data-i="cellHint"></p>
+  </section>
+
+  <footer>
+    <p data-i="footer"></p>
+    <p><span id="updated"></span> <a href="@@REPO@@" data-i="sourceLink"></a></p>
+  </footer>
+</main>
+@@DATA@@
+<script src="app.js?v=@@BUILD@@"></script>
+</body>
+</html>
