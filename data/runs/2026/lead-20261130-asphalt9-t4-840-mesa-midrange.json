@@ -1,0 +1,25 @@
+{
+  "id": "lead-20261130-asphalt9-t4-840-mesa-midrange",
+  "package": "com.gameloft.android.ANMP.GloftA9DM",
+  "app_version": null,
+  "megler": "0.1.0.840",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "caveats",
+  "flags": [
+    "device-midrange"
+  ],
+  "settings": [
+    "Render Size 1280"
+  ],
+  "fps": {
+    "min": 26,
+    "max": 40
+  },
+  "notes": "26–40 fps without screen projection, 19–28 with it.",
+  "date": "2026-11-30",
+  "source": "lead"
+}

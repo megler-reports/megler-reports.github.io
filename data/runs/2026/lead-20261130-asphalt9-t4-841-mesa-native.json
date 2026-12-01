@@ -1,0 +1,18 @@
+{
+  "id": "lead-20261130-asphalt9-t4-841-mesa-native",
+  "package": "com.gameloft.android.ANMP.GloftA9DM",
+  "app_version": null,
+  "megler": "0.1.0.841",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "settings": [
+    "Render Size Native"
+  ],
+  "notes": "Native resolution: the address reserves helped twice, then a black track and a crash.",
+  "date": "2026-11-30",
+  "source": "lead"
+}

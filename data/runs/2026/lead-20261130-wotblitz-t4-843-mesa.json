@@ -1,0 +1,19 @@
+{
+  "id": "lead-20261130-wotblitz-t4-843-mesa",
+  "package": "app.wotblitz.com",
+  "app_version": null,
+  "megler": "0.1.0.843",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "partial",
+  "fps": {
+    "min": 12,
+    "max": 54
+  },
+  "notes": "40–54 fps at first, 12 fps by minute 6; a crash after a battle (out of memory).",
+  "date": "2026-11-30",
+  "source": "lead"
+}

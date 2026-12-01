@@ -1,0 +1,288 @@
+{
+  "$schema": "../schemas/apps.schema.json",
+  "apps": [
+    {
+      "package": "app.wotblitz.com",
+      "name": "World of Tanks Blitz",
+      "category": "game",
+      "needs": [
+        "astc",
+        "webview"
+      ],
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "confidence": {
+        "abis": "inferred"
+      },
+      "confidence_note": "armeabi-v7a: its native code ran on the 32-bit Megler; other ABIs were not checked.",
+      "assessments": {
+        "T4": {
+          "as_of": "0.1.0.844",
+          "status": "partial",
+          "graphics": [
+            "ANGLE",
+            "Mesa"
+          ],
+          "note": "ANGLE: the hangar ground is black. Mesa: 40–54 fps, falling to 12 after a few minutes. On both, a crash in the hangar when an ad opens: out of memory.",
+          "fix": {
+            "state": "awaiting-check",
+            "megler": "0.1.0.845"
+          }
+        }
+      }
+    },
+    {
+      "package": "com.gameloft.android.ANMP.GloftA9DM",
+      "name": "Asphalt 9",
+      "category": "game",
+      "needs": [
+        {
+          "id": "game-data",
+          "n": 1.8
+        }
+      ],
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "confidence": {
+        "abis": "inferred"
+      },
+      "confidence_note": "armeabi-v7a: its native code ran on the 32-bit Megler; other ABIs were not checked.",
+      "assessments": {
+        "T4": {
+          "as_of": "0.1.0.841",
+          "status": "caveats",
+          "graphics": [
+            "Mesa"
+          ],
+          "flags": [
+            "device-midrange"
+          ],
+          "settings": [
+            "Render Size 1280"
+          ],
+          "note": "A race runs to the finish: 26–40 fps without screen projection. At the native 2560×1440 the track turns black and the game crashes: out of memory.",
+          "fix": {
+            "state": "awaiting-check",
+            "megler": "0.1.0.845"
+          }
+        }
+      }
+    },
+    {
+      "package": "com.ubisoft.dragonfire",
+      "name": "South Park: Phone Destroyer",
+      "category": "game",
+      "needs": [
+        "play-licence"
+      ],
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "confidence": {
+        "abis": "inferred"
+      },
+      "confidence_note": "armeabi-v7a: its native code ran on the 32-bit Megler; other ABIs were not checked.",
+      "assessments": {
+        "T4": {
+          "as_of": "0.1.0.844",
+          "note": "The Google Play licence is checked through the real Play Store. Megler crashed on a 1080p video: not enough memory for a frame.",
+          "fix": {
+            "state": "awaiting-check",
+            "megler": "0.1.0.845"
+          }
+        }
+      }
+    },
+    {
+      "package": "com.YoStar.AetherGazer",
+      "name": "Aether Gazer",
+      "category": "game",
+      "needs": [
+        "game-account"
+      ],
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "confidence": {
+        "abis": "inferred"
+      },
+      "confidence_note": "armeabi-v7a: its native code ran on the 32-bit Megler; other ABIs were not checked.",
+      "assessments": {
+        "T4": {
+          "as_of": "0.1.0.844",
+          "graphics": [
+            "ANGLE",
+            "Mesa"
+          ],
+          "note": "Runs at 29.5 fps (the game's cap), but the server refuses login: new players may not log in (S52015)."
+        }
+      }
+    },
+    {
+      "package": "com.nerversoft.ark.recode",
+      "name": "Ark ReCode",
+      "category": "game",
+      "needs": [
+        "appguard"
+      ],
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "confidence": {
+        "abis": "inferred"
+      },
+      "confidence_note": "armeabi-v7a: its native code ran on the 32-bit Megler; other ABIs were not checked.",
+      "assessments": {
+        "T4": {
+          "as_of": "0.1.0.844",
+          "note": "Stuck on \"Starting ArkCode…\". The hang while unpacking its code is fixed in the work branch; next the game stops in its AppGuard protection, where Megler is being made to behave as Android does.",
+          "fix": {
+            "state": "in-progress"
+          }
+        }
+      }
+    },
+    {
+      "package": "com.zeptolab.ctr2.f2p.google",
+      "name": "Cut the Rope 2",
+      "category": "game",
+      "needs": [
+        "webview"
+      ],
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "confidence": {
+        "abis": "inferred"
+      },
+      "confidence_note": "armeabi-v7a: its native code ran on the 32-bit Megler; other ABIs were not checked.",
+      "assessments": {
+        "T4": {
+          "as_of": "0.1.0.836",
+          "note": "At start the game loads a WebView on the main thread (2.4 s) and stops responding."
+        }
+      }
+    },
+    {
+      "package": "com.erolabs.kms.muvluvgg",
+      "name": "Muv-Luv Girls Garden X",
+      "category": "game",
+      "needs": [
+        "unity6"
+      ],
+      "abis": [
+        "arm64-v8a"
+      ],
+      "assessments": {
+        "A64": {
+          "as_of": "0.1.0.826",
+          "note": "Crashed in libunity.so: Unity 6's libraries write the x18 register, which Windows on ARM64 keeps for itself. In 845 Megler rewrites such instructions at load.",
+          "fix": {
+            "state": "awaiting-check",
+            "megler": "0.1.0.845"
+          }
+        }
+      }
+    },
+    {
+      "package": "com.spotify.music",
+      "name": "Spotify",
+      "category": "app",
+      "needs": [
+        "play-services"
+      ],
+      "assessments": {
+        "T1": {
+          "as_of": "0.1.0.657",
+          "note": "Plays minimized and with the screen off (checked for 18+ minutes). Google sign-in fixed in 651."
+        }
+      }
+    },
+    {
+      "package": "com.whatsapp",
+      "name": "WhatsApp",
+      "category": "app",
+      "needs": [
+        "passkey"
+      ],
+      "assessments": {
+        "T4": {
+          "as_of": "0.1.0.836",
+          "note": "Crashed on passkey sign-in: framework classes could not be rebuilt from a Parcel. Fixed in 839, not yet checked on a phone.",
+          "fix": {
+            "state": "awaiting-check",
+            "megler": "0.1.0.839"
+          }
+        }
+      }
+    },
+    {
+      "package": "com.idamob.tinkoff.android",
+      "name": "T-Bank",
+      "aliases": [
+        "Т-Банк",
+        "Tinkoff"
+      ],
+      "category": "app",
+      "needs": [
+        "webview"
+      ],
+      "assessments": {
+        "T4": {
+          "as_of": "0.1.0.836",
+          "note": "Chromium ended for want of memory: 115 MB free, the largest piece 7 MB.",
+          "fix": {
+            "state": "awaiting-check",
+            "megler": "0.1.0.845"
+          }
+        }
+      }
+    },
+    {
+      "package": "ru.nspk.mirpay",
+      "name": "Mir Pay",
+      "category": "app",
+      "needs": [
+        "app-protection"
+      ],
+      "assessments": {
+        "T4": {
+          "as_of": "0.1.0.836",
+          "note": "The app's own protection doesn't load. Megler won't bypass it."
+        }
+      }
+    },
+    {
+      "package": "com.maxxt.pcradio",
+      "name": "PCRADIO",
+      "category": "app",
+      "needs": [],
+      "assessments": {
+        "T4": {
+          "as_of": "0.1.0.836",
+          "note": "Froze on the main screen. Fixed in 839, not yet checked on a phone.",
+          "fix": {
+            "state": "awaiting-check",
+            "megler": "0.1.0.839"
+          }
+        }
+      }
+    },
+    {
+      "package": "com.android.vending",
+      "name": "Google Play Store",
+      "category": "app",
+      "needs": [
+        "google-account"
+      ],
+      "assessments": {
+        "T4": {
+          "as_of": "0.1.0.844",
+          "note": "Installs and updates; answers other apps' licence checks (South Park)."
+        }
+      }
+    }
+  ]
+}

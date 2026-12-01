@@ -1,0 +1,23 @@
+{
+  "id": "lead-20261201-wotblitz-t4-844-angle",
+  "package": "app.wotblitz.com",
+  "app_version": null,
+  "megler": "0.1.0.844",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "fps": {
+    "min": 21,
+    "max": 24
+  },
+  "notes": "Crash after an ad in the hangar (out of memory).",
+  "date": "2026-12-01",
+  "source": "lead",
+  "confidence": {
+    "date": "approximate"
+  },
+  "confidence_note": "Run in the morning local time (UTC+4); the UTC day is assumed the same."
+}

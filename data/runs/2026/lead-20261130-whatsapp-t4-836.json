@@ -1,0 +1,15 @@
+{
+  "id": "lead-20261130-whatsapp-t4-836",
+  "package": "com.whatsapp",
+  "app_version": null,
+  "megler": "0.1.0.836",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "NullPointerException: Parcelable.Creator.",
+  "date": "2026-11-30",
+  "source": "lead"
+}

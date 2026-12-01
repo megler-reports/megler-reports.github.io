@@ -1,0 +1,22 @@
+{
+  "id": "lead-20261130-asphalt9-t4-840-mesa-1280",
+  "package": "com.gameloft.android.ANMP.GloftA9DM",
+  "app_version": null,
+  "megler": "0.1.0.840",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "caveats",
+  "settings": [
+    "Render Size 1280"
+  ],
+  "fps": {
+    "min": 8,
+    "max": 21
+  },
+  "notes": "Default device profile; the race runs to the finish.",
+  "date": "2026-11-30",
+  "source": "lead"
+}

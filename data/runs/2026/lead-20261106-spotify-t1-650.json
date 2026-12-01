@@ -1,0 +1,19 @@
+{
+  "id": "lead-20261106-spotify-t1-650",
+  "package": "com.spotify.music",
+  "app_version": null,
+  "megler": "0.1.0.650",
+  "device": "Lumia 650",
+  "tier": "T1",
+  "os_build": "10.0.15063.297",
+  "arch": "arm",
+  "graphics": null,
+  "status": "broken",
+  "notes": "\"Continue with Google\" failed (fixed in 651).",
+  "date": "2026-11-06",
+  "source": "lead",
+  "confidence": {
+    "os_build": "inferred"
+  },
+  "confidence_note": "The Lumia 650 had Windows 10 Mobile 15063.297 when it was set up for tests on 2026-11-02."
+}
