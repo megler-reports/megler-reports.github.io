@@ -1976,6 +1976,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 4f16409bcf9b6269ad373b3e97a16a34; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.tiktok.lite.go",
+      "name": "TikTok Lite",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 8eb0af912f50c39b0e9a201d25e158f6; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
