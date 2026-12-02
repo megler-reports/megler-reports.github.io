@@ -1,0 +1,17 @@
+{
+  "id": "0c603effe0481d5d5698704fccfac523",
+  "package": "com.google.android.googlequicksearchbox",
+  "app_version": "17.6.63.ve.arm",
+  "app_version_code": 301698470,
+  "megler": "0.1.0.849",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "0c603effe0481d5d5698704fccfac523"
+}
