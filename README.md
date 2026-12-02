@@ -176,8 +176,8 @@ The summary fields `tools/approve.py` reads (the rest pass through; `schemas/rep
    workflow) deploys the page.
 3. Create the labels `report`, `approved` and `rejected` (Issues > Labels).
 4. When the worker app exists: install it on this repository with Contents: read and write and Issues: read and
-   write; add the repository variable `WORKER_APP_CLIENT_ID` (the app's Client ID) and the repository secret
-   `WORKER_APP_PRIVATE_KEY` (its private key, the whole .pem). Until then an approval stops at its first step and says
+   write; add the repository secrets `WORKER_APP_ID` (the app's App ID) and
+   `WORKER_APP_KEY` (its private key, the whole .pem). Until then an approval stops at its first step and says
    so.
 5. If `main` gets a ruleset or branch protection, let the worker app bypass it: it pushes run files directly.
 

@@ -8,8 +8,8 @@
 # "approved" off and add it again. The label "rejected" closes the issue unchanged.
 #
 # Needs, from the owner (README.md, "Approving reports"): the worker app installed on this repository with
-# Contents: write and Issues: write, its client ID in the repository variable WORKER_APP_CLIENT_ID and its private key
-# in the secret WORKER_APP_PRIVATE_KEY. Until then the approve job stops at its first step with that message.
+# Contents: write and Issues: write, its App ID in the secret WORKER_APP_ID and its private key
+# in the secret WORKER_APP_KEY (the same two secrets as megler-reports/inbox). Until then the approve job stops at its first step with that message.
 #
 # Every action is pinned to a full commit SHA (the organization requires it); the comment names its release.
 # Everything from the issue reaches the scripts through environment variables, never inside a script's text.
@@ -37,11 +37,11 @@ jobs:
     steps:
       - name: Check the worker app is set up
         env:
-          CLIENT_ID: ${{ vars.WORKER_APP_CLIENT_ID }}
-          HAS_KEY: ${{ secrets.WORKER_APP_PRIVATE_KEY != '' }}
+          CLIENT_ID: ${{ secrets.WORKER_APP_ID != '' }}
+          HAS_KEY: ${{ secrets.WORKER_APP_KEY != '' }}
         run: |
-          if [ -z "$CLIENT_ID" ] || [ "$HAS_KEY" != "true" ]; then
-            echo "::error::The worker app is not set up here yet: add the variable WORKER_APP_CLIENT_ID and the secret WORKER_APP_PRIVATE_KEY (README.md, Approving reports)."
+          if [ "$CLIENT_ID" != "true" ] || [ "$HAS_KEY" != "true" ]; then
+            echo "::error::The worker app is not set up here yet: add the secrets WORKER_APP_ID and WORKER_APP_KEY (README.md, Approving reports)."
             exit 1
           fi
 
@@ -51,8 +51,8 @@ jobs:
         id: app-token
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
-          client-id: ${{ vars.WORKER_APP_CLIENT_ID }}
-          private-key: ${{ secrets.WORKER_APP_PRIVATE_KEY }}
+          app-id: ${{ secrets.WORKER_APP_ID }}
+          private-key: ${{ secrets.WORKER_APP_KEY }}
           repositories: ${{ github.event.repository.name }}
           permission-contents: write
           permission-issues: write
