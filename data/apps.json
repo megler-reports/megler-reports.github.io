@@ -2046,6 +2046,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 5079d9d4fd4cd8fd6cf750ca92dfd523; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.robtopx.geometryjumplite",
+      "name": "Geometry Dash Lite",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 459b11acb084269266472aff9fc6a947; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

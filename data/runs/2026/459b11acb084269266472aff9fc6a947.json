@@ -1,0 +1,17 @@
+{
+  "id": "459b11acb084269266472aff9fc6a947",
+  "package": "com.robtopx.geometryjumplite",
+  "app_version": "2.2.148",
+  "app_version_code": 44,
+  "megler": "0.1.0.849",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Freezes",
+  "date": "2026-12-02",
+  "source": "459b11acb084269266472aff9fc6a947"
+}
