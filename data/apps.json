@@ -2096,6 +2096,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report ae6dd1e03adce6b769c80f2d376f1097; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.snapchat.android",
+      "name": "Snapchat",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 9a7478f9858f53ddb3b76eae2885ed74; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
