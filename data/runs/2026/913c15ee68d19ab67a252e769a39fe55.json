@@ -1,0 +1,17 @@
+{
+  "id": "913c15ee68d19ab67a252e769a39fe55",
+  "package": "com.apple.android.music",
+  "app_version": "4.0.0",
+  "app_version_code": 1239,
+  "megler": "0.1.0.850",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "913c15ee68d19ab67a252e769a39fe55"
+}
