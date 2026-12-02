@@ -1,0 +1,17 @@
+{
+  "id": "c73edb13faa17263184cd9d375b3b6f4",
+  "package": "ru.nspk.mirpay",
+  "app_version": "1.65.1.350",
+  "app_version_code": 407,
+  "megler": "0.1.0.849",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "c73edb13faa17263184cd9d375b3b6f4"
+}
