@@ -1986,6 +1986,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 8eb0af912f50c39b0e9a201d25e158f6; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.ruanmei.ithome",
+      "name": "IT之家",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 360477dec2f1ae491141acdd27abf0dd; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
