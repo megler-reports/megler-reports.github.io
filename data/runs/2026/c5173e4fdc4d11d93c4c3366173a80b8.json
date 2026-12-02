@@ -1,0 +1,17 @@
+{
+  "id": "c5173e4fdc4d11d93c4c3366173a80b8",
+  "package": "com.gameloft.android.GloftAN2HP",
+  "app_version": "1.6.1",
+  "app_version_code": 16100,
+  "megler": "0.1.0.844",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Падает при запуске",
+  "date": "2026-12-02",
+  "source": "c5173e4fdc4d11d93c4c3366173a80b8"
+}
