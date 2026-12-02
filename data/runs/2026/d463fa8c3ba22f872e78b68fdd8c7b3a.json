@@ -1,0 +1,17 @@
+{
+  "id": "d463fa8c3ba22f872e78b68fdd8c7b3a",
+  "package": "com.facebook.lite",
+  "app_version": "536.0.0.11.107",
+  "app_version_code": 517301026,
+  "megler": "0.1.0.849",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Videos lag",
+  "date": "2026-12-02",
+  "source": "d463fa8c3ba22f872e78b68fdd8c7b3a"
+}
