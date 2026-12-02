@@ -151,7 +151,9 @@ class BuildTableTest(unittest.TestCase):
         self.assertEqual([t["id"] for t in self.table["tiers"]], ["T1", "T2", "T3", "T4", "A64"])
         self.assertEqual(self.table["languages"][0]["code"], "en")
         self.assertEqual(self.table["statuses"], sitelib.ORDER)
-        self.assertEqual(self.table["updated"], "2026-12-01")
+        # The newest run's day: it grows with every approved report.
+        newest = max(r["date"] for a in self.table["apps"] for r in a["history"])
+        self.assertEqual(self.table["updated"], newest)
 
     def test_world_of_tanks(self):
         wot = self.apps["app.wotblitz.com"]
