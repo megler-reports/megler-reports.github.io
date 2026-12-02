@@ -2026,6 +2026,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 756b74357c0e0dc078dec1cd9dae9fd6; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.nekki.shadowfight",
+      "name": "Shadow Fight 2",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 1c5df1f96b964ad70bf81239959d91a5; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
