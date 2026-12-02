@@ -1,0 +1,17 @@
+{
+  "id": "c09e94e42bd71027ab54bf8f70abe7f9",
+  "package": "com.whatsapp",
+  "app_version": "2.26.46.82",
+  "app_version_code": 264608200,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "c09e94e42bd71027ab54bf8f70abe7f9"
+}
