@@ -2006,6 +2006,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 9e1dba2ed165d871930c93619d052f49; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "fi.twomenandadog.zombiecatchers",
+      "name": "Catchers",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 5f0a3cd1fba93267d28bc12824566275; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

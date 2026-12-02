@@ -1,0 +1,17 @@
+{
+  "id": "5f0a3cd1fba93267d28bc12824566275",
+  "package": "fi.twomenandadog.zombiecatchers",
+  "app_version": "1.0.8",
+  "app_version_code": 10008,
+  "megler": "0.1.0.850",
+  "device": "Lumia 640 XL",
+  "tier": "T1",
+  "os_build": "10.0.15237.0",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "5f0a3cd1fba93267d28bc12824566275"
+}
