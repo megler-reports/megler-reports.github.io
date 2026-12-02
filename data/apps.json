@@ -1966,6 +1966,16 @@
         "category": "inferred"
       },
       "confidence_note": "From Megler's logs: the name the app showed (in English where it has one), the category from the package and the native libraries it loaded."
+    },
+    {
+      "package": "com.gameloft.android.GloftAN2HP",
+      "name": "Asphalt Nitro 2",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 4f16409bcf9b6269ad373b3e97a16a34; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
