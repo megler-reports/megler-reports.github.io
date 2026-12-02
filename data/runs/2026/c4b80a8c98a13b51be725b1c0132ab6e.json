@@ -1,0 +1,17 @@
+{
+  "id": "c4b80a8c98a13b51be725b1c0132ab6e",
+  "package": "com.viber.voip",
+  "app_version": "29.6.0.0",
+  "app_version_code": 1290600,
+  "megler": "0.1.0.850",
+  "device": "NOKIA RM-1096_1002",
+  "tier": "T1",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "c4b80a8c98a13b51be725b1c0132ab6e"
+}
