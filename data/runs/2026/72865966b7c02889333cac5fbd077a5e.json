@@ -1,0 +1,17 @@
+{
+  "id": "72865966b7c02889333cac5fbd077a5e",
+  "package": "com.google.android.gm",
+  "app_version": "2026.10.19.1005695425.Release",
+  "app_version_code": 66123439,
+  "megler": "0.1.0.849",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "72865966b7c02889333cac5fbd077a5e"
+}
