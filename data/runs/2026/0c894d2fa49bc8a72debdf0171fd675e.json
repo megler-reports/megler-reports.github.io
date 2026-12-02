@@ -1,0 +1,17 @@
+{
+  "id": "0c894d2fa49bc8a72debdf0171fd675e",
+  "package": "com.here.app.maps",
+  "app_version": "4.21.200",
+  "app_version_code": 49660000,
+  "megler": "0.1.0.849",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Current position is not shown",
+  "date": "2026-12-02",
+  "source": "0c894d2fa49bc8a72debdf0171fd675e"
+}
