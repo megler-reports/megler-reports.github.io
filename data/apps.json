@@ -2086,6 +2086,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 4e975168c0c46dc8bc48512326e69426; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.ego.android",
+      "name": "EGO CEP'TE",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report ae6dd1e03adce6b769c80f2d376f1097; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
