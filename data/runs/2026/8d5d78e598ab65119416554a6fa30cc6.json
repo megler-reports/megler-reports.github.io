@@ -1,0 +1,17 @@
+{
+  "id": "8d5d78e598ab65119416554a6fa30cc6",
+  "package": "com.google.android.googlequicksearchbox",
+  "app_version": "17.78.14.ve.arm",
+  "app_version_code": 301841510,
+  "megler": "0.1.0.850",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "8d5d78e598ab65119416554a6fa30cc6"
+}
