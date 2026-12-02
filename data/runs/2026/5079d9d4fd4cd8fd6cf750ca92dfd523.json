@@ -1,0 +1,17 @@
+{
+  "id": "5079d9d4fd4cd8fd6cf750ca92dfd523",
+  "package": "com.robtopx.geometryjump",
+  "app_version": "2.2.13",
+  "app_version_code": 38,
+  "megler": "0.1.0.850",
+  "device": "Lumia 640 XL",
+  "tier": "T1",
+  "os_build": "10.0.15237.0",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "5079d9d4fd4cd8fd6cf750ca92dfd523"
+}
