@@ -1,0 +1,17 @@
+{
+  "id": "f80710e9ea40849d2263612fc4860470",
+  "package": "com.rockstargames.gtavc",
+  "app_version": "1.07",
+  "app_version_code": 18,
+  "megler": "0.1.0.849",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "f80710e9ea40849d2263612fc4860470"
+}
