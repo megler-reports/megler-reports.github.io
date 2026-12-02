@@ -377,7 +377,7 @@
       map(app.needs, function (n) { return '<span class="tag">' + esc(needText(n)) + '</span>'; }).join('') +
       map(app.abis || [], function (a) { return '<span class="tag abi">' + esc(a) + '</span>'; }).join('');
     var cells = map(DATA.tiers, function (t) {
-      return '<td' + (f.tier === t.id ? ' class="sel"' : '') + '>' + cellHtml(app.cells[t.id]) + '</td>';
+      return '<td' + (f.tier === t.id ? ' class="sel"' : '') + ' data-tier="' + esc(tierLabel(t.id)) + '">' + cellHtml(app.cells[t.id]) + '</td>';
     }).join('');
     var row = '<tr class="row' + (isOpen ? ' open' : '') + '" data-id="' + esc(app['package']) + '" tabindex="0" aria-expanded="' + isOpen + '">' +
       '<td class="appcol"><div class="app-name"><span class="caret" aria-hidden="true">▶</span>' + esc(app.name) + '</div>' +
