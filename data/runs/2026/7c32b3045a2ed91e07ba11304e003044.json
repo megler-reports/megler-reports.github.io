@@ -1,0 +1,17 @@
+{
+  "id": "7c32b3045a2ed91e07ba11304e003044",
+  "package": "com.facebook.orca",
+  "app_version": "585.0.0.53.94",
+  "app_version_code": 347014974,
+  "megler": "0.1.0.849",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Icons colors do not match the theme",
+  "date": "2026-12-02",
+  "source": "7c32b3045a2ed91e07ba11304e003044"
+}
