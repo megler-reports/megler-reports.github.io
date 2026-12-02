@@ -1,0 +1,17 @@
+{
+  "id": "d56dcfdaa5d08eec81c5334ce810f43a",
+  "package": "com.spookyhousestudios.progressbar95",
+  "app_version": "1.1110",
+  "app_version_code": 380,
+  "megler": "0.1.0.850",
+  "device": "Lumia 640 XL",
+  "tier": "T1",
+  "os_build": "10.0.15237.0",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "d56dcfdaa5d08eec81c5334ce810f43a"
+}

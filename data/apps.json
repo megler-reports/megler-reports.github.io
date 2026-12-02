@@ -2056,6 +2056,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 459b11acb084269266472aff9fc6a947; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.spookyhousestudios.progressbar95",
+      "name": "Progressbar95",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report d56dcfdaa5d08eec81c5334ce810f43a; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
