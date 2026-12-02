@@ -2076,6 +2076,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 3a138bfbc4f70d3362b661be8d7fa6be; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.google.android.calculator",
+      "name": "Калькулятор",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 4e975168c0c46dc8bc48512326e69426; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
