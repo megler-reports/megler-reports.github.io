@@ -1,0 +1,17 @@
+{
+  "id": "53f5c0c49b1bdb4f16a319b4fa8de1be",
+  "package": "app.organicmaps",
+  "app_version": "2026.09.29-32-Google",
+  "app_version_code": 26092932,
+  "megler": "0.1.0.849",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "53f5c0c49b1bdb4f16a319b4fa8de1be"
+}
