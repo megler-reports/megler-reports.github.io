@@ -1,0 +1,17 @@
+{
+  "id": "c2c93f85404eb113b1cf51916e23b10d",
+  "package": "com.apkpure.aegon",
+  "app_version": "3.20.82",
+  "app_version_code": 3208237,
+  "megler": "0.1.0.850",
+  "device": "NOKIA RM-821_lta_brazil_253",
+  "tier": "T1",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "c2c93f85404eb113b1cf51916e23b10d"
+}
