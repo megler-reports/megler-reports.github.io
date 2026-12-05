@@ -1,0 +1,17 @@
+{
+  "id": "52b5bd0851cea2f6294dd45d305376e1",
+  "package": "com.android.vending",
+  "app_version": "53.7.23-24 [0] [PR] 1001145691",
+  "app_version_code": 85372300,
+  "megler": "0.1.0.850",
+  "device": "Lumia 640 XL",
+  "tier": "T1",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-05",
+  "source": "52b5bd0851cea2f6294dd45d305376e1"
+}
