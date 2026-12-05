@@ -2356,6 +2356,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report f24182786bfda961f2ff95b9d7985b46; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.videolite",
+      "name": "Video Lite",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 2ff13db8e24dde1a570cd5f20b9c9254; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
