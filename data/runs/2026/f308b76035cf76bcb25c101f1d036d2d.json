@@ -1,0 +1,17 @@
+{
+  "id": "f308b76035cf76bcb25c101f1d036d2d",
+  "package": "com.facebook.katana",
+  "app_version": "588.0.0.42.55",
+  "app_version_code": 707615135,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "f308b76035cf76bcb25c101f1d036d2d"
+}
