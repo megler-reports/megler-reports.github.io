@@ -2126,6 +2126,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 3e337c4e7b83999cfcde6174878fc163; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.tencent.mm",
+      "name": "微信",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 738ecb27d82ce60375e281f03eee6b19; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

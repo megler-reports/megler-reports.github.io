@@ -1,0 +1,17 @@
+{
+  "id": "738ecb27d82ce60375e281f03eee6b19",
+  "package": "com.tencent.mm",
+  "app_version": "6.7.3",
+  "app_version_code": 1360,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "738ecb27d82ce60375e281f03eee6b19"
+}
