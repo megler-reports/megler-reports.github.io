@@ -101,16 +101,24 @@ jobs:
           RUN_PATH: ${{ steps.run.outputs.path }}
           PACKAGE: ${{ steps.run.outputs.package }}
           NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
         run: |
           user_id=$(gh api "/users/${APP_SLUG}[bot]" --jq .id)
           git config user.name "${APP_SLUG}[bot]"
           git config user.email "${user_id}+${APP_SLUG}[bot]@users.noreply.github.com"
           git add data/
           git commit -q -m "The table has report #${NUMBER}: a run of ${PACKAGE}" -m "${RUN_PATH}"
+          # A lost race (another approval pushed first, often adding to the same data/apps.json) is not rebased: the
+          # run is made again on the newest main, so the two never conflict.
           for attempt in 1 2 3 4 5 6 7 8; do
             if git push origin HEAD:main; then exit 0; fi
             sleep $((attempt * 3))
-            git pull --rebase origin main
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python tools/approve.py --body-file "$RUNNER_TEMP/issue-body.md" --title "$ISSUE_TITLE" > /dev/null || true
+            git add data/
+            git diff --cached --quiet && exit 0
+            git commit -q -m "The table has report #${NUMBER}: a run of ${PACKAGE}" -m "${RUN_PATH}"
           done
           echo "::error::Could not push to main."
           exit 1
