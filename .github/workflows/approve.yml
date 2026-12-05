@@ -21,9 +21,9 @@ on:
 
 permissions: {}
 
-concurrency:
-  group: approve-reports
-  cancel-in-progress: false
+# No concurrency group: GitHub keeps one pending run per group and cancels the others, so a burst of approvals (the
+# worker approves attested reports at once) left issues open. Runs write different files; a push that loses the race
+# rebases and tries again.
 
 jobs:
   approve:
@@ -107,8 +107,9 @@ jobs:
           git config user.email "${user_id}+${APP_SLUG}[bot]@users.noreply.github.com"
           git add data/
           git commit -q -m "The table has report #${NUMBER}: a run of ${PACKAGE}" -m "${RUN_PATH}"
-          for attempt in 1 2 3; do
+          for attempt in 1 2 3 4 5 6 7 8; do
             if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 3))
             git pull --rebase origin main
           done
           echo "::error::Could not push to main."
