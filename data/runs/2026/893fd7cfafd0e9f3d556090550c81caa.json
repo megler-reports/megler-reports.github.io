@@ -1,0 +1,17 @@
+{
+  "id": "893fd7cfafd0e9f3d556090550c81caa",
+  "package": "ru.oneme.app",
+  "app_version": "26.43.0",
+  "app_version_code": 6941,
+  "megler": "0.1.0.850",
+  "device": "Lumia 640",
+  "tier": "T1",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-05",
+  "source": "893fd7cfafd0e9f3d556090550c81caa"
+}
