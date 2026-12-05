@@ -2326,6 +2326,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report d81b5b7f6200c28da84580640b2daa70; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "org.ca.squawker",
+      "name": "Squawker",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 066784d53226b33143fecf6e7dd2e923; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
