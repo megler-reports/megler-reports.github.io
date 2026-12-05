@@ -1,0 +1,17 @@
+{
+  "id": "a404dbe4385eb6b2dba2f1553726b05f",
+  "package": "com.squareenix.laracroftgol",
+  "app_version": "1.2",
+  "app_version_code": 6,
+  "megler": "0.1.0.850",
+  "device": "Lumia 650",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-03",
+  "source": "a404dbe4385eb6b2dba2f1553726b05f"
+}

@@ -2196,6 +2196,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 5f8478f68ae47a375965b2b52c17ae0b; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.squareenix.laracroftgol",
+      "name": "Lara Croft",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report a404dbe4385eb6b2dba2f1553726b05f; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
