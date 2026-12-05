@@ -1,0 +1,17 @@
+{
+  "id": "5a0907684dac3ca849c6295e50b2fb85",
+  "package": "pw.hexagon.client",
+  "app_version": "2.217.64833",
+  "app_version_code": 73,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-05",
+  "source": "5a0907684dac3ca849c6295e50b2fb85"
+}
