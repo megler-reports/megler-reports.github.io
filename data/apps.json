@@ -2376,6 +2376,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 763f9d3d461c9baf1e7d3424fab2207f; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.raptisoft.Chuzzle2",
+      "name": "Chuzzle2",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 78c0ed8da4321bcbaf1cb99d3051dd6a; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

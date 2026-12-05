@@ -1,0 +1,17 @@
+{
+  "id": "78c0ed8da4321bcbaf1cb99d3051dd6a",
+  "package": "com.raptisoft.Chuzzle2",
+  "app_version": "2.4.0",
+  "app_version_code": 1630,
+  "megler": "0.1.0.850",
+  "device": "Lumia 1520",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-04",
+  "source": "78c0ed8da4321bcbaf1cb99d3051dd6a"
+}
