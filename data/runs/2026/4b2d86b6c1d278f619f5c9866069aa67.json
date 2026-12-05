@@ -1,0 +1,17 @@
+{
+  "id": "4b2d86b6c1d278f619f5c9866069aa67",
+  "package": "com.snapchat.android",
+  "app_version": "14.35.1.0",
+  "app_version_code": 332472,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-05",
+  "source": "4b2d86b6c1d278f619f5c9866069aa67"
+}
