@@ -1,0 +1,17 @@
+{
+  "id": "5f8478f68ae47a375965b2b52c17ae0b",
+  "package": "com.GoldenTricycle.ClarcPrem",
+  "app_version": "1.73",
+  "app_version_code": 91173,
+  "megler": "0.1.0.850",
+  "device": "Lumia 650",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-03",
+  "source": "5f8478f68ae47a375965b2b52c17ae0b"
+}

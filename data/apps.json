@@ -2186,6 +2186,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report b957945c4abb1f10dd28ad9e57a8d699; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.GoldenTricycle.ClarcPrem",
+      "name": "CLARC",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 5f8478f68ae47a375965b2b52c17ae0b; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
