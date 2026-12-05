@@ -2146,6 +2146,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 7131983b7ec880b6e7bb2c90d2655e6c; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.alekoleg.reading",
+      "name": "Devotional",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 78a8b27f9168a0ecfce9a2b27dbc0bf3; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
