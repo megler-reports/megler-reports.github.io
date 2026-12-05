@@ -1,0 +1,17 @@
+{
+  "id": "98247fc48c82fd8b7e20f2afc80671e6",
+  "package": "com.microsoft.office.officehubrow",
+  "app_version": "16.0.20722.20014",
+  "app_version_code": 45543729,
+  "megler": "0.1.0.850",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-03",
+  "source": "98247fc48c82fd8b7e20f2afc80671e6"
+}
