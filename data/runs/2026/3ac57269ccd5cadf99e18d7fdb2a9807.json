@@ -1,0 +1,17 @@
+{
+  "id": "3ac57269ccd5cadf99e18d7fdb2a9807",
+  "package": "com.smallhome.chuzzleclassic",
+  "app_version": "1.1",
+  "app_version_code": 2,
+  "megler": "0.1.0.850",
+  "device": "Lumia 1520",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-04",
+  "source": "3ac57269ccd5cadf99e18d7fdb2a9807"
+}
