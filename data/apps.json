@@ -2406,6 +2406,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 1e7f1bc89319265c2c2f43ab580a79f9; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.teskann.quax",
+      "name": "QuaX",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report c68d3c62c644d8ec174e31031d8f22f5; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

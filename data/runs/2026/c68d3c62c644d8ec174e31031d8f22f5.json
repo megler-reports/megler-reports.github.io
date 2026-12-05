@@ -1,0 +1,17 @@
+{
+  "id": "c68d3c62c644d8ec174e31031d8f22f5",
+  "package": "com.teskann.quax",
+  "app_version": "4.24.2",
+  "app_version_code": 400002067,
+  "megler": "0.1.0.850",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-05",
+  "source": "c68d3c62c644d8ec174e31031d8f22f5"
+}
