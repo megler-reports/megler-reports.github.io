@@ -1,0 +1,17 @@
+{
+  "id": "eebdd97779f503da6f1ab672d9e25a71",
+  "package": "com.maxxt.pcradio",
+  "app_version": "3.1.1",
+  "app_version_code": 191,
+  "megler": "0.1.0.849",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-02",
+  "source": "eebdd97779f503da6f1ab672d9e25a71"
+}
