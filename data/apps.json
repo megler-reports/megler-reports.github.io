@@ -2286,6 +2286,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 3ac57269ccd5cadf99e18d7fdb2a9807; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "ru.nspk.sbpay",
+      "name": "СБПэй",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 7a990ca6dc9dd844acdf4ec621330979; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
