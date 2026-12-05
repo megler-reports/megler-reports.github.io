@@ -2266,6 +2266,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 03c34d90ba03eca10c99e65f411635cd; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "net.zedge.android",
+      "name": "Zedge",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report b2e51ab42cc32974d1c6f7ef6583304b; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

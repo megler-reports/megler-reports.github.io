@@ -1,0 +1,17 @@
+{
+  "id": "b2e51ab42cc32974d1c6f7ef6583304b",
+  "package": "net.zedge.android",
+  "app_version": "9.46.1",
+  "app_version_code": 94600100,
+  "megler": "0.1.0.850",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-04",
+  "source": "b2e51ab42cc32974d1c6f7ef6583304b"
+}
