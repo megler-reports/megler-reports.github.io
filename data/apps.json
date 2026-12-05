@@ -2296,6 +2296,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 7a990ca6dc9dd844acdf4ec621330979; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.uc.browser.en",
+      "name": "UC Mini",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 2760c1b6f8e52c92b72c2919cd3a405c; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
