@@ -1,0 +1,17 @@
+{
+  "id": "7b03d14c44735e02f047dc6de6c99655",
+  "package": "org.thunderdog.challegram",
+  "app_version": "0.29.1.1817-armeabi-v7a",
+  "app_version_code": 1817301,
+  "megler": "0.1.0.826",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-04",
+  "source": "7b03d14c44735e02f047dc6de6c99655"
+}
