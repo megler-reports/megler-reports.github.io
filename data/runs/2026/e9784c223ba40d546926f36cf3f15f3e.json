@@ -1,0 +1,17 @@
+{
+  "id": "e9784c223ba40d546926f36cf3f15f3e",
+  "package": "com.zhiliaoapp.musically.go",
+  "app_version": "48.0.3",
+  "app_version_code": 480003,
+  "megler": "0.1.0.850",
+  "device": "NOKIA RM-1109_1000",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-04",
+  "source": "e9784c223ba40d546926f36cf3f15f3e"
+}
