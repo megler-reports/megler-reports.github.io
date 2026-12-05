@@ -1,0 +1,17 @@
+{
+  "id": "f24182786bfda961f2ff95b9d7985b46",
+  "package": "net.elvista.checkers",
+  "app_version": "2.7.9.19",
+  "app_version_code": 125,
+  "megler": "0.1.0.850",
+  "device": "Lumia 640",
+  "tier": "T1",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-04",
+  "source": "f24182786bfda961f2ff95b9d7985b46"
+}
