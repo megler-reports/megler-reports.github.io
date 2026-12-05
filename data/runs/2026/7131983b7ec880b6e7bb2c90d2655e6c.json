@@ -1,0 +1,17 @@
+{
+  "id": "7131983b7ec880b6e7bb2c90d2655e6c",
+  "package": "com.ebay.mobile",
+  "app_version": "6.283.0.1",
+  "app_version_code": 6283001,
+  "megler": "0.1.0.850",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-03",
+  "source": "7131983b7ec880b6e7bb2c90d2655e6c"
+}
