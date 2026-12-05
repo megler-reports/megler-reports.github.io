@@ -1,0 +1,17 @@
+{
+  "id": "9a887b86f8b2a7989f976ca55ecb0ebc",
+  "package": "com.microsoft.emmx",
+  "app_version": "158.0.4370.33",
+  "app_version_code": 437003320,
+  "megler": "0.1.0.850",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-03",
+  "source": "9a887b86f8b2a7989f976ca55ecb0ebc"
+}

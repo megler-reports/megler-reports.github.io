@@ -2226,6 +2226,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 98247fc48c82fd8b7e20f2afc80671e6; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.microsoft.emmx",
+      "name": "Edge",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 9a887b86f8b2a7989f976ca55ecb0ebc; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
