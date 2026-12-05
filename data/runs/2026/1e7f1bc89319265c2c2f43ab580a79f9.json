@@ -1,0 +1,17 @@
+{
+  "id": "1e7f1bc89319265c2c2f43ab580a79f9",
+  "package": "org.mozilla.firefox",
+  "app_version": "161.0.1",
+  "app_version_code": 2016199487,
+  "megler": "0.1.0.850",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-03",
+  "source": "1e7f1bc89319265c2c2f43ab580a79f9"
+}

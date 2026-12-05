@@ -2396,6 +2396,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 5ec7b95064a10805e5ef0fbcd8137b5a; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "org.mozilla.firefox",
+      "name": "Firefox",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 1e7f1bc89319265c2c2f43ab580a79f9; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
