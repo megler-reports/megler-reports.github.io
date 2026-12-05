@@ -2416,6 +2416,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report c68d3c62c644d8ec174e31031d8f22f5; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "ru.sberbank.sberkids",
+      "name": "СберKids",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 19947dea479794aab4f1bd8189698009; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

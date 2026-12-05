@@ -1,0 +1,17 @@
+{
+  "id": "19947dea479794aab4f1bd8189698009",
+  "package": "ru.sberbank.sberkids",
+  "app_version": "5.17.0",
+  "app_version_code": 2026082610,
+  "megler": "0.1.0.850",
+  "device": "Lumia 1520",
+  "tier": "T2",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-05",
+  "source": "19947dea479794aab4f1bd8189698009"
+}
