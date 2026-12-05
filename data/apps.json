@@ -2176,6 +2176,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report bec19998cf6b2c6313afd943e205e6a7; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.gameloft.android.ANMP.GloftGOHM",
+      "name": "Gods of Rome: Duelo de los Dioses",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report b957945c4abb1f10dd28ad9e57a8d699; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

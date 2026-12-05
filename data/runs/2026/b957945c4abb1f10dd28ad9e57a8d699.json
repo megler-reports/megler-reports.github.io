@@ -1,0 +1,17 @@
+{
+  "id": "b957945c4abb1f10dd28ad9e57a8d699",
+  "package": "com.gameloft.android.ANMP.GloftGOHM",
+  "app_version": "1.9.7a",
+  "app_version_code": 197022,
+  "megler": "0.1.0.850",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-03",
+  "source": "b957945c4abb1f10dd28ad9e57a8d699"
+}
