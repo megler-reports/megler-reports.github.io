@@ -1,0 +1,17 @@
+{
+  "id": "f76bc09fdf8d33560e313717df8d5402",
+  "package": "com.community.oneroom",
+  "app_version": "4.0.04.1119.02",
+  "app_version_code": 52120144,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-05",
+  "source": "f76bc09fdf8d33560e313717df8d5402"
+}

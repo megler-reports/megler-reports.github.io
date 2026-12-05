@@ -2426,6 +2426,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 19947dea479794aab4f1bd8189698009; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.community.oneroom",
+      "name": "MovieBox+",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report f76bc09fdf8d33560e313717df8d5402; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
