@@ -1,0 +1,17 @@
+{
+  "id": "39641e5ab86ebbcc960c918c1cf2c6b4",
+  "package": "com.whatsapp",
+  "app_version": "2.26.47.82",
+  "app_version_code": 264708200,
+  "megler": "0.1.0.850",
+  "device": "Lumia 640 XL",
+  "tier": "T1",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-04",
+  "source": "39641e5ab86ebbcc960c918c1cf2c6b4"
+}
