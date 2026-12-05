@@ -2246,6 +2246,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report c7b3c92e583eb4a1113f743a1eb1719d; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "smellymoo.sand",
+      "name": "песочница",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 5827aceb66abe3cffe46228bc499ce03; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

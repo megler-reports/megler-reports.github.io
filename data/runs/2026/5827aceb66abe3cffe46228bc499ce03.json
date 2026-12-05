@@ -1,0 +1,17 @@
+{
+  "id": "5827aceb66abe3cffe46228bc499ce03",
+  "package": "smellymoo.sand",
+  "app_version": "21.192 Rattlesnake",
+  "app_version_code": 21192,
+  "megler": "0.1.0.826",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-04",
+  "source": "5827aceb66abe3cffe46228bc499ce03"
+}
