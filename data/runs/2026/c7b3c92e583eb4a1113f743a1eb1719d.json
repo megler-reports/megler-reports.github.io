@@ -1,0 +1,17 @@
+{
+  "id": "c7b3c92e583eb4a1113f743a1eb1719d",
+  "package": "com.globe.gcash.android",
+  "app_version": "6.04.1",
+  "app_version_code": 1249,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-03",
+  "source": "c7b3c92e583eb4a1113f743a1eb1719d"
+}

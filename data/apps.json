@@ -2236,6 +2236,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 9a887b86f8b2a7989f976ca55ecb0ebc; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.globe.gcash.android",
+      "name": "GCash",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report c7b3c92e583eb4a1113f743a1eb1719d; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
