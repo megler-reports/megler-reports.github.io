@@ -2366,6 +2366,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 2ff13db8e24dde1a570cd5f20b9c9254; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.gameloft.android.ANMP.GloftAEHM",
+      "name": "Asphalt O",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 763f9d3d461c9baf1e7d3424fab2207f; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
