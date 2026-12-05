@@ -1,0 +1,17 @@
+{
+  "id": "12b2ae3f129694856836f1cf76638332",
+  "package": "ua.privatbank.ap24",
+  "app_version": "7.16.01",
+  "app_version_code": 71604,
+  "megler": "0.1.0.850",
+  "device": "NOKIA RM-1096_1002",
+  "tier": "T1",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-03",
+  "source": "12b2ae3f129694856836f1cf76638332"
+}

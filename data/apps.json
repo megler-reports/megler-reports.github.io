@@ -2156,6 +2156,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 78a8b27f9168a0ecfce9a2b27dbc0bf3; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "ua.privatbank.ap24",
+      "name": "Privat24",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 12b2ae3f129694856836f1cf76638332; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
