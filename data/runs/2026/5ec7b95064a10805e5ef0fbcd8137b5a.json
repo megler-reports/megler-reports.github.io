@@ -1,0 +1,17 @@
+{
+  "id": "5ec7b95064a10805e5ef0fbcd8137b5a",
+  "package": "hsa.free.files.compressor.unarchiver",
+  "app_version": "2.1.0",
+  "app_version_code": 129,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-04",
+  "source": "5ec7b95064a10805e5ef0fbcd8137b5a"
+}

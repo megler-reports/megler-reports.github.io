@@ -2386,6 +2386,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 78c0ed8da4321bcbaf1cb99d3051dd6a; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "hsa.free.files.compressor.unarchiver",
+      "name": "Zip File Reader",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 5ec7b95064a10805e5ef0fbcd8137b5a; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
