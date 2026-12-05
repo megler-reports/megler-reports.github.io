@@ -1,0 +1,17 @@
+{
+  "id": "03c34d90ba03eca10c99e65f411635cd",
+  "package": "com.gameloft.android.GloftLCEF",
+  "app_version": "1.0.2",
+  "app_version_code": 102,
+  "megler": "0.1.0.850",
+  "device": "NOKIA RM-1109_1000",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-04",
+  "source": "03c34d90ba03eca10c99e65f411635cd"
+}

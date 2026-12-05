@@ -2256,6 +2256,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 5827aceb66abe3cffe46228bc499ce03; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.gameloft.android.GloftLCEF",
+      "name": "Little Big City",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 03c34d90ba03eca10c99e65f411635cd; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
