@@ -2166,6 +2166,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 12b2ae3f129694856836f1cf76638332; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.gameloft.android.ANMP.GloftOKHM",
+      "name": "Rival Knights",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report bec19998cf6b2c6313afd943e205e6a7; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
