@@ -1,0 +1,17 @@
+{
+  "id": "e6bf4b9229dee72cbbf7d56b0285d8ea",
+  "package": "com.roblox.client",
+  "app_version": "2.748.1527",
+  "app_version_code": 22294,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-05",
+  "source": "e6bf4b9229dee72cbbf7d56b0285d8ea"
+}

@@ -2306,6 +2306,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 2760c1b6f8e52c92b72c2919cd3a405c; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.roblox.client",
+      "name": "Roblox",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report e6bf4b9229dee72cbbf7d56b0285d8ea; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
