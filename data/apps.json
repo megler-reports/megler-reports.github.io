@@ -2206,6 +2206,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report a404dbe4385eb6b2dba2f1553726b05f; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.google.android.contacts",
+      "name": "Contacts",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 0c05e7dbc7f48945c1a37145264f5bba; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
