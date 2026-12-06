@@ -1,0 +1,17 @@
+{
+  "id": "70a8c2f24b09b8fa08ace6429a632b2c",
+  "package": "com.tencent.mobileqq",
+  "app_version": "8.8.90",
+  "app_version_code": 2828,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-06",
+  "source": "70a8c2f24b09b8fa08ace6429a632b2c"
+}
