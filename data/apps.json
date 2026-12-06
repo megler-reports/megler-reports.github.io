@@ -2516,6 +2516,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report eb4a247f6c667e074dce2d38bfd84049; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "io.github.romanvht.byedpi",
+      "name": "ByeByeDPI",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 500a17cb43fd0d6a74750caa5173cf87; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

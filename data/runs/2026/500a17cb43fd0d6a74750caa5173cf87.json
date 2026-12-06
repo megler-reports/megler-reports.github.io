@@ -1,0 +1,17 @@
+{
+  "id": "500a17cb43fd0d6a74750caa5173cf87",
+  "package": "io.github.romanvht.byedpi",
+  "app_version": "1.8.2",
+  "app_version_code": 1820,
+  "megler": "0.1.0.850",
+  "device": "Lumia 735",
+  "tier": "T1",
+  "os_build": "10.0.15063.297",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-06",
+  "source": "500a17cb43fd0d6a74750caa5173cf87"
+}
