@@ -2506,6 +2506,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 6d63d6ccb4ac7ce0a58422f047c32b4a; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "acr.browser.lightning",
+      "name": "Lightning",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report eb4a247f6c667e074dce2d38bfd84049; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

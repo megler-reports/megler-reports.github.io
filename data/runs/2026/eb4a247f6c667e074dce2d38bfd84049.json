@@ -1,0 +1,17 @@
+{
+  "id": "eb4a247f6c667e074dce2d38bfd84049",
+  "package": "acr.browser.lightning",
+  "app_version": "4.4.0",
+  "app_version_code": 89,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-06",
+  "source": "eb4a247f6c667e074dce2d38bfd84049"
+}
