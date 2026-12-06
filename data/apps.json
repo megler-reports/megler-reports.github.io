@@ -2496,6 +2496,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 94040e6f66cb0bed4e5225c112cb3ad5; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.ftband.mono",
+      "name": "monobank",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 6d63d6ccb4ac7ce0a58422f047c32b4a; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
