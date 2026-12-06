@@ -1,0 +1,17 @@
+{
+  "id": "9208beb91fc327a1f545ecc0d4e1ea29",
+  "package": "com.android.vending",
+  "app_version": "53.7.23-24 [0] [PR] 1001145691",
+  "app_version_code": 85372300,
+  "megler": "0.1.0.850",
+  "device": "Lumia 735",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-06",
+  "source": "9208beb91fc327a1f545ecc0d4e1ea29"
+}
