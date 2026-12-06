@@ -2526,6 +2526,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 500a17cb43fd0d6a74750caa5173cf87; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.adsk.sketchbook",
+      "name": "Sketchbook",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report e75c3f02ec0267bb32d8256250ac3abd; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

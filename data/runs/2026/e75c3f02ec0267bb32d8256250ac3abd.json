@@ -1,0 +1,17 @@
+{
+  "id": "e75c3f02ec0267bb32d8256250ac3abd",
+  "package": "com.adsk.sketchbook",
+  "app_version": "6.3.0",
+  "app_version_code": 454269,
+  "megler": "0.1.0.850",
+  "device": "ALCATEL 6071W",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-06",
+  "source": "e75c3f02ec0267bb32d8256250ac3abd"
+}
