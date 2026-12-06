@@ -1,0 +1,17 @@
+{
+  "id": "56c3f895ac82433062bb48842ab9dcc2",
+  "package": "org.localsend.localsend_app",
+  "app_version": "1.17.0",
+  "app_version_code": 582,
+  "megler": "0.1.0.850",
+  "device": "Lumia 640",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-06",
+  "source": "56c3f895ac82433062bb48842ab9dcc2"
+}
