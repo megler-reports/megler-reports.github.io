@@ -1,0 +1,17 @@
+{
+  "id": "2cad5e4bf26c16b4138ebce50d0705fa",
+  "package": "su.happ.proxyutility",
+  "app_version": "4.13.0",
+  "app_version_code": 1773,
+  "megler": "0.1.0.850",
+  "device": "Lumia 735",
+  "tier": "T1",
+  "os_build": "10.0.15063.297",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-06",
+  "source": "2cad5e4bf26c16b4138ebce50d0705fa"
+}
