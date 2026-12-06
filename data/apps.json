@@ -2456,6 +2456,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report cb7c51d3dd135946b985056b175a9908; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.devolverdigital.hotlinemiami",
+      "name": "Hotline Miami",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report afff49bfdff7d8f504c25f06243efd3f; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

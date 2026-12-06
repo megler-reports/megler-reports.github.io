@@ -1,0 +1,17 @@
+{
+  "id": "afff49bfdff7d8f504c25f06243efd3f",
+  "package": "com.devolverdigital.hotlinemiami",
+  "app_version": "1.0.180",
+  "app_version_code": 1000180,
+  "megler": "0.1.0.850",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-05",
+  "source": "afff49bfdff7d8f504c25f06243efd3f"
+}
