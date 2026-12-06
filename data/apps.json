@@ -2446,6 +2446,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report c602cc4a836605e46f782533a84ca745; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.dolarapp",
+      "name": "ARQ",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report cb7c51d3dd135946b985056b175a9908; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
