@@ -2466,6 +2466,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report afff49bfdff7d8f504c25f06243efd3f; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.tencent.qqlite",
+      "name": "QQ",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report d47bb4e58954565c749c64f81f209031; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
