@@ -1,0 +1,17 @@
+{
+  "id": "c4913ca12458035c4503043d5aec50ff",
+  "package": "com.aurora.store",
+  "app_version": "4.8.5",
+  "app_version_code": 77,
+  "megler": "0.1.0.850",
+  "device": "Lumia 640 XL",
+  "tier": "T1",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-06",
+  "source": "c4913ca12458035c4503043d5aec50ff"
+}
