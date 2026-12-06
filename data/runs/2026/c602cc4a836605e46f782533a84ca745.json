@@ -1,0 +1,17 @@
+{
+  "id": "c602cc4a836605e46f782533a84ca745",
+  "package": "com.thylacinestudios.siralimultimate",
+  "app_version": "1.1.0",
+  "app_version_code": 1001000,
+  "megler": "0.1.0.850",
+  "device": "NOKIA RM-1096_1002",
+  "tier": "T1",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-05",
+  "source": "c602cc4a836605e46f782533a84ca745"
+}
