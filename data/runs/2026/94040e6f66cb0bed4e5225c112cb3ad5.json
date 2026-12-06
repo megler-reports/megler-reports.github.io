@@ -1,0 +1,17 @@
+{
+  "id": "94040e6f66cb0bed4e5225c112cb3ad5",
+  "package": "com.and.games505.Terraria",
+  "app_version": "1.4.6.2.1",
+  "app_version_code": 301771,
+  "megler": "0.1.0.850",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-06",
+  "source": "94040e6f66cb0bed4e5225c112cb3ad5"
+}

@@ -2486,6 +2486,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 70a8c2f24b09b8fa08ace6429a632b2c; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.and.games505.Terraria",
+      "name": "Terraria",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 94040e6f66cb0bed4e5225c112cb3ad5; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
