@@ -1,0 +1,17 @@
+{
+  "id": "f4073a6c2fdc5929a939c087317eb9cc",
+  "package": "io.homeassistant.companion.android.minimal",
+  "app_version": "2026.11.1-minimal",
+  "app_version_code": 25506,
+  "megler": "0.1.0.880",
+  "device": "ALCATEL 6071W",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-07",
+  "source": "f4073a6c2fdc5929a939c087317eb9cc"
+}
