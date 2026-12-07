@@ -1,0 +1,17 @@
+{
+  "id": "e36ed30608b92efa7d3c12fa00d95a22",
+  "package": "com.brave.browser",
+  "app_version": "1.100.62",
+  "app_version_code": 430006200,
+  "megler": "0.1.0.880",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-07",
+  "source": "e36ed30608b92efa7d3c12fa00d95a22"
+}

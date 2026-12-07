@@ -2556,6 +2556,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report f4073a6c2fdc5929a939c087317eb9cc; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.brave.browser",
+      "name": "Brave",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report e36ed30608b92efa7d3c12fa00d95a22; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
