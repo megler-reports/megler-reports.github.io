@@ -2536,6 +2536,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report e75c3f02ec0267bb32d8256250ac3abd; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "sh.haven.app",
+      "name": "Haven",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 820f792b6af660d4abc36e0e168cb9e0; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

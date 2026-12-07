@@ -1,0 +1,17 @@
+{
+  "id": "820f792b6af660d4abc36e0e168cb9e0",
+  "package": "sh.haven.app",
+  "app_version": "6.0.22",
+  "app_version_code": 10403,
+  "megler": "0.1.0.880",
+  "device": "ALCATEL 6071W",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-06",
+  "source": "820f792b6af660d4abc36e0e168cb9e0"
+}
