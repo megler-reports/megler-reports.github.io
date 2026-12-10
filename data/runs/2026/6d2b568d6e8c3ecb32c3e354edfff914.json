@@ -1,0 +1,17 @@
+{
+  "id": "6d2b568d6e8c3ecb32c3e354edfff914",
+  "package": "com.facebook.katana",
+  "app_version": "588.0.0.42.55",
+  "app_version_code": 707615135,
+  "megler": "0.1.0.881",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-10",
+  "source": "6d2b568d6e8c3ecb32c3e354edfff914"
+}
