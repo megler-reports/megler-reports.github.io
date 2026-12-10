@@ -1,0 +1,17 @@
+{
+  "id": "50826006f7f5bbd493a8090a09729933",
+  "package": "com.anthropic.claude",
+  "app_version": "1.261113.19",
+  "app_version_code": 26111319,
+  "megler": "0.1.0.884",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-10",
+  "source": "50826006f7f5bbd493a8090a09729933"
+}
