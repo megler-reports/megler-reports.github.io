@@ -1,0 +1,17 @@
+{
+  "id": "29e9c9df166f85872a1303ee8fc5d8c8",
+  "package": "com.microsoft.emmx",
+  "app_version": "158.0.4370.56",
+  "app_version_code": 437005620,
+  "megler": "0.1.0.850",
+  "device": "NOKIA NEO",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-09",
+  "source": "29e9c9df166f85872a1303ee8fc5d8c8"
+}
