@@ -1,0 +1,17 @@
+{
+  "id": "56e73cc52c3c09bcbe88d87a180c1af2",
+  "package": "io.github.romanvht.byedpi",
+  "app_version": "1.8.2",
+  "app_version_code": 1820,
+  "megler": "0.1.0.884",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "56e73cc52c3c09bcbe88d87a180c1af2"
+}
