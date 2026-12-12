@@ -1,0 +1,17 @@
+{
+  "id": "bbc4e45d709c8ad70994f92570001f9c",
+  "package": "com.netflix.mediaclient",
+  "app_version": "9.95.0 build 3 74836",
+  "app_version_code": 74836,
+  "megler": "0.1.0.885",
+  "device": "Lumia 1520",
+  "tier": "T2",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-12",
+  "source": "bbc4e45d709c8ad70994f92570001f9c"
+}
