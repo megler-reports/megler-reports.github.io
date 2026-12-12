@@ -2746,6 +2746,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 7c17b9a3ff8da74ccf6fb3fcced2bf49; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.yandex.iot",
+      "name": "Умный Дом",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 5362b3ef4d488f194eae37a575c2d15b; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
