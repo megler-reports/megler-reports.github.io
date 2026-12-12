@@ -2776,6 +2776,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report cab7f073fc85c1b8f2116968877cc8d1; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "net.one97.paytm",
+      "name": "Paytm",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 56063a75bffa58655273844c202d05d1; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

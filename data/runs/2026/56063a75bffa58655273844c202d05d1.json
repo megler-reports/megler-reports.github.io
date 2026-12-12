@@ -1,0 +1,17 @@
+{
+  "id": "56063a75bffa58655273844c202d05d1",
+  "package": "net.one97.paytm",
+  "app_version": "10.87.6",
+  "app_version_code": 722056,
+  "megler": "0.1.0.880",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "56063a75bffa58655273844c202d05d1"
+}
