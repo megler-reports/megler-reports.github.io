@@ -2716,6 +2716,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report fee0a883d9e54168f1d53c1307289638; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.nu.production",
+      "name": "Nubank",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report a50a63a121f7d0bdeeb2d7fce9858966; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

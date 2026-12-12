@@ -1,0 +1,17 @@
+{
+  "id": "a50a63a121f7d0bdeeb2d7fce9858966",
+  "package": "com.nu.production",
+  "app_version": "10.10.40-minApi28",
+  "app_version_code": 1000136932,
+  "megler": "0.1.0.699",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-09",
+  "source": "a50a63a121f7d0bdeeb2d7fce9858966"
+}
