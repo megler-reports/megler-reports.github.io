@@ -2806,6 +2806,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 78702866aacf925ee2a87a02dddf272b; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.ottplay.ottplay",
+      "name": "Televizo",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 4fb778b9a3b94c86e10745df6bf908a8; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

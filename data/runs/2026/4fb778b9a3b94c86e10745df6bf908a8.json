@@ -1,0 +1,17 @@
+{
+  "id": "4fb778b9a3b94c86e10745df6bf908a8",
+  "package": "com.ottplay.ottplay",
+  "app_version": "1.9.9.44-g",
+  "app_version_code": 635,
+  "megler": "0.1.0.880",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "4fb778b9a3b94c86e10745df6bf908a8"
+}
