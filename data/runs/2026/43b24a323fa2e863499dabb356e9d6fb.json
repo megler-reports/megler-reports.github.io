@@ -1,0 +1,17 @@
+{
+  "id": "43b24a323fa2e863499dabb356e9d6fb",
+  "package": "com.chotot.vn",
+  "app_version": "5.59.0",
+  "app_version_code": 1055900,
+  "megler": "0.1.0.884",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-12",
+  "source": "43b24a323fa2e863499dabb356e9d6fb"
+}

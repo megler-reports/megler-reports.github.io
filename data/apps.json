@@ -2656,6 +2656,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 12f3aa69a491ed59034be0307f2c7038; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.chotot.vn",
+      "name": "Chợ Tốt",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 43b24a323fa2e863499dabb356e9d6fb; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
