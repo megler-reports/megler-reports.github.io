@@ -1,0 +1,17 @@
+{
+  "id": "8d1feab50010df6d3d2c80f277886c7e",
+  "package": "com.xm.csee",
+  "app_version": "7.9.8_G",
+  "app_version_code": 79830,
+  "megler": "0.1.0.884",
+  "device": "NOKIA Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-09",
+  "source": "8d1feab50010df6d3d2c80f277886c7e"
+}

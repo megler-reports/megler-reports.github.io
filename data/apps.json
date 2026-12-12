@@ -2726,6 +2726,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report a50a63a121f7d0bdeeb2d7fce9858966; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.xm.csee",
+      "name": "iCSee",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 8d1feab50010df6d3d2c80f277886c7e; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
