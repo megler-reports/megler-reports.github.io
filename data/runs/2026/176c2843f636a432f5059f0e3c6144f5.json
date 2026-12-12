@@ -1,0 +1,17 @@
+{
+  "id": "176c2843f636a432f5059f0e3c6144f5",
+  "package": "com.smile.gifmaker",
+  "app_version": "8.3.60.17883",
+  "app_version_code": 17883,
+  "megler": "0.1.0.885",
+  "device": "NOKIA MI4",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-12",
+  "source": "176c2843f636a432f5059f0e3c6144f5"
+}

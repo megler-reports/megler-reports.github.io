@@ -2636,6 +2636,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 0d126aace8e098f45974c470bcf2c6ab; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.smile.gifmaker",
+      "name": "快手",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 176c2843f636a432f5059f0e3c6144f5; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
