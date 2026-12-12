@@ -2646,6 +2646,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 176c2843f636a432f5059f0e3c6144f5; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.eg.android.AlipayGphone",
+      "name": "支付宝",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 12f3aa69a491ed59034be0307f2c7038; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
