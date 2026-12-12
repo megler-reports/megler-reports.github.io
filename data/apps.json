@@ -2616,6 +2616,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report ab5cc91ef4b95d5d65bb20be3cc5f07f; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.vpn.lat",
+      "name": "VPN.lat",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report cfc94583ced60778a1ec87cae31180e3; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
