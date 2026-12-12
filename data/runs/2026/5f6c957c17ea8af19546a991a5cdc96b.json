@@ -1,0 +1,17 @@
+{
+  "id": "5f6c957c17ea8af19546a991a5cdc96b",
+  "package": "com.gameloft.android.ANMP.GloftAGHM",
+  "app_version": "1.7.7a",
+  "app_version_code": 17701,
+  "megler": "0.1.0.880",
+  "device": "MicrosoftMDG RM-1116_11258",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-07",
+  "source": "5f6c957c17ea8af19546a991a5cdc96b"
+}
