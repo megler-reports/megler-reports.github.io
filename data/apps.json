@@ -2666,6 +2666,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 43b24a323fa2e863499dabb356e9d6fb; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "io.github.glitch228.kaisoku",
+      "name": "Kaisoku",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 6bac0c13075f0f543714f327f91d4031; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

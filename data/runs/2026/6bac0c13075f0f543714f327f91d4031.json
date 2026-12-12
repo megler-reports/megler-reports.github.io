@@ -1,0 +1,17 @@
+{
+  "id": "6bac0c13075f0f543714f327f91d4031",
+  "package": "io.github.glitch228.kaisoku",
+  "app_version": "9.8.7-beta11",
+  "app_version_code": 2095,
+  "megler": "0.1.0.884",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-10",
+  "source": "6bac0c13075f0f543714f327f91d4031"
+}
