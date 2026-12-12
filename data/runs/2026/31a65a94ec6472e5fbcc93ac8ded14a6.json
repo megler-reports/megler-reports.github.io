@@ -1,0 +1,17 @@
+{
+  "id": "31a65a94ec6472e5fbcc93ac8ded14a6",
+  "package": "io.github.landwarderer.futon",
+  "app_version": "10.0",
+  "app_version_code": 100000,
+  "megler": "0.1.0.884",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-10",
+  "source": "31a65a94ec6472e5fbcc93ac8ded14a6"
+}

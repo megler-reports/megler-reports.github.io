@@ -2586,6 +2586,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 41681da3f80aabc94f9bb1a1dbf2fd36; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "io.github.landwarderer.futon",
+      "name": "Futon",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 31a65a94ec6472e5fbcc93ac8ded14a6; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
