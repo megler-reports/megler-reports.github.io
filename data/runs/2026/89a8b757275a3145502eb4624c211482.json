@@ -1,0 +1,17 @@
+{
+  "id": "89a8b757275a3145502eb4624c211482",
+  "package": "com.google.android.gm",
+  "app_version": "2026.11.09.1019722178.Release",
+  "app_version_code": 66177385,
+  "megler": "0.1.0.880",
+  "device": "NOKIA Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-07",
+  "source": "89a8b757275a3145502eb4624c211482"
+}
