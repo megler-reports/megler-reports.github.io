@@ -1,0 +1,17 @@
+{
+  "id": "9a2e4ea067d812914ff3fc12e4545806",
+  "package": "com.android.chrome",
+  "app_version": "138.0.7204.179",
+  "app_version_code": 720417921,
+  "megler": "0.1.0.880",
+  "device": "Lumia 650",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "9a2e4ea067d812914ff3fc12e4545806"
+}
