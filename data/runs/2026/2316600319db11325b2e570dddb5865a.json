@@ -1,0 +1,17 @@
+{
+  "id": "2316600319db11325b2e570dddb5865a",
+  "package": "com.shazam.android",
+  "app_version": "17.2.0-261126",
+  "app_version_code": 1700200,
+  "megler": "0.1.0.880",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "2316600319db11325b2e570dddb5865a"
+}
