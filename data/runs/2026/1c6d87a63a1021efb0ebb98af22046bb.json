@@ -1,0 +1,17 @@
+{
+  "id": "1c6d87a63a1021efb0ebb98af22046bb",
+  "package": "com.sec.android.app.sbrowser",
+  "app_version": "31.0.0.81",
+  "app_version_code": 1310081500,
+  "megler": "0.1.0.880",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "1c6d87a63a1021efb0ebb98af22046bb"
+}

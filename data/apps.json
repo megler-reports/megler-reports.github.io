@@ -2676,6 +2676,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 6bac0c13075f0f543714f327f91d4031; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.sec.android.app.sbrowser",
+      "name": "Samsung Browser",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 1c6d87a63a1021efb0ebb98af22046bb; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
