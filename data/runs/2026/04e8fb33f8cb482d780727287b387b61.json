@@ -1,0 +1,17 @@
+{
+  "id": "04e8fb33f8cb482d780727287b387b61",
+  "package": "com.eg.android.AlipayGphone",
+  "app_version": "10.3.0.112811",
+  "app_version_code": 126,
+  "megler": "0.1.0.880",
+  "device": "Lumia 830",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-07",
+  "source": "04e8fb33f8cb482d780727287b387b61"
+}
