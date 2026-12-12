@@ -1,0 +1,17 @@
+{
+  "id": "15cd72beac1463bf0fb4791eb77f7dbd",
+  "package": "com.zhiliaoapp.musically.go",
+  "app_version": "48.1.2",
+  "app_version_code": 480102,
+  "megler": "0.1.0.885",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-10",
+  "source": "15cd72beac1463bf0fb4791eb77f7dbd"
+}
