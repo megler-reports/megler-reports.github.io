@@ -2766,6 +2766,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 78d4051e6412c2c26d5d8f66f3f08ccf; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "cn.cntvnews",
+      "name": "央视新闻",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report cab7f073fc85c1b8f2116968877cc8d1; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

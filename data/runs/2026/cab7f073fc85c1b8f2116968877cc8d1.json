@@ -1,0 +1,17 @@
+{
+  "id": "cab7f073fc85c1b8f2116968877cc8d1",
+  "package": "cn.cntvnews",
+  "app_version": "10.2.0",
+  "app_version_code": 100200,
+  "megler": "0.1.0.880",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-07",
+  "source": "cab7f073fc85c1b8f2116968877cc8d1"
+}
