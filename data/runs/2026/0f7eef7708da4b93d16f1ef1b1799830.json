@@ -1,0 +1,17 @@
+{
+  "id": "0f7eef7708da4b93d16f1ef1b1799830",
+  "package": "com.google.android.gms",
+  "app_version": "26.41.31 (100300-1002748488)",
+  "app_version_code": 264131009,
+  "megler": "0.1.0.880",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "0f7eef7708da4b93d16f1ef1b1799830"
+}

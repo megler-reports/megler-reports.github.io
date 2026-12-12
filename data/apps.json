@@ -2686,6 +2686,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 1c6d87a63a1021efb0ebb98af22046bb; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.google.android.gms",
+      "name": "Сервисы Google Play",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 0f7eef7708da4b93d16f1ef1b1799830; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
