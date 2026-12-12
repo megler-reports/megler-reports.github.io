@@ -1,0 +1,17 @@
+{
+  "id": "1ab69ebc3ee56c928712d348e8309263",
+  "package": "com.ruanmei.ithome",
+  "app_version": "9.55",
+  "app_version_code": 20009551,
+  "megler": "0.1.0.885",
+  "device": "ALCATEL 6071W",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-11",
+  "source": "1ab69ebc3ee56c928712d348e8309263"
+}
