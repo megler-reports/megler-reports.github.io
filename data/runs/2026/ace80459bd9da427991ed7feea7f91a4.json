@@ -1,0 +1,17 @@
+{
+  "id": "ace80459bd9da427991ed7feea7f91a4",
+  "package": "com.instagram.android",
+  "app_version": "458.0.0.58.163",
+  "app_version_code": 386421821,
+  "megler": "0.1.0.885",
+  "device": "NOKIA 6071W",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-12",
+  "source": "ace80459bd9da427991ed7feea7f91a4"
+}
