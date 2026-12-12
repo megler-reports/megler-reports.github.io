@@ -1,0 +1,17 @@
+{
+  "id": "0d126aace8e098f45974c470bcf2c6ab",
+  "package": "com.github.metacubex.clash.meta",
+  "app_version": "2.11.37.Meta",
+  "app_version_code": 211037,
+  "megler": "0.1.0.885",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-11",
+  "source": "0d126aace8e098f45974c470bcf2c6ab"
+}

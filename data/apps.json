@@ -2626,6 +2626,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report cfc94583ced60778a1ec87cae31180e3; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.github.metacubex.clash.meta",
+      "name": "Clash Meta for Android",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 0d126aace8e098f45974c470bcf2c6ab; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
