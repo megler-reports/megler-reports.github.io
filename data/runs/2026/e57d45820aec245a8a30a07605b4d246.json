@@ -1,0 +1,17 @@
+{
+  "id": "e57d45820aec245a8a30a07605b4d246",
+  "package": "com.netease.cloudmusic",
+  "app_version": "9.6.40",
+  "app_version_code": 9006040,
+  "megler": "0.1.0.884",
+  "device": "ALCATEL 6071W",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-09",
+  "source": "e57d45820aec245a8a30a07605b4d246"
+}
