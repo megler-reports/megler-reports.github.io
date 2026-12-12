@@ -1,0 +1,17 @@
+{
+  "id": "0030a0b4665f00f7d8ea12327f77ec2d",
+  "package": "com.ichi2.anki",
+  "app_version": "2.25.3",
+  "app_version_code": 122503300,
+  "megler": "0.1.0.880",
+  "device": "MicrosoftMDG RM-1985_11302",
+  "tier": "T1",
+  "os_build": "10.0.15063.297",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-07",
+  "source": "0030a0b4665f00f7d8ea12327f77ec2d"
+}
