@@ -1,0 +1,17 @@
+{
+  "id": "834c27f8b14dc9b655a09dd7123324c5",
+  "package": "ai.character.app",
+  "app_version": "1.17.4",
+  "app_version_code": 162,
+  "megler": "0.1.0.880",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "834c27f8b14dc9b655a09dd7123324c5"
+}

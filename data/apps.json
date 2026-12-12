@@ -2696,6 +2696,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 0f7eef7708da4b93d16f1ef1b1799830; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "ai.character.app",
+      "name": "Character.AI",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 834c27f8b14dc9b655a09dd7123324c5; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
