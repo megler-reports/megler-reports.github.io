@@ -1,0 +1,17 @@
+{
+  "id": "231fc6a3548a15777fd7f14867a47408",
+  "package": "com.brave.browser",
+  "app_version": "1.100.62",
+  "app_version_code": 430006200,
+  "megler": "0.1.0.884",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-09",
+  "source": "231fc6a3548a15777fd7f14867a47408"
+}
