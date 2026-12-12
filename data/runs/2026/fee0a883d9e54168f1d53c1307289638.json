@@ -1,0 +1,17 @@
+{
+  "id": "fee0a883d9e54168f1d53c1307289638",
+  "package": "com.zhiliaoapp.musically",
+  "app_version": "37.4.4",
+  "app_version_code": 2023704040,
+  "megler": "0.1.0.850",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "fee0a883d9e54168f1d53c1307289638"
+}
