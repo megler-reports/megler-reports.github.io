@@ -1,0 +1,17 @@
+{
+  "id": "a77626acba4f351f2e5182d70d2f4dc0",
+  "package": "com.spotify.music",
+  "app_version": "9.2.6.2785",
+  "app_version_code": 149179431,
+  "megler": "0.1.0.880",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "a77626acba4f351f2e5182d70d2f4dc0"
+}
