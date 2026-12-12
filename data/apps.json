@@ -2606,6 +2606,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report b34719a3322ce7e2626e3690a00013ff; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.netease.cloudmusic",
+      "name": "网易云音乐",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report ab5cc91ef4b95d5d65bb20be3cc5f07f; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
