@@ -2816,6 +2816,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 4fb778b9a3b94c86e10745df6bf908a8; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.hyperdotstudios.swampattack2",
+      "name": "Swamp Attack 2",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 2029d2587f06303fb64af5763f44884a; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
