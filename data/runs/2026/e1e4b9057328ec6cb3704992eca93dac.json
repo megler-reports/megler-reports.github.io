@@ -1,0 +1,17 @@
+{
+  "id": "e1e4b9057328ec6cb3704992eca93dac",
+  "package": "org.mozilla.firefox",
+  "app_version": "160.0.1",
+  "app_version_code": 2016196679,
+  "megler": "0.1.0.884",
+  "device": "NOKIA Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-09",
+  "source": "e1e4b9057328ec6cb3704992eca93dac"
+}
