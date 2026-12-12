@@ -1,0 +1,17 @@
+{
+  "id": "b34719a3322ce7e2626e3690a00013ff",
+  "package": "mark.via",
+  "app_version": "7.5.0",
+  "app_version_code": 20261125,
+  "megler": "0.1.0.885",
+  "device": "Lumia 650",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-10",
+  "source": "b34719a3322ce7e2626e3690a00013ff"
+}
