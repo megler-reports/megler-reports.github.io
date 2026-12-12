@@ -1,0 +1,17 @@
+{
+  "id": "ea8993cf131de95f2f7de09dfb89f319",
+  "package": "com.reddit.frontpage",
+  "app_version": "2026.48.2",
+  "app_version_code": 2648040,
+  "megler": "0.1.0.880",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "ea8993cf131de95f2f7de09dfb89f319"
+}
