@@ -1,0 +1,17 @@
+{
+  "id": "b186c5360a1bb09af0534a5c720dc30f",
+  "package": "com.facebook.lite",
+  "app_version": "541.0.0.4.111",
+  "app_version_code": 517701968,
+  "megler": "0.1.0.880",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "b186c5360a1bb09af0534a5c720dc30f"
+}
