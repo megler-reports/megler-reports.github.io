@@ -1,0 +1,17 @@
+{
+  "id": "58c87d49c5e9a885b573caf250fd73a2",
+  "package": "com.google.android.apps.translate",
+  "app_version": "10.44.66.1019099605.2-release",
+  "app_version_code": 701136001,
+  "megler": "0.1.0.880",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-08",
+  "source": "58c87d49c5e9a885b573caf250fd73a2"
+}
