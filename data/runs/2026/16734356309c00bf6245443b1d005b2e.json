@@ -1,0 +1,17 @@
+{
+  "id": "16734356309c00bf6245443b1d005b2e",
+  "package": "com.rockstargames.gtavc",
+  "app_version": "1.03",
+  "app_version_code": 13,
+  "megler": "0.1.0.880",
+  "device": "Lumia 640 XL",
+  "tier": "T1",
+  "os_build": "10.0.15237.0",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-09",
+  "source": "16734356309c00bf6245443b1d005b2e"
+}
