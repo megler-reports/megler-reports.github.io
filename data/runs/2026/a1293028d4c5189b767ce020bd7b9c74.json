@@ -1,0 +1,17 @@
+{
+  "id": "a1293028d4c5189b767ce020bd7b9c74",
+  "package": "com.android.chrome",
+  "app_version": "158.0.8127.94",
+  "app_version_code": 812709400,
+  "megler": "0.1.0.880",
+  "device": "NOKIA 6071W",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-10",
+  "source": "a1293028d4c5189b767ce020bd7b9c74"
+}
