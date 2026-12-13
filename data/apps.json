@@ -2826,6 +2826,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 2029d2587f06303fb64af5763f44884a; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.imvu.mobilecordova",
+      "name": "IMVU",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report e2cf799c2ab19ae670877642821999b9; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
