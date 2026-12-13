@@ -2836,6 +2836,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report e2cf799c2ab19ae670877642821999b9; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "net.bac.sbe.android",
+      "name": "BancaMovil",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report b57a48da2626e349866da9b8a6daeff4; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
