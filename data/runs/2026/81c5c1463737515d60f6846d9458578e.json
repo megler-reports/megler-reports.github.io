@@ -1,0 +1,17 @@
+{
+  "id": "81c5c1463737515d60f6846d9458578e",
+  "package": "com.snapchat.android",
+  "app_version": "14.35.1.0",
+  "app_version_code": 332472,
+  "megler": "0.1.0.891",
+  "device": "Lumia 650",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-14",
+  "source": "81c5c1463737515d60f6846d9458578e"
+}
