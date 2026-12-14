@@ -1,0 +1,17 @@
+{
+  "id": "aea3c3ae4f19012c14bf1cae58ed8280",
+  "package": "com.block.juggle",
+  "app_version": "11.1.8",
+  "app_version_code": 11180,
+  "megler": "0.1.0.891",
+  "device": "MicrosoftMDG RM-1116_11258",
+  "tier": "T2",
+  "os_build": "10.0.15063.297",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-14",
+  "source": "aea3c3ae4f19012c14bf1cae58ed8280"
+}
