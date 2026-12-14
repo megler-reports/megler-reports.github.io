@@ -1,0 +1,17 @@
+{
+  "id": "167d697010c1b09c55f9ad46f8e1dc0e",
+  "package": "ai.photo.generator.editor.fotos.ai.image.app.free",
+  "app_version": "2.2.0",
+  "app_version_code": 283,
+  "megler": "0.1.0.891",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-14",
+  "source": "167d697010c1b09c55f9ad46f8e1dc0e"
+}

@@ -2896,6 +2896,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 5cf0f9b3cdfcfd547090571a21d34060; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "ai.photo.generator.editor.fotos.ai.image.app.free",
+      "name": "MuseLab - AI Photo Generator",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 167d697010c1b09c55f9ad46f8e1dc0e; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
