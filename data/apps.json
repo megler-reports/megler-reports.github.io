@@ -2946,6 +2946,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report a9bffd2d6a26721068881bef23ac6fca; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.supercell.clashofclans",
+      "name": "Clash of Clans",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report dceec028f9cf3906f75cfa021967b6b3; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

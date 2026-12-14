@@ -1,0 +1,17 @@
+{
+  "id": "dceec028f9cf3906f75cfa021967b6b3",
+  "package": "com.supercell.clashofclans",
+  "app_version": "19.32.4",
+  "app_version_code": 190032005,
+  "megler": "0.1.0.891",
+  "device": "NOKIA Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-14",
+  "source": "dceec028f9cf3906f75cfa021967b6b3"
+}
