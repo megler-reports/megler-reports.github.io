@@ -2936,6 +2936,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report d3524077071fe2edfe30a25007dce802; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.mobile.legends",
+      "name": "Mobile Legends: Bang Bang",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report a9bffd2d6a26721068881bef23ac6fca; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
