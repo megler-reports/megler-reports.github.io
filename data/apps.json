@@ -2916,6 +2916,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 0365b71d013ea42ab5aca0aef3eeb936; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.samanpr.blu",
+      "name": "blu",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 217dee62f6af3b603d8de70e7b6665ca; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
