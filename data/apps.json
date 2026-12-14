@@ -2926,6 +2926,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 217dee62f6af3b603d8de70e7b6665ca; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.shopee.vn",
+      "name": "Shopee",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report d3524077071fe2edfe30a25007dce802; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
