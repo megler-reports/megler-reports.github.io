@@ -1,0 +1,17 @@
+{
+  "id": "0365b71d013ea42ab5aca0aef3eeb936",
+  "package": "com.chrome.canary",
+  "app_version": "161.0.8216.0",
+  "app_version_code": 821600000,
+  "megler": "0.1.0.891",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-14",
+  "source": "0365b71d013ea42ab5aca0aef3eeb936"
+}
