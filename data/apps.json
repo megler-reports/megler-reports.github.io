@@ -2876,6 +2876,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 3f573c740769d562cfbd4e6a3107760b; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.wechat.ce",
+      "name": "WearWX",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 32015ad3d0158a770ac401d243516897; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
