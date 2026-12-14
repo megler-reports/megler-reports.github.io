@@ -1,0 +1,17 @@
+{
+  "id": "2f4e213cfe84936a0d601959282eddb7",
+  "package": "com.microsoft.emmx",
+  "app_version": "110.0.1587.61",
+  "app_version_code": 158706110,
+  "megler": "0.1.0.891",
+  "device": "NOKIA RM-1116_11258",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-14",
+  "source": "2f4e213cfe84936a0d601959282eddb7"
+}
