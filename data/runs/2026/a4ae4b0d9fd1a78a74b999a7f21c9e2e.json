@@ -1,0 +1,17 @@
+{
+  "id": "a4ae4b0d9fd1a78a74b999a7f21c9e2e",
+  "package": "com.facebook.lite",
+  "app_version": "542.0.0.7.103",
+  "app_version_code": 517801947,
+  "megler": "0.1.0.891",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-14",
+  "source": "a4ae4b0d9fd1a78a74b999a7f21c9e2e"
+}
