@@ -2886,6 +2886,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 32015ad3d0158a770ac401d243516897; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "proton.android.authenticator",
+      "name": "Proton Authenticator",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 5cf0f9b3cdfcfd547090571a21d34060; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
