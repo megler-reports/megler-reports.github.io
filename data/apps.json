@@ -2856,6 +2856,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report aea3c3ae4f19012c14bf1cae58ed8280; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.autonavi.minimap",
+      "name": "高德地图",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 287b903dcc53007cba432dedaf74a62b; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

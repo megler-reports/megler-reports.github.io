@@ -1,0 +1,17 @@
+{
+  "id": "287b903dcc53007cba432dedaf74a62b",
+  "package": "com.autonavi.minimap",
+  "app_version": "10.25.0.1303",
+  "app_version_code": 8290,
+  "megler": "0.1.0.891",
+  "device": "NOKIA RM-1116_11258",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-14",
+  "source": "287b903dcc53007cba432dedaf74a62b"
+}
