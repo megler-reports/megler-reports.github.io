@@ -1,0 +1,17 @@
+{
+  "id": "b313011f0465262cd5cf9088071ce73d",
+  "package": "ru.mts.music.android",
+  "app_version": "9.83.0",
+  "app_version_code": 390058,
+  "megler": "0.1.0.891",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-14",
+  "source": "b313011f0465262cd5cf9088071ce73d"
+}
