@@ -1,0 +1,17 @@
+{
+  "id": "e24322b5314056cc1424af595268bb4e",
+  "package": "com.openbubbles.messaging",
+  "app_version": "2.0.0",
+  "app_version_code": 20002304,
+  "megler": "0.1.0.891",
+  "device": "MicrosoftMDG RM-1116_11258",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-14",
+  "source": "e24322b5314056cc1424af595268bb4e"
+}

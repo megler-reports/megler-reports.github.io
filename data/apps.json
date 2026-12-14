@@ -2956,6 +2956,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report dceec028f9cf3906f75cfa021967b6b3; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.openbubbles.messaging",
+      "name": "OpenBubbles",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report e24322b5314056cc1424af595268bb4e; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
