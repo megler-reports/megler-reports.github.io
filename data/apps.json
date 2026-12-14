@@ -2866,6 +2866,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 287b903dcc53007cba432dedaf74a62b; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.ketchapp.ballz",
+      "name": "Ballz",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 3f573c740769d562cfbd4e6a3107760b; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
