@@ -3116,6 +3116,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 677e6051021af16c0e2e77ac98c506c9; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.faultexception.reader",
+      "name": "Lithium",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report f03fdf3a8dbf9cc6528d182f0f40bb62; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
