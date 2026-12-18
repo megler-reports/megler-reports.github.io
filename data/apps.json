@@ -3106,6 +3106,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 420b4549fb6186220b8993afb6040215; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.wandoujia.phoenix2",
+      "name": "豌豆荚",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 677e6051021af16c0e2e77ac98c506c9; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
