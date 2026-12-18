@@ -1,0 +1,17 @@
+{
+  "id": "840e2601384ea2a08e999a57e6ac9f55",
+  "package": "com.android.chrome",
+  "app_version": "159.0.8154.58",
+  "app_version_code": 815405800,
+  "megler": "0.1.0.903",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-17",
+  "source": "840e2601384ea2a08e999a57e6ac9f55"
+}
