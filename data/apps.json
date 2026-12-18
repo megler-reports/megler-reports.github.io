@@ -3026,6 +3026,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 9c0e42891aa2be06cd251354f7115582; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.mcu.iVMS",
+      "name": "iVMS-4500",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report a785ea73fa537e8a245257413c6ef436; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

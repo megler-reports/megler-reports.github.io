@@ -1,0 +1,17 @@
+{
+  "id": "a785ea73fa537e8a245257413c6ef436",
+  "package": "com.mcu.iVMS",
+  "app_version": "4.7.12",
+  "app_version_code": 50,
+  "megler": "0.1.0.903",
+  "device": "Lumia 1520",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-15",
+  "source": "a785ea73fa537e8a245257413c6ef436"
+}
