@@ -1,0 +1,17 @@
+{
+  "id": "dd454cb005c451b29871402120855637",
+  "package": "org.thoughtcrime.securesms",
+  "app_version": "8.39.5",
+  "app_version_code": 179701,
+  "megler": "0.1.0.903",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-17",
+  "source": "dd454cb005c451b29871402120855637"
+}
