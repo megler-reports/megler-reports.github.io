@@ -2966,6 +2966,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report e24322b5314056cc1424af595268bb4e; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "flar2.devcheck",
+      "name": "DevCheck",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 2db7edd08ab90de72ad19412832ff2b4; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
