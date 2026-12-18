@@ -3036,6 +3036,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report a785ea73fa537e8a245257413c6ef436; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.microsoft.bing",
+      "name": "Bing",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 317379aa2be1de423b14a18158482c35; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

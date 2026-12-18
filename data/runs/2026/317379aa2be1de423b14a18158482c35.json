@@ -1,0 +1,17 @@
+{
+  "id": "317379aa2be1de423b14a18158482c35",
+  "package": "com.microsoft.bing",
+  "app_version": "34.7.441211013",
+  "app_version_code": 441211013,
+  "megler": "0.1.0.903",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-16",
+  "source": "317379aa2be1de423b14a18158482c35"
+}
