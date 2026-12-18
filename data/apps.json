@@ -3056,6 +3056,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 5227cae1c5f234b5f1e7b9f146002243; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.opera.mini.android",
+      "name": "Opera Mini",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report a8933a8c97d2dc68a33dd1347efeb8c0; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
