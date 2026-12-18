@@ -1,0 +1,17 @@
+{
+  "id": "85b5e7a59486877a15784dee71071897",
+  "package": "cm.aptoide.pt",
+  "app_version": "10.0.4",
+  "app_version_code": 13006,
+  "megler": "0.1.0.903",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-16",
+  "source": "85b5e7a59486877a15784dee71071897"
+}

@@ -3066,6 +3066,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report a8933a8c97d2dc68a33dd1347efeb8c0; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "cm.aptoide.pt",
+      "name": "Aptoide",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 85b5e7a59486877a15784dee71071897; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
