@@ -1,0 +1,17 @@
+{
+  "id": "420b4549fb6186220b8993afb6040215",
+  "package": "com.readerapps.ao3_reader",
+  "app_version": "1.7.2",
+  "app_version_code": 118,
+  "megler": "0.1.0.903",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-17",
+  "source": "420b4549fb6186220b8993afb6040215"
+}
