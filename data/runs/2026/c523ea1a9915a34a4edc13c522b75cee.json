@@ -1,0 +1,17 @@
+{
+  "id": "c523ea1a9915a34a4edc13c522b75cee",
+  "package": "com.google.android.apps.tachyon",
+  "app_version": "388.0.1039412919.duo.android_20261130.01_p3",
+  "app_version_code": 7891949,
+  "megler": "0.1.0.903",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-17",
+  "source": "c523ea1a9915a34a4edc13c522b75cee"
+}
