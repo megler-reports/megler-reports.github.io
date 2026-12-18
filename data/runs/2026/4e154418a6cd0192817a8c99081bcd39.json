@@ -1,0 +1,17 @@
+{
+  "id": "4e154418a6cd0192817a8c99081bcd39",
+  "package": "org.mozilla.firefox",
+  "app_version": "162.0.1",
+  "app_version_code": 2016202079,
+  "megler": "0.1.0.903",
+  "device": "MicrosoftMDG RM-1116_11258",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-18",
+  "source": "4e154418a6cd0192817a8c99081bcd39"
+}
