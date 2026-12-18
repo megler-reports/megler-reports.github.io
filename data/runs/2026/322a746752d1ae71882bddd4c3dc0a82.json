@@ -1,0 +1,17 @@
+{
+  "id": "322a746752d1ae71882bddd4c3dc0a82",
+  "package": "com.discord",
+  "app_version": "233.12 - Beta",
+  "app_version_code": 233112,
+  "megler": "0.1.0.903",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-17",
+  "source": "322a746752d1ae71882bddd4c3dc0a82"
+}
