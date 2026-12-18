@@ -3156,6 +3156,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 49b826160b8f76fcb0e350b9a28952b9; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "org.plantnet",
+      "name": "PlantNet",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report ce4d4f7ccf322c811c07778a5d945bf9; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "id": "ce4d4f7ccf322c811c07778a5d945bf9",
+  "package": "org.plantnet",
+  "app_version": "3.28.2",
+  "app_version_code": 5000207,
+  "megler": "0.1.0.903",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-17",
+  "source": "ce4d4f7ccf322c811c07778a5d945bf9"
+}
