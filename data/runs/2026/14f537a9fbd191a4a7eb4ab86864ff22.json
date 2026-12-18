@@ -1,0 +1,17 @@
+{
+  "id": "14f537a9fbd191a4a7eb4ab86864ff22",
+  "package": "com.alekoleg.reading",
+  "app_version": "8.4.2",
+  "app_version_code": 1796314933,
+  "megler": "0.1.0.885",
+  "device": "NOKIA RM-1096_1002",
+  "tier": "T2",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-15",
+  "source": "14f537a9fbd191a4a7eb4ab86864ff22"
+}
