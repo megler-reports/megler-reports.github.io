@@ -2976,6 +2976,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 2db7edd08ab90de72ad19412832ff2b4; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.storymatrix.drama",
+      "name": "DramaBox",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 9ac20c7e6127a1511db483694c3b2196; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "id": "9ac20c7e6127a1511db483694c3b2196",
+  "package": "com.storymatrix.drama",
+  "app_version": "7.3.0",
+  "app_version_code": 730,
+  "megler": "0.1.0.903",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-15",
+  "source": "9ac20c7e6127a1511db483694c3b2196"
+}
