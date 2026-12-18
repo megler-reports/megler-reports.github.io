@@ -1,0 +1,17 @@
+{
+  "id": "5227cae1c5f234b5f1e7b9f146002243",
+  "package": "com.opera.mini.native",
+  "app_version": "14.0.2065.99985",
+  "app_version_code": 141099985,
+  "megler": "0.1.0.903",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-16",
+  "source": "5227cae1c5f234b5f1e7b9f146002243"
+}
