@@ -2986,6 +2986,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 9ac20c7e6127a1511db483694c3b2196; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.microsoft.teams",
+      "name": "Teams",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 1ed8f120295887c59ec4df66a0a7e9c1; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

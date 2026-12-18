@@ -1,0 +1,17 @@
+{
+  "id": "1ed8f120295887c59ec4df66a0a7e9c1",
+  "package": "com.microsoft.teams",
+  "app_version": "1416/1.0.0.2026213106",
+  "app_version_code": 2026213165,
+  "megler": "0.1.0.884",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-10",
+  "source": "1ed8f120295887c59ec4df66a0a7e9c1"
+}
