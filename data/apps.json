@@ -3006,6 +3006,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report b7cb2b0ef9e37e9c524e545805228f37; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.exteragram.messenger",
+      "name": "exteraGram",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 9640e91336b01060a48f562d9c9b397a; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
