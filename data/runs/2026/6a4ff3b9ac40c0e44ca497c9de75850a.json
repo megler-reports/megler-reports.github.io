@@ -1,0 +1,17 @@
+{
+  "id": "6a4ff3b9ac40c0e44ca497c9de75850a",
+  "package": "com.taptap.global",
+  "app_version": "3.56.9-full.100000",
+  "app_version_code": 356091000,
+  "megler": "0.1.0.903",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-18",
+  "source": "6a4ff3b9ac40c0e44ca497c9de75850a"
+}

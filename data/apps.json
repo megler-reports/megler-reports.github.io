@@ -3186,6 +3186,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 63f52d3256a478b5c6286838f0491b83; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.taptap.global",
+      "name": "TapTap",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 6a4ff3b9ac40c0e44ca497c9de75850a; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
