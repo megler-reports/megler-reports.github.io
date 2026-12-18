@@ -1,0 +1,17 @@
+{
+  "id": "6ed6bb1bc9be9de93ddf2c2e2b0059cd",
+  "package": "flar2.devcheck",
+  "app_version": "6.63",
+  "app_version_code": 663,
+  "megler": "0.1.0.903",
+  "device": "Lumia 830",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-15",
+  "source": "6ed6bb1bc9be9de93ddf2c2e2b0059cd"
+}
