@@ -3146,6 +3146,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 8f074e2a050c1b24dd7e41a00cee0cca; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "ru.beru.android",
+      "name": "Маркет",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 49b826160b8f76fcb0e350b9a28952b9; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
