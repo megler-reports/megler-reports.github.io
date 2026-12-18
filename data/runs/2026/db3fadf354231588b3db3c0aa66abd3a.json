@@ -1,0 +1,17 @@
+{
+  "id": "db3fadf354231588b3db3c0aa66abd3a",
+  "package": "com.oldcrcell.clashroyale",
+  "app_version": "1.9.2",
+  "app_version_code": 155,
+  "megler": "0.1.0.903",
+  "device": "Lumia 640 XL",
+  "tier": "T1",
+  "os_build": "10.0.15237.0",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-15",
+  "source": "db3fadf354231588b3db3c0aa66abd3a"
+}
