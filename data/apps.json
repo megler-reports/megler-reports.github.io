@@ -3076,6 +3076,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 85b5e7a59486877a15784dee71071897; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.counterweight.mobile",
+      "name": "Counterweight",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report d2b7c45c6f8cb3dd09b03987250bd200; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
