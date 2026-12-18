@@ -1,0 +1,17 @@
+{
+  "id": "6a957a408ed6838f3f23cbb8008db23f",
+  "package": "proton.android.authenticator",
+  "app_version": "1.4.0",
+  "app_version_code": 10400442,
+  "megler": "0.1.0.903",
+  "device": "Lumia 650",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-15",
+  "source": "6a957a408ed6838f3f23cbb8008db23f"
+}
