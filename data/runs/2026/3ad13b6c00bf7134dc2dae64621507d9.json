@@ -1,0 +1,17 @@
+{
+  "id": "3ad13b6c00bf7134dc2dae64621507d9",
+  "package": "org.mozilla.firefox",
+  "app_version": "162.0",
+  "app_version_code": 2016200159,
+  "megler": "0.1.0.903",
+  "device": "Lumia 1520",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-15",
+  "source": "3ad13b6c00bf7134dc2dae64621507d9"
+}
