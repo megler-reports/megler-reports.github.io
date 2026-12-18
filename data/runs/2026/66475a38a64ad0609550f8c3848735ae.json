@@ -1,0 +1,17 @@
+{
+  "id": "66475a38a64ad0609550f8c3848735ae",
+  "package": "ru.rostel",
+  "app_version": "28.0.1.9934-gms",
+  "app_version_code": 9934,
+  "megler": "0.1.0.903",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-15",
+  "source": "66475a38a64ad0609550f8c3848735ae"
+}
