@@ -3126,6 +3126,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report f03fdf3a8dbf9cc6528d182f0f40bb62; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "jp.ne.ibis.ibispaintx.app",
+      "name": "ibisPaint X",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report b3470bf218da3fc0041340b041e85e82; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
