@@ -3016,6 +3016,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 9640e91336b01060a48f562d9c9b397a; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "pl.creditagricole.nmobi",
+      "name": "CA24 Mobile",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 9c0e42891aa2be06cd251354f7115582; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
