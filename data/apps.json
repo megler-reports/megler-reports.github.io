@@ -3176,6 +3176,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report c523ea1a9915a34a4edc13c522b75cee; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.TenkGergely.bLocks",
+      "name": "Hexcellence",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 63f52d3256a478b5c6286838f0491b83; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
