@@ -1,0 +1,17 @@
+{
+  "id": "8f074e2a050c1b24dd7e41a00cee0cca",
+  "package": "com.roitium.bbplayer",
+  "app_version": "2.10.0",
+  "app_version_code": 1516,
+  "megler": "0.1.0.903",
+  "device": "ALCATEL 6071W",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "caveats",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-18",
+  "source": "8f074e2a050c1b24dd7e41a00cee0cca"
+}

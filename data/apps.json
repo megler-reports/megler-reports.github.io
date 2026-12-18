@@ -3136,6 +3136,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report b3470bf218da3fc0041340b041e85e82; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.roitium.bbplayer",
+      "name": "BBPlayer",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 8f074e2a050c1b24dd7e41a00cee0cca; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
