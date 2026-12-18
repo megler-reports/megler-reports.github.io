@@ -1,0 +1,17 @@
+{
+  "id": "b7cb2b0ef9e37e9c524e545805228f37",
+  "package": "me.zhanghai.android.files",
+  "app_version": "1.7.5",
+  "app_version_code": 40,
+  "megler": "0.1.0.903",
+  "device": "ALCATEL 6071W",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-16",
+  "source": "b7cb2b0ef9e37e9c524e545805228f37"
+}
