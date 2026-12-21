@@ -3236,6 +3236,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 1785ae4f52c312b4934dcb7d36e6c9f9; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "de.goebel.QBpaid",
+      "name": "QB",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 938b961afeb82a3b3ecb66fabf88ca61; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
