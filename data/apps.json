@@ -3206,6 +3206,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 6ceaa410210275768e8f117c31b924ec; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.heytap.health.international",
+      "name": "OHealth",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report ad0b5f42c38df0e8afe94b28318661ed; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

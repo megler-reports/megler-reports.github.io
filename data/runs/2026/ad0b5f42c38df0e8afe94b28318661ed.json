@@ -1,0 +1,17 @@
+{
+  "id": "ad0b5f42c38df0e8afe94b28318661ed",
+  "package": "com.heytap.health.international",
+  "app_version": "4.24.6_34efd9e_241112",
+  "app_version_code": 42406,
+  "megler": "0.1.0.903",
+  "device": "NOKIA Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-19",
+  "source": "ad0b5f42c38df0e8afe94b28318661ed"
+}
