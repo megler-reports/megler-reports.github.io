@@ -1,0 +1,17 @@
+{
+  "id": "fb27d08e580a5bdc82629213e3b2d9dc",
+  "package": "com.kvadgroup.photostudio_pro",
+  "app_version": "2.7.1.2163",
+  "app_version_code": 2163,
+  "megler": "0.1.0.885",
+  "device": "Lumia 640 XL",
+  "tier": "T1",
+  "os_build": "10.0.15063.1868",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-20",
+  "source": "fb27d08e580a5bdc82629213e3b2d9dc"
+}
