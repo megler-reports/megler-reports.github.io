@@ -3216,6 +3216,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report ad0b5f42c38df0e8afe94b28318661ed; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.skiy.lane",
+      "name": "Lane",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 519899f7e0fbc429e2abf3a0119ccf64; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

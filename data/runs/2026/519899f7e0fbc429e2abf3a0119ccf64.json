@@ -1,0 +1,17 @@
+{
+  "id": "519899f7e0fbc429e2abf3a0119ccf64",
+  "package": "com.skiy.lane",
+  "app_version": "1.5",
+  "app_version_code": 403,
+  "megler": "0.1.0.903",
+  "device": "Lumia 735",
+  "tier": "T1",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-19",
+  "source": "519899f7e0fbc429e2abf3a0119ccf64"
+}
