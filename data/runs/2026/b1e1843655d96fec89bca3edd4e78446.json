@@ -1,0 +1,17 @@
+{
+  "id": "b1e1843655d96fec89bca3edd4e78446",
+  "package": "org.wikipedia",
+  "app_version": "50622-r-2026-12-02",
+  "app_version_code": 50622,
+  "megler": "0.1.0.880",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-20",
+  "source": "b1e1843655d96fec89bca3edd4e78446"
+}
