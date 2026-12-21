@@ -1,0 +1,17 @@
+{
+  "id": "0f1c8926928411f25b6569e808b10a3c",
+  "package": "com.block.juggle",
+  "app_version": "11.2.2",
+  "app_version_code": 11220,
+  "megler": "0.1.0.903",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-20",
+  "source": "0f1c8926928411f25b6569e808b10a3c"
+}
