@@ -1,0 +1,17 @@
+{
+  "id": "9ce3ec9058efa98af5856f8c01f5d4f1",
+  "package": "anddea.youtube",
+  "app_version": "21.45.90",
+  "app_version_code": 1561311076,
+  "megler": "0.1.0.953",
+  "device": "NOKIA 6071W",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-21",
+  "source": "9ce3ec9058efa98af5856f8c01f5d4f1"
+}
