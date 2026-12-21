@@ -3246,6 +3246,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 938b961afeb82a3b3ecb66fabf88ca61; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "ch.protonmail.android",
+      "name": "Proton Mail",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 66a44a6b5246f17a4b7a540571180333; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
