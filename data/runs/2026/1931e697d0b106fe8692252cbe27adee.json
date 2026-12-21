@@ -1,0 +1,17 @@
+{
+  "id": "1931e697d0b106fe8692252cbe27adee",
+  "package": "deezer.android.app",
+  "app_version": "9.0.30.1",
+  "app_version_code": 9003001,
+  "megler": "0.1.0.957",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-21",
+  "source": "1931e697d0b106fe8692252cbe27adee"
+}
