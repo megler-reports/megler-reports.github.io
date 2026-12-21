@@ -1,0 +1,17 @@
+{
+  "id": "7ad8cf11f1b4f6072971558e33387dca",
+  "package": "com.spotify.music",
+  "app_version": "9.2.10.3040",
+  "app_version_code": 149705504,
+  "megler": "0.1.0.957",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-21",
+  "source": "7ad8cf11f1b4f6072971558e33387dca"
+}
