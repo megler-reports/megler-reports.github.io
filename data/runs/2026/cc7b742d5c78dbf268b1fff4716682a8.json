@@ -1,0 +1,17 @@
+{
+  "id": "cc7b742d5c78dbf268b1fff4716682a8",
+  "package": "com.android.settings",
+  "app_version": "9",
+  "app_version_code": 28,
+  "megler": "0.1.0.903",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-19",
+  "source": "cc7b742d5c78dbf268b1fff4716682a8"
+}
