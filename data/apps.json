@@ -3196,6 +3196,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 6a4ff3b9ac40c0e44ca497c9de75850a; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "de.zalando.mobile",
+      "name": "Zalando",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 6ceaa410210275768e8f117c31b924ec; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
