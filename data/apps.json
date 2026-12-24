@@ -3316,6 +3316,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 4fff5e94eba2ae1fe06dde02a359bc70; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.thetransitapp.droid",
+      "name": "Transit",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 52555a82578256dc80d503761f4b7c3a; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
