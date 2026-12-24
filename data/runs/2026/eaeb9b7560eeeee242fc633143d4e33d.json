@@ -1,0 +1,17 @@
+{
+  "id": "eaeb9b7560eeeee242fc633143d4e33d",
+  "package": "com.wizzair.WizzAirApp",
+  "app_version": "8.4.5",
+  "app_version_code": 2423,
+  "megler": "0.1.0.885",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-10",
+  "source": "eaeb9b7560eeeee242fc633143d4e33d"
+}

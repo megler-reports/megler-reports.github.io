@@ -3266,6 +3266,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report a97a3bc380e8cb7e7ef69eedfcba1be8; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.wizzair.WizzAirApp",
+      "name": "Wizz Air",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report eaeb9b7560eeeee242fc633143d4e33d; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
