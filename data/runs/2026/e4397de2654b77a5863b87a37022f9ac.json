@@ -1,0 +1,17 @@
+{
+  "id": "e4397de2654b77a5863b87a37022f9ac",
+  "package": "com.vigafun.funfinity.foodhunt",
+  "app_version": "0.68",
+  "app_version_code": 68,
+  "megler": "0.1.0.957",
+  "device": "NOKIA Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-22",
+  "source": "e4397de2654b77a5863b87a37022f9ac"
+}
