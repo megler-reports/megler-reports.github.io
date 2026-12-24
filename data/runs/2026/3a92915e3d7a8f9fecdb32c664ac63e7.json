@@ -1,0 +1,17 @@
+{
+  "id": "3a92915e3d7a8f9fecdb32c664ac63e7",
+  "package": "com.google.android.contacts",
+  "app_version": "4.92.26.1020425048",
+  "app_version_code": 3301655,
+  "megler": "0.1.0.850",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "partial",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-23",
+  "source": "3a92915e3d7a8f9fecdb32c664ac63e7"
+}
