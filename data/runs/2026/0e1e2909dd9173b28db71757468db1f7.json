@@ -1,0 +1,17 @@
+{
+  "id": "0e1e2909dd9173b28db71757468db1f7",
+  "package": "com.finalwire.aida64",
+  "app_version": "2.26",
+  "app_version_code": 226,
+  "megler": "0.1.0.957",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-23",
+  "source": "0e1e2909dd9173b28db71757468db1f7"
+}
