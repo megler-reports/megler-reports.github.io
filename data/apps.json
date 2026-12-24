@@ -3296,6 +3296,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report e4397de2654b77a5863b87a37022f9ac; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "org.quantumbadger.redreader",
+      "name": "RedReader",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 248d7fce8bf42c525fd220925bac0e8f; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

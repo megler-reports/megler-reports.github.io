@@ -1,0 +1,17 @@
+{
+  "id": "248d7fce8bf42c525fd220925bac0e8f",
+  "package": "org.quantumbadger.redreader",
+  "app_version": "1.27",
+  "app_version_code": 119,
+  "megler": "0.1.0.957",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-22",
+  "source": "248d7fce8bf42c525fd220925bac0e8f"
+}
