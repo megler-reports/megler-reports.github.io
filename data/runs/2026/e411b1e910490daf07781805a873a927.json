@@ -1,0 +1,17 @@
+{
+  "id": "e411b1e910490daf07781805a873a927",
+  "package": "com.android.vending",
+  "app_version": "53.7.23-24 [0] [PR] 1001145691",
+  "app_version_code": 85372300,
+  "megler": "0.1.0.957",
+  "device": "Nokia-Kote RM-1116_Kote",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-21",
+  "source": "e411b1e910490daf07781805a873a927"
+}
