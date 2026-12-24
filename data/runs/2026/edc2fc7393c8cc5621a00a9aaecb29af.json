@@ -1,0 +1,17 @@
+{
+  "id": "edc2fc7393c8cc5621a00a9aaecb29af",
+  "package": "com.android.chrome",
+  "app_version": "160.0.8195.60",
+  "app_version_code": 819506000,
+  "megler": "0.1.0.957",
+  "device": "Nokia-Kote RM-1116_Kote",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-21",
+  "source": "edc2fc7393c8cc5621a00a9aaecb29af"
+}
