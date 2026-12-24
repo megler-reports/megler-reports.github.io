@@ -1,0 +1,17 @@
+{
+  "id": "01371c283630ac17970666499f1f99df",
+  "package": "tunein.player",
+  "app_version": "43.0.1",
+  "app_version_code": 292431,
+  "megler": "0.1.0.903",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-18",
+  "source": "01371c283630ac17970666499f1f99df"
+}
