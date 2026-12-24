@@ -1,0 +1,17 @@
+{
+  "id": "a97a3bc380e8cb7e7ef69eedfcba1be8",
+  "package": "com.monobeam.app",
+  "app_version": "1.1.0",
+  "app_version_code": 100100,
+  "megler": "0.1.0.850",
+  "device": "MicrosoftMDG RM-875_im_mea2_986",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-21",
+  "source": "a97a3bc380e8cb7e7ef69eedfcba1be8"
+}

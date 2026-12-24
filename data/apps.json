@@ -3256,6 +3256,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 66a44a6b5246f17a4b7a540571180333; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.monobeam.app",
+      "name": "MonoBeam",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report a97a3bc380e8cb7e7ef69eedfcba1be8; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
