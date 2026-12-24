@@ -1,0 +1,17 @@
+{
+  "id": "4fff5e94eba2ae1fe06dde02a359bc70",
+  "package": "com.agavegames.findthecat2",
+  "app_version": "1.22.0",
+  "app_version_code": 177460423,
+  "megler": "0.1.0.957",
+  "device": "NOKIA Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-22",
+  "source": "4fff5e94eba2ae1fe06dde02a359bc70"
+}
