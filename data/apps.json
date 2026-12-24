@@ -3326,6 +3326,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report 52555a82578256dc80d503761f4b7c3a; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "xyz.blueskyweb.app",
+      "name": "Bluesky",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report e407f35f2d1dc773203b0c3d04a94901; the name is as Megler sent it and the category was not checked."
     }
   ]
 }

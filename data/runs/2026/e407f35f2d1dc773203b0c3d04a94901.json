@@ -1,0 +1,17 @@
+{
+  "id": "e407f35f2d1dc773203b0c3d04a94901",
+  "package": "xyz.blueskyweb.app",
+  "app_version": "1.139.1",
+  "app_version_code": 1746,
+  "megler": "0.1.0.957",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15063.297",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "works",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-22",
+  "source": "e407f35f2d1dc773203b0c3d04a94901"
+}
