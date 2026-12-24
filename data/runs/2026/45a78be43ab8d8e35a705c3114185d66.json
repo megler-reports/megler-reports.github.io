@@ -1,0 +1,17 @@
+{
+  "id": "45a78be43ab8d8e35a705c3114185d66",
+  "package": "com.block.juggle",
+  "app_version": "11.2.2",
+  "app_version_code": 11220,
+  "megler": "0.1.0.957",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-22",
+  "source": "45a78be43ab8d8e35a705c3114185d66"
+}
