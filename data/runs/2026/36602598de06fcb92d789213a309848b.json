@@ -1,0 +1,17 @@
+{
+  "id": "36602598de06fcb92d789213a309848b",
+  "package": "com.azure.authenticator",
+  "app_version": "6.2611.7583",
+  "app_version_code": 202675831,
+  "megler": "0.1.0.957",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15063.297",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-22",
+  "source": "36602598de06fcb92d789213a309848b"
+}

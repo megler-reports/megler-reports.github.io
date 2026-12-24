@@ -3276,6 +3276,16 @@
         "category": "unverified"
       },
       "confidence_note": "Added from report eaeb9b7560eeeee242fc633143d4e33d; the name is as Megler sent it and the category was not checked."
+    },
+    {
+      "package": "com.azure.authenticator",
+      "name": "Authenticator",
+      "category": "app",
+      "needs": [],
+      "confidence": {
+        "category": "unverified"
+      },
+      "confidence_note": "Added from report 36602598de06fcb92d789213a309848b; the name is as Megler sent it and the category was not checked."
     }
   ]
 }
