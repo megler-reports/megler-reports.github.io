@@ -1,0 +1,17 @@
+{
+  "id": "380a1222f2e09ca9e5ef9c3641a5c4f9",
+  "package": "com.microsoft.emmx",
+  "app_version": "157.0.4341.42",
+  "app_version_code": 434104220,
+  "megler": "0.1.0.957",
+  "device": "Lumia 1520",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-21",
+  "source": "380a1222f2e09ca9e5ef9c3641a5c4f9"
+}
