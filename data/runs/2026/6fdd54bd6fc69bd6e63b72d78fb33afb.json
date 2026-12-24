@@ -1,0 +1,17 @@
+{
+  "id": "6fdd54bd6fc69bd6e63b72d78fb33afb",
+  "package": "it.wind.myWind",
+  "app_version": "10.8.0",
+  "app_version_code": 10080000,
+  "megler": "0.1.0.885",
+  "device": "Lumia 950",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-21",
+  "source": "6fdd54bd6fc69bd6e63b72d78fb33afb"
+}
