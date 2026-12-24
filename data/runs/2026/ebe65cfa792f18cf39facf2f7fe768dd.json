@@ -1,0 +1,17 @@
+{
+  "id": "ebe65cfa792f18cf39facf2f7fe768dd",
+  "package": "com.google.android.youtube",
+  "app_version": "21.44.539",
+  "app_version_code": 1561310296,
+  "megler": "0.1.0.957",
+  "device": "Lumia 950 XL",
+  "tier": "T3",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-21",
+  "source": "ebe65cfa792f18cf39facf2f7fe768dd"
+}
