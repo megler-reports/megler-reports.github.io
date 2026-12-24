@@ -1,0 +1,17 @@
+{
+  "id": "8d1c6f7337f086d6a452831cdd2bebae",
+  "package": "com.zhiliaoapp.musically",
+  "app_version": "48.2.4",
+  "app_version_code": 2024802040,
+  "megler": "0.1.0.957",
+  "device": "Lumia 930",
+  "tier": "T2",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "Mesa",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-21",
+  "source": "8d1c6f7337f086d6a452831cdd2bebae"
+}
