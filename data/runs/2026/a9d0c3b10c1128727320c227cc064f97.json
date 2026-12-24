@@ -1,0 +1,17 @@
+{
+  "id": "a9d0c3b10c1128727320c227cc064f97",
+  "package": "com.android.settings",
+  "app_version": "9",
+  "app_version_code": 28,
+  "megler": "0.1.0.957",
+  "device": "HP Elite x3",
+  "tier": "T4",
+  "os_build": "10.0.15254.603",
+  "arch": "arm",
+  "graphics": "ANGLE",
+  "status": "broken",
+  "flags": [],
+  "notes": "Reported from Megler without a comment.",
+  "date": "2026-12-23",
+  "source": "a9d0c3b10c1128727320c227cc064f97"
+}
